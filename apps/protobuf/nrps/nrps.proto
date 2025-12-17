@@ -1,0 +1,22 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+syntax = "proto3";
+option go_package = "github.com/oat-sa/proctoring/apps/protobuf/nrps";
+
+package nrps;
+
+message NrpsUser {
+  string id = 1 [json_name = "user_id"];
+  string name = 2;
+  repeated string roles = 3;
+  string sourced_id = 4 [json_name = "lis_person_sourcedid"];
+}
+message NrpsContext {
+  string id = 1;
+}
+message NrpsContainer {
+  NrpsContext context = 1;
+  repeated NrpsUser members = 2;
+}

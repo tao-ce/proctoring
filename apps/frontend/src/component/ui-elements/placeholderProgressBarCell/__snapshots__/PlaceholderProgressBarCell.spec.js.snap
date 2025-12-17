@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PlaceholderProgressBarCell renders ProgressBarCell if data.placeholder is empty 1`] = `
+<body>
+  <div>
+    <div
+      aria-valuemax="100"
+      aria-valuemin="0"
+      aria-valuenow="[object Object]"
+      aria-valuetext="NaN%"
+      class="primary"
+      role="progressbar"
+    >
+      <div
+        class="container"
+      >
+        <div
+          class="track"
+          style="--progress-value-width: NaN%;"
+        />
+         
+      </div>
+       
+      <span
+        class="label"
+      >
+        NaN%
+      </span>
+    </div>
+    
+    
+  </div>
+</body>
+`;
+
+exports[`PlaceholderProgressBarCell renders TextCell if data.placeholder is not empty 1`] = `
+<body>
+  <div>
+    <span
+      class="reset-placeholder"
+    >
+      Test text
+       
+      
+    </span>
+    
+  </div>
+</body>
+`;

@@ -1,0 +1,9 @@
+{
+    "include":[
+        {
+            "namespace":"pg-proctoring-dev",
+            "deployment": "proctoring-lti-backend",
+            "ref": "refs/heads/develop"
+        }
+    ]
+}

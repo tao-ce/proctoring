@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: tao-ignite\n"
+"POT-Creation-Date: 2025-05-19 12:57\n"
+"PO-Revision-Date: 2025-08-16 08:26\n"
+"Last-Translator: \n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: tao-i18n-tools\n"
+"X-Crowdin-Project: tao-ignite\n"
+"X-Crowdin-Project-ID: 590903\n"
+"X-Crowdin-Language: hu\n"
+"X-Crowdin-File: /[oat-sa.proctoring] develop/apps/frontend-auth-wait/src/locale/messages.pot\n"
+"X-Crowdin-File-ID: 1165\n"
+
+#: ../component/ErrorPage.svelte:102
+msgid "Reload the page"
+msgstr "Töltse be újra az oldalt"
+
+#: ../component/Wait.svelte:53
+msgid "Your test is ready"
+msgstr "A tesztje készen áll"
+
+#: ../component/Wait.svelte:57
+msgid "Start test"
+msgstr "Teszt indítása"
+
+#: ../component/Wait.svelte:66
+msgid "Please wait"
+msgstr "Kérem, várjon"
+
+#: ../component/Wait.svelte:67
+msgid "Authorization in progress..."
+msgstr "Engedélyezés folyamatban..."
+
+#: ../core/errorMessage.js:28
+msgid "Timeout"
+msgstr "Időtúllépés"
+
+#: ../core/errorMessage.js:31
+msgid "This page cannot be reached."
+msgstr "Ez az oldal nem érhető el."
+
+#: ../core/errorMessage.js:34
+#: ../core/errorMessage.js:43
+#: ../core/errorMessage.js:76
+msgid "Please reload the page or contact your administrator."
+msgstr "Kérem, töltse be újra az oldalt, vagy forduljon a rendszergazdához."
+
+#: ../core/errorMessage.js:40
+msgid "No connection to the service."
+msgstr "Nincs kapcsolat a szolgáltatással."
+
+#: ../core/errorMessage.js:49
+msgid "No internet connection."
+msgstr "Nincs internetkapcsolat."
+
+#: ../core/errorMessage.js:52
+msgid "Please check your internet connection or contact your test administrator."
+msgstr "Kérem, ellenőrizze az internetkapcsolatát, vagy forduljon a teszt adminisztrátorához."
+
+#: ../core/errorMessage.js:58
+msgid "Service busy."
+msgstr "A szolgáltatás foglalt."
+
+#: ../core/errorMessage.js:61
+msgid "The service is temporarily unavailable due to high traffic load."
+msgstr "A szolgáltatás átmenetileg nem érhető el a nagy forgalom miatt."
+
+#: ../core/errorMessage.js:64
+msgid "Please wait for a few minutes and try again."
+msgstr "Kérem, várjon néhány percet, majd próbálja újra."
+
+#: ../core/errorMessage.js:70
+#: ../core/errorMessage.js:82
+msgid "Unexpected error."
+msgstr "Váratlan hiba."
+
+#: ../core/errorMessage.js:73
+msgid "Sorry, an unexpected error happened."
+msgstr "Elnézést, váratlan hiba történt."
+
+#: ../core/errorMessage.js:85
+msgid "The system identified multiple active sessions."
+msgstr "A rendszer több aktív munkamenetet azonosított."
+
+#: ../core/errorMessage.js:88
+msgid "In order to continue where you left off, please click on the Reload button."
+msgstr "Ha ott szeretné folytatni, ahol abbahagyta, kattintson az Újratöltés gombra."
+

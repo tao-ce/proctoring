@@ -1,0 +1,44 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+// Copyright (C) 2023 (original work) Open Assessment Technologies SA
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+import RetryAuthorize from './RetryAuthorize.svelte';
+import { retryingAcs as retryingAcsStore } from '@/store/retryingAcs';
+import { render } from '@testing-library/svelte';
+import { actionsList } from '@/core/utils/consts';
+
+jest.mock('moment', () => {
+    const moment = jest.requireActual('moment');
+
+    return { default: moment, __esModule: true };
+});
+
+jest.mock('moment/locale/ru', () => ({
+    defineLocale: jest.fn(() => {})
+}));
+
+const [mockedRetryingAcsA, mockedRetryingAcsB] = [
+    {
+        delivery_execution_id: 1,
+        userName: 'User A',
+        sub: 1,
+        action: actionsList.authorize,
+        incident_time: '2021-01-01 13:00:00'
+    },
+    {
+        delivery_execution_id: 2,
+        userName: 'User B',
+        sub: 2,
+        action: actionsList.authorize,
+        incident_time: '2021-01-01 13:00:00'
+    }
+];
+
+describe('RetryAuthorize component rendering', () => {
+    it('renders correctly', () => {
+        retryingAcsStore.set([mockedRetryingAcsA, mockedRetryingAcsB]);
+        const { container } = render(RetryAuthorize);
+        expect(container).toMatchSnapshot();
+    });
+});

@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextCell TextCell should be rendered with just div 1`] = `
+<body>
+  <div>
+    some text
+     
+    
+  </div>
+</body>
+`;
+
+exports[`TextCell TextCell should be rendered with label 1`] = `
+<body>
+  <div>
+    <div
+      aria-hidden="true"
+    >
+      some text
+    </div>
+     
+    <div
+      class="visually-hidden"
+    >
+      some label
+    </div>
+     
+    
+  </div>
+</body>
+`;
+
+exports[`TextCell TextCell should be rendered with span 1`] = `
+<body>
+  <div>
+    some text
+     
+    <span>
+      some span
+    </span>
+    
+  </div>
+</body>
+`;

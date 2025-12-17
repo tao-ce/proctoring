@@ -1,0 +1,167 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RetryTerminate component rendering renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="shadows"
+            style="height: 572px; width: auto;"
+          >
+            <div
+              class="shadow left hidden"
+            />
+            <div
+              class="shadow right hidden"
+            />
+            <div
+              class="shadow top hidden"
+            />
+            <div
+              class="shadow bottom hidden"
+            />
+             
+            <div
+              class="scrollable-wrapper"
+              style="height: 572px; width: auto;"
+              tabindex="0"
+            >
+              <form>
+                <div
+                  class="form-header"
+                >
+                  <p>
+                    Failed terminations
+                     
+                    (2)
+                  </p>
+                </div>
+                 
+                <div
+                  class="form-body"
+                >
+                  <div
+                    class="error-block"
+                  >
+                    Something went wrong and the task couldn't be performed. Please retry or cancel the termination process for these test takers
+                  </div>
+                   
+                  <div
+                    class="info-block"
+                  >
+                    <div>
+                      <b>
+                        Cause:
+                      </b>
+                       
+                      <span>
+                        Environment - Comfort
+                      </span>
+                    </div>
+                     
+                    <div>
+                      <b>
+                        Commentary / Reason:
+                      </b>
+                       
+                      <span>
+                        Comment A
+                      </span>
+                    </div>
+                     
+                    <div>
+                      <b>
+                        Time
+                        :
+                      </b>
+                       
+                      <span>
+                        01/01/2021 1:00 PM
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                 
+                <div
+                  class="form-footer"
+                >
+                  <button
+                    aria-label="Abort"
+                    class="actionable secondary pill medium"
+                    type="button"
+                  >
+                     
+                     
+                    Abort
+                  </button>
+                   
+                  <button
+                    aria-label="Retry"
+                    class="actionable primary pill medium"
+                    type="submit"
+                  >
+                     
+                     
+                    Retry
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

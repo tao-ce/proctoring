@@ -1,0 +1,25 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+syntax = "proto3";
+package ws;
+
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/wrappers.proto";
+import "interaction/interaction.proto";
+
+option go_package = "github.com/oat-sa/proctoring/apps/protobuf/websockets";
+
+service WebSocketService {
+  rpc Forward(ForwardRequest) returns (ForwardResponse) {}
+}
+
+message ForwardRequest {
+  string contextId = 1;
+  interaction.Interaction payload = 2;
+}
+
+message ForwardResponse {
+  google.protobuf.BoolValue result = 1;
+}

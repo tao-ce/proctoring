@@ -1,0 +1,42 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+framework:
+    messenger:
+        default_bus: messenger.bus.default
+        serializer:
+            default_serializer: messenger.transport.symfony_serializer
+            symfony_serializer:
+                format: json
+                context: { }
+
+        # Uncomment this (and the failed transport below) to send failed messages to this transport for later handling.
+        # failure_transport: failed
+
+        transports:
+            # https://symfony.com/doc/current/messenger.html#transport-configuration
+            # async: '%env(MESSENGER_TRANSPORT_DSN)%'
+            # failed: 'doctrine://default?queue_name=failed'
+            # sync: 'sync://'
+            assessment-status:
+                dsn: '%env(MESSENGER_ASSESSMENT_STATUS_DSN)%'
+                retry_strategy:
+                    max_retries: 0
+                    delay: 0
+
+            proctor-action:
+                dsn: '%env(MESSENGER_PROCTOR_ACTION_DSN)%'
+                retry_strategy:
+                    max_retries: 0
+                    delay: 0
+
+        routing:
+            # Route your messages to the transports
+            # 'App\Message\YourMessage': async
+            App\Messenger\Message\ProctoringAssessmentInteraction: 'assessment-status'
+            App\Messenger\Message\ProctorActionMessage: 'proctor-action'
+
+        buses:
+            messenger.bus.default:
+                default_middleware: allow_no_handlers

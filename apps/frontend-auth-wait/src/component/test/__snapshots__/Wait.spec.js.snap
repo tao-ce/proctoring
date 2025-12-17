@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Wait component renders waiting state, then ready state and fires \`start-test\` on button click 1`] = `
+<body>
+  <div>
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Please wait
+      </h2>
+       
+      <div
+        aria-live="assertive"
+        class="loading-wrapper "
+        role="status"
+      >
+        <div
+          class="loading"
+        />
+         
+        <div
+          class="content"
+        >
+          <p
+            class="text"
+          >
+            Authorization in progress...
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+`;
+
+exports[`Wait component renders waiting state, then ready state and fires \`start-test\` on button click 2`] = `
+<body>
+  <div>
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Your test is ready
+      </h2>
+       
+      <div
+        class="btn-container"
+      >
+        <button
+          class="actionable primary pill small fullwidth"
+          name="start-test"
+          type="button"
+        >
+           
+           
+          Start test
+        </button>
+      </div>
+    </main>
+  </div>
+</body>
+`;

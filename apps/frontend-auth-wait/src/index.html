@@ -1,0 +1,33 @@
+<!--
+SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+-->
+
+<!DOCTYPE html>
+<html class="notranslate" translate="no">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google" content="notranslate" />
+    <title>TAO Authorization</title>
+    <base href="${process.env.STATIC_URL}" />
+</head>
+
+<body class="notranslate" translate="no">
+    <div id="page"></div>
+    <script>
+        env = {
+            POLL_STARTTEST_URL: "${process.env.POLL_STARTTEST_URL}",
+            POLL_STARTTEST_METHOD: "${process.env.POLL_STARTTEST_METHOD}",
+            POLL_STARTTEST_PERIOD: "${process.env.POLL_STARTTEST_PERIOD}",
+            POLL_STARTTEST_RETRIES_ON_ERROR: "${process.env.POLL_STARTTEST_RETRIES_ON_ERROR}",
+            POLL_STARTTEST_TIMEOUT: "${process.env.POLL_STARTTEST_TIMEOUT}"
+        };
+    </script>
+    <script type="module" src="bundle.js" type="text/javascript" crossorigin="use-credentials"></script>
+</body>
+
+</html>

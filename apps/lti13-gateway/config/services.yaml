@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+parameters:
+    proctoring.frontend.url: '%env(resolve:PROCTORING_FRONTEND_URL)%'
+    proctoring.authorizationAwaiting.url: '%env(resolve:PROCTORING_AUTHORIZATION_AWAITING_URL)%'
+    oauth2_public_key_path: '%env(resolve:OAUTH2_PUBLIC_KEY_PATH)%'
+    oauth2_private_key_path: '%env(resolve:OAUTH2_PRIVATE_KEY_PATH)%'
+    oauth2_private_key_pass_phrase: '%env(resolve:OAUTH2_PRIVATE_KEY_PASS_PHRASE)%'
+    jwt.ttl: 300
+    # 24 hours to store memberships (HTTP Cache)
+    memberships.ttl: 0
+    automatic_authorization: '%env(default::AUTOMATIC_AUTHORIZATION)%'
+    dynamic_api_url: '%env(DYNAMIC_API_URL)%'
+    bigtable.column: '%env(default:bigtable.column.default:BIGTABLE_COLUMN)%'
+    bigtable.column.default: 'pr-acs'
+    bigtable.family: '%env(default:bigtable.family.default:BIGTABLE_FAMILY)%'
+    bigtable.family.default: 'pr-acs'
+    bigtable.prefix.tenantId: '%env(string:TENANT_ID_PREFIX)%'
+    deliverUrl: '%env(resolve:DELIVER_URL)%'
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        bind:
+            $proctoringAwaitAuthorizationUrl: '%proctoring.authorizationAwaiting.url%'
+            $dynamicApiUrl: '%dynamic_api_url%'
+            $bigtableColumn: '%bigtable.column%'
+            $bigtableFamily: '%bigtable.family%'
+            $tenantIdPrefix: '%bigtable.prefix.tenantId%'
+            string $deliverUrl: '%deliverUrl%'
+
+    App\:
+        resource: '../src/*'
+        exclude: '../src/{DependencyInjection,Entity,Migrations,Tests,Security/Exception,Kernel.php,Proto}'
+
+    App\Action\:
+        resource: '../src/Action'
+        tags: ['controller.service_arguments']
+
+    OAT\Library\Lti1p3Core\User\UserIdentityFactoryInterface:
+        class: OAT\Library\Lti1p3Core\User\UserIdentityFactory
+
+    OAT\Library\Lti1p3Nrps\Service\Client\MembershipServiceClient: ~
+
+    monolog.formatter.gcloud_json:
+        class: Monolog\Formatter\GoogleCloudLoggingFormatter
+
+    App\Logger\CorrelationIdProcessor:
+        tags:
+            - { name: monolog.processor, handler: main }
+
+    App\Contracts\LtiToolTranslatableMessageExceptionHandlerInterface:
+        class: App\Security\Exception\LtiExceptionHandler
+        arguments:
+            - '%env(resolve:PROCTORING_FRONTEND_URL)%'
+
+    OAT\Library\Lti1p3Core\Security\Jwt\Validator\ValidatorInterface $expiredTokenValidator: '@App\Security\JWT\Validator\ExpiredTokenValidator'
+
+    App\Contracts\Service\SessionControl\TestTakerConfigurableAuthorizationServiceInterface:
+        class: App\Service\SessionControl\TestTakerAuthorizationService
+        arguments:
+            - '%automatic_authorization%'
+
+    OAT\Library\Lti1p3Proctoring\Service\Client\AcsServiceClient: ~
+
+    OAT\Bundle\BigtableDocumentManagerBundle\Configuration\ConfigurationProviderInterface:
+        class: App\DocumentManager\Configuration\DefaultConfigurationProvider
+
+    OAT\Bundle\ElasticsearchDocumentManagerBundle\Configuration\ConfigurationProviderInterface:
+        class: App\DocumentManager\Configuration\DefaultConfigurationProvider
+
+    App\FeatureFlag\FeatureFlagServiceInterface:
+        class: App\FeatureFlag\FeatureFlagService
+
+    grpc.credentials.insecure:
+        class: Grpc\ChannelCredentials
+        factory: [ 'Grpc\ChannelCredentials', 'createInsecure' ]
+
+    Storer\StorerServiceClient:
+        arguments:
+            - '%env(resolve:ACS_STORER_GRPC_URL)%'
+            - credentials: '@grpc.credentials.insecure'
+
+    document_assessment_repository:
+        class: App\Repository\DocumentAssessmentRepository
+
+    storer_assessment_repo:
+        class: App\Repository\AssessmentRepository
+    App\Repository\Contract\AcsReadRepositoryInterface: '@document_assessment_repository'
+    App\Repository\Contract\AcsWriteRepositoryInterface: '@document_assessment_repository'
+    App\Repository\Contract\AssessmentRepositoryInterface: '@document_assessment_repository'
+

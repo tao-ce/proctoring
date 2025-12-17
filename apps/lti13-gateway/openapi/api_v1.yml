@@ -1,0 +1,170 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+openapi: 3.0.3
+info:
+    title: TAO LTI 1.3 Proctoring PHP Backend
+    version: v1
+servers:
+    -   url: http://localhost:8004
+        description: Local (docker)
+paths:
+    /api/v1/lti-launch:
+        get:
+            summary: Process LTI 1.3 request endpoint
+            description: Process LTI 1.3 request, generation of new access token based on provided data and redirect to the target URL
+            operationId: LtiLaunchAction
+            tags:
+                - Authentication
+            parameters:
+                -   in: query
+                    name: id_token
+                    required: true
+                    schema:
+                        type: string
+                    description: The LTI 1.3 signed parameters
+            responses:
+                302:
+                    description: Success redirect response with new generated `accessToken` as query parameters of the target URL.
+                    headers:
+                        Location:
+                            description: Target URL for redirection
+                            schema:
+                                type: string
+                400:
+                    $ref: '#/components/responses/BadRequestResponse'
+                401:
+                    $ref: '#/components/responses/UnauthorizedResponse'
+                500:
+                    $ref: '#/components/responses/InternalServerErrorResponse'
+        post:
+            summary: Process LTI 1.3 request endpoint
+            description: Process LTI 1.3 request, generation of new access token based on provided data and redirect to the target URL
+            operationId: LtiLaunchActionPost
+            tags:
+                - Authentication
+            requestBody:
+                required: true
+                content:
+                    application/signed-exchange:
+                        schema:
+                            type: object
+                            properties:
+                                id_token:
+                                    type: string
+                            required:
+                                - id_token
+            responses:
+                302:
+                    description: Success redirect response with new generated `accessToken` as query parameters of the target URL.
+                    headers:
+                        Location:
+                            description: Target URL for redirection
+                            schema:
+                                type: string
+                400:
+                    $ref: '#/components/responses/BadRequestResponse'
+                401:
+                    $ref: '#/components/responses/UnauthorizedResponse'
+                500:
+                    $ref: '#/components/responses/InternalServerErrorResponse'
+    /api/v1/refreshAccessToken:
+        post:
+            summary: Process LTI 1.3 request endpoint
+            description: Refresh an access token validated by registration_id claims
+            operationId: RefreshAccessToken
+            tags:
+                - Authentication
+            parameters:
+                - in: header
+                  name: authorization
+                  schema:
+                      type: string
+                      format: jwt
+                  required: true
+                  description: accessToken
+            responses:
+                200:
+                    description: Success token refresh response with new generated `accessToken`.
+                    headers:
+                        Location:
+                            description: Target URL for redirection
+                            schema:
+                                type: string
+                400:
+                    $ref: '#/components/responses/BadRequestResponse'
+                401:
+                    $ref: '#/components/responses/UnauthorizedResponse'
+                405:
+                    $ref: '#/components/responses/BadMethodResponse'
+                500:
+                    $ref: '#/components/responses/InternalServerErrorResponse'
+components:
+    schemas:
+        BadRequest:
+            type: object
+            properties:
+                error:
+                    type: object
+                    properties:
+                        message:
+                            description: The request does not contain expected parameters.
+                            example: 'Bad request'
+                            type: string
+        Unauthorized:
+            type: object
+            properties:
+                error:
+                    type: object
+                    properties:
+                        message:
+                            description: The request cannot be authenticated, usually wrong token.
+                            example: 'Unauthorized'
+                            type: string
+        BadMethod:
+            type: object
+            properties:
+                error:
+                    type: object
+                    properties:
+                        message:
+                            description: The api is restricted to another HTTP method.
+                            example: 'Bad method'
+                            type: string
+
+        Error:
+            type: object
+            properties:
+                error:
+                    type: object
+                    properties:
+                        message:
+                            description: Error message
+                            example: 'Internal server error'
+                            type: string
+    responses:
+        UnauthorizedResponse:
+            description: Unauthorized
+            content:
+                application/json:
+                    schema:
+                        $ref: '#/components/schemas/Unauthorized'
+        BadMethodResponse:
+            description: Unauthorized
+            content:
+                application/json:
+                    schema:
+                        $ref: '#/components/schemas/BadMethod'
+        BadRequestResponse:
+            description: Bad request
+            content:
+                application/json:
+                    schema:
+                        $ref: '#/components/schemas/BadRequest'
+        InternalServerErrorResponse:
+            description: Internal server error
+            content:
+                application/json:
+                    schema:
+                        $ref: '#/components/schemas/Error'

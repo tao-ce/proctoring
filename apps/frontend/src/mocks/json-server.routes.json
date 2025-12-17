@@ -1,0 +1,6 @@
+{
+    "/init": "/init",
+    "/api/v1/auth/refresh-tokens": "/refreshAccessToken",
+    "/api/v1/actions/acs": "/acs",
+    "/sessions\\?context_ids=:id": "/sessions-:id"
+}

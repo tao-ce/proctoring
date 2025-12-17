@@ -1,0 +1,119 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ErrorPopup component if error prop is provided - outputs it via console.error 1`] = `
+<body>
+  <div>
+    <div
+      class="modal-wrapper"
+    >
+      <div
+        class="modal-background light"
+      />
+       
+      <div
+        aria-modal="true"
+        class="modal-positioning"
+      >
+        <div
+          aria-describedby="tao-description-123"
+          aria-labelledby="tao-heading-123"
+          class="dialog inverted"
+          role="dialog"
+          tabindex="-1"
+        >
+           
+          <h2
+            class="ui-heading"
+            id="tao-heading-123"
+          >
+            Error
+          </h2>
+           
+          <div
+            id="tao-description-123"
+          >
+            <p>
+              Error message
+            </p>
+          </div>
+           
+           
+          <div
+            class="actions aligned-end"
+          >
+            <button
+              class="actionable primary pill medium fullwidth"
+              type="button"
+            >
+               
+               
+              OK
+            </button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    
+  </div>
+</body>
+`;
+
+exports[`ErrorPopup component renders 1`] = `
+<body>
+  <div>
+    <div
+      class="modal-wrapper"
+    >
+      <div
+        class="modal-background light"
+      />
+       
+      <div
+        aria-modal="true"
+        class="modal-positioning"
+      >
+        <div
+          aria-describedby="tao-description-123"
+          aria-labelledby="tao-heading-123"
+          class="dialog inverted"
+          role="dialog"
+          tabindex="-1"
+        >
+           
+          <h2
+            class="ui-heading"
+            id="tao-heading-123"
+          >
+            Error
+          </h2>
+           
+          <div
+            id="tao-description-123"
+          >
+            <p>
+              popup for test
+            </p>
+          </div>
+           
+           
+          <div
+            class="actions aligned-end"
+          >
+            <button
+              class="actionable primary pill medium fullwidth"
+              type="button"
+            >
+               
+               
+              OK
+            </button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    
+  </div>
+</body>
+`;

@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`visual test renders 1`] = `
+<body>
+  <div>
+    <div
+      class="ribbon-container"
+    >
+      <div
+        class="ribbon loading"
+      >
+        <div
+          class="ribbon-content"
+        >
+          <div
+            aria-live="assertive"
+            class="loading-wrapper smallest"
+            role="status"
+          >
+            <div
+              class="loading"
+            />
+             
+            <div
+              class="content"
+            >
+              <p
+                class="visually-hidden"
+              >
+                Content is loading
+              </p>
+            </div>
+          </div>
+           
+          <span
+            class="ribbon-message"
+          >
+            No internet connection. Trying to reconnect.
+          </span>
+          
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</body>
+`;

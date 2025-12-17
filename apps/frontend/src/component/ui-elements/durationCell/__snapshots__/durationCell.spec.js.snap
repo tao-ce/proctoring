@@ -1,0 +1,205 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DurationCell renders duration from milliseconds 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        26 minutes
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        26min
+      </span>
+       
+    </span>
+     
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders duration from string 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        4 hours
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        4h
+      </span>
+       
+    </span>
+     
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders duration till current timestamp 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        1 day
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        1d
+      </span>
+       
+    </span>
+     
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders empty value 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        none
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        -
+      </span>
+       
+    </span>
+     
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders with extra 0 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        22 minutes, additional time 0 seconds
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        22min (+ 0s)
+      </span>
+       
+    </span>
+     
+    <span
+      class="level"
+    >
+      section
+    </span>
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders with extra 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        0 seconds, additional time 45 seconds
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        0s (+ 45s)
+      </span>
+       
+    </span>
+     
+    <span
+      class="level"
+    >
+      delivery
+    </span>
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders with inline timer level 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        0 seconds
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        0s
+      </span>
+       
+    </span>
+     
+    <span
+      class="level"
+    >
+      delivery
+    </span>
+    
+  </div>
+</body>
+`;
+
+exports[`DurationCell renders with timer level 1`] = `
+<body>
+  <div>
+    <span>
+      <span
+        class="visually-hidden"
+      >
+        22 minutes
+      </span>
+       
+      <span
+        aria-hidden="true"
+      >
+        22min
+      </span>
+       
+    </span>
+     
+    <span
+      class="level"
+    >
+      section
+    </span>
+    
+  </div>
+</body>
+`;

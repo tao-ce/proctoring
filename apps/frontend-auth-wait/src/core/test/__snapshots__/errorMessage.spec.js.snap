@@ -1,0 +1,113 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`getErrorMessage returns mesage for http status 401 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 403 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 404 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 408 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 409 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 429 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 500 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 503 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns mesage for http status 504 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns offline message if offline 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns offline message if offline 2`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns unexpected error message by default 1`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns unexpected error message by default 2`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;
+
+exports[`getErrorMessage returns unexpected error message by default 3`] = `
+Object {
+  "cause": "Sorry, an unexpected error happened.",
+  "remediation": "Please reload the page or contact your administrator.",
+  "title": "Unexpected error.",
+}
+`;

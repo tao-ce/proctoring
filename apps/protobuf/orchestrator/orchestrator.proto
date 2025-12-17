@@ -1,0 +1,37 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+syntax = "proto3";
+package orchestrator;
+
+import "google/protobuf/wrappers.proto";
+
+option go_package = "github.com/oat-sa/proctoring/apps/protobuf/orchestrator";
+
+service OrchestratorService {
+    rpc GetEndpoint(EndpointRequest) returns (EndpointResponse) {};
+    rpc Connect(ConnectionRequest) returns (ConnectionResponse) {};
+    rpc Disconnect(ConnectionRequest) returns (ConnectionResponse) {};
+}
+
+message EndpointRequest {
+    string session_id = 1;
+    string tenantId = 2;
+    string contextId = 3;
+}
+
+message EndpointResponse {
+    string websocketURL = 1;
+}
+
+message ConnectionRequest {
+    string connectionId = 1;
+    string tenantId = 2;
+    string contextId = 3;
+    string serverUrl = 4;
+}
+
+message ConnectionResponse {
+    google.protobuf.BoolValue result = 1;
+}

@@ -1,0 +1,52 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+lti1p3:
+    key_chains:
+        kid1:
+            key_set_name: "kid1"
+            public_key: "file://%oauth2_public_key_path%"
+            private_key: "file://%oauth2_private_key_path%"
+            private_key_passphrase: "%oauth2_private_key_pass_phrase%"
+    platforms:
+        proctoringPlatform:
+            name: "Proctoring Platform"
+            audience: "https://lti-udir-qa.staging.gcp.taocloud.org"
+            oidc_authentication_url: "http://lti13.docker.localhost/lti1p3/oidc/authentication"
+            oauth2_access_token_url: "http://lti13.docker.localhost/lti1p3/auth/platformKey/token"
+        demoPlatform:
+            name: "Demo platform"
+            audience: "http://localhost:8888/platform"
+            oidc_authentication_url: "http://localhost:8888/lti1p3/oidc/authentication"
+            oauth2_access_token_url: "http://localhost:8888/lti1p3/auth/kid1/token"
+    tools:
+        local:
+            name: "Proctoring Tool"
+            audience: "http://localhost:8004"
+            oidc_initiation_url: "http://localhost:8004/lti1p3/oidc/initiation"
+            launch_url: "http://localhost:8004/api/v1/lti1p3/launch"
+            deep_linking_url: ~
+    registrations:
+        proctoring:
+            client_id: "udir_demo"
+            platform: "proctoringPlatform"
+            tool: "local"
+            deployment_ids:
+                - "1"
+                - "2"
+                - "3"
+            platform_key_chain: "kid1"
+            tool_key_chain: "kid1"
+            platform_jwks_url: ~
+            tool_jwks_url: "http://localhost:8004/lti1p3/.well-known/jwks/kid1.json"
+        demoApp:
+            client_id: "toto-client-id-2"
+            platform: "demoPlatform"
+            tool: "local"
+            deployment_ids:
+                - "1"
+            platform_key_chain: ~
+            tool_key_chain: "kid1"
+            platform_jwks_url: "http://localhost:8888/lti1p3/.well-known/jwks/demoapp.json"
+            tool_jwks_url: "http://localhost:8004/lti1p3/.well-known/jwks/kid1.json"

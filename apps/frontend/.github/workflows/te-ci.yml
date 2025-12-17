@@ -1,0 +1,302 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+# Link: https://github.com/oat-sa/ci-pipelines/releases/tag/ci-v0.0.1
+# Version: ci-v0.0.1
+# Timestamp: 2021-03-04T16:39:24Z
+# Authors: #squad-technical-enablers
+# 
+# Disclaimer
+# ==========
+# 
+# This file is added through an automatic PR from oat-sa/ci-pipelines; it is strongly discouraged to edit it manually.
+# Please contact authors for any feature requests.
+# 
+name: Build image 
+
+on:
+  push:
+    branches:
+      - master
+      - main
+      - develop
+      - feature/**
+      - feat/**
+      - fix/**
+    tags: ['*']
+
+
+###########################################################################################
+###      To overload - some - env, create a file in /ci/<jobs>.matrix.json              ###
+### C.f. https://github.com/oat-sa/ci-pipelines/tree/master/gh-actions/examples/config  ###
+###########################################################################################
+
+env:
+  # GCR Prefix where to push the image once built
+  DEFAULT_IMAGE_PATH_PREFIX: ${{ secrets.GCR_ARTEFACTS_PATH }}
+  # Authors (ideally the squad channel to track back from the image metadata)
+  DEFAULT_AUTHORS: '#squad-technical-enablers'
+  DEFAULT_RELEASE_TAG: latest
+  DEFAULT_CONTEXT: .
+  DEFAULT_DOCKERFILE_PATH: ./Dockerfile
+
+################################################################################
+###    DO NOT CHANGE ANYTHING BELOW THIS LINE                                ###
+################################################################################
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      build-matrix: ${{ steps.load-build-matrix.outputs.matrix }}
+      rollout-matrix: ${{ steps.load-rollout-matrix.outputs.matrix }}
+      is-empty-rollout-matrix: ${{ steps.load-rollout-matrix.outputs.empty_matrix }}
+    steps:
+    ### Clone repo source
+    - name: Clone source code
+      uses: actions/checkout@v2
+
+    - name: Load build matrix
+      id: load-build-matrix
+      env:
+        BUILD_MATRIX_FILE: ./ci/build.matrix.json
+      run: |
+        [[ -f ${BUILD_MATRIX_FILE} ]] || {
+          echo "No Build Matrix ${BUILD_MATRIX_FILE} available. Using a default."
+          IMAGE_NAME=$(echo ${{ github.repository }}| cut -f2 -d/)
+          mkdir -p $(dirname ${BUILD_MATRIX_FILE})
+          cat <<EOF >${BUILD_MATRIX_FILE}
+            { "include":[ {"app": "${IMAGE_NAME}"} ] }
+        EOF
+        }
+        jq . ${BUILD_MATRIX_FILE} || {
+          echo "${BUILD_MATRIX_FILE} has a wrong JSON format. Exiting."
+          exit 6
+        }
+        echo "::set-output name=matrix::$(jq -rc . ${BUILD_MATRIX_FILE})"
+
+    - name: Load rollout matrix
+      id: load-rollout-matrix
+      env:
+        ROLLOUT_MATRIX_FILE: ./ci/rollout.matrix.json
+      run: |
+        echo "::set-output name=empty_matrix::false"
+        [[ -f ${ROLLOUT_MATRIX_FILE} ]] || {
+          echo "No ROLLOUT Matrix ${ROLLOUT_MATRIX_FILE} available. Skipping rollout."
+          cat <<EOF >${ROLLOUT_MATRIX_FILE}
+        { "include":[ {"rollout": "off"} ] }
+        EOF
+          echo "::set-output name=empty_matrix::true"
+        }
+        jq . ${ROLLOUT_MATRIX_FILE} || {
+          echo "${ROLLOUT_MATRIX_FILE} has a wrong JSON format. Exiting."
+          exit 6
+        }
+        echo "::set-output name=matrix::$(jq -rc . ${ROLLOUT_MATRIX_FILE})"
+
+
+  build:
+    needs: [setup]
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix: ${{ fromJSON(needs.setup.outputs.build-matrix) }}
+
+    env:
+      IMAGE_NAME: ${{ matrix.app }}
+      IMAGE_PATH_PREFIX: ${{ matrix.image-path-prefix }}
+      DOCKERFILE_PATH: ${{ matrix.dockerfile-path }}
+      TARGET: ${{ matrix.target }}
+      CONTEXT: ${{ matrix.context}}
+      RELEASE_TAG: ${{ matrix.release-tag}}
+      AUTHORS: ${{ matrix.authors}}
+
+    steps:
+    ### Clone repo source
+    - name: Clone source code
+      uses: actions/checkout@v2
+
+    ### Interpolate variables from matrix
+    - name: Interpolate variables
+      env:
+        ENV_FILE: ci/${{ github.job }}.env
+      run: |
+        cat <<EOF >> $GITHUB_ENV
+        IMAGE_NAME=${{ matrix.app }}
+        IMAGE_PATH_PREFIX=${IMAGE_PATH_PREFIX:-${{ env.DEFAULT_IMAGE_PATH_PREFIX }}}
+        DOCKERFILE_PATH=${DOCKERFILE_PATH:-${{env.DEFAULT_DOCKERFILE_PATH }}}
+        CONTEXT=${CONTEXT:-${{ env.DEFAULT_CONTEXT }}}
+        RELEASE_TAG=${RELEASE_TAG:-${{ env.DEFAULT_RELEASE_TAG }}}
+        AUTHORS=${AUTHORS:-${{ env.DEFAULT_AUTHORS }}}
+        EOF
+        mkdir -p ci/.tmp/artifact
+        cat >ci/.tmp/artifact/name <<EOF
+        ${IMAGE_PATH_PREFIX:-${{ env.DEFAULT_IMAGE_PATH_PREFIX }}}${{ matrix.app }}
+        EOF
+
+    ### Prepare tags for branch build 
+    - name: Branch build
+      if: startsWith(github.ref, 'refs/heads')
+      run: |
+        VERSION=$(echo ${{ github.ref }}| sed -e 's@^refs/heads/@@')
+        cat <<EOF >> $GITHUB_ENV
+        VERSION=${VERSION}
+        TAGS<<EOT
+        ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${{ github.sha }}
+        ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:$(echo ${VERSION} | sed -e 's@^[^0-9a-zA-Z_]*@@' -e 's@[^0-9a-zA-Z_.-]@_@g' | head -c128 )
+        EOT
+        EOF
+    ### Prepare tags for Tag release build
+    - name: Tag release build
+      if: startsWith(github.ref, 'refs/tags')
+      run: |
+        VERSION=$(echo ${{ github.ref }}| sed -e s@^refs/tags/@@)
+        cat <<EOF >> $GITHUB_ENV
+        VERSION=${VERSION}
+        TAGS<<EOT
+        ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${{ env.RELEASE_TAG }}
+        ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${{ github.sha }}
+        ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${VERSION}
+        EOT
+        EOF
+    ### Setup cache layers for Docker
+    - name: Cache Docker layers
+      uses: actions/cache@v2
+      with:
+        path: /tmp/.buildx-cache
+        key: ${{ runner.os }}-${{hashFiles('ci/.tmp/artifact/name')}}-buildx-${{ github.sha }}
+        restore-keys: |
+          ${{ runner.os }}-${{hashFiles('ci/.tmp/artifact/name')}}-buildx-
+ 
+    ### Prepare Docker toolchain 
+    - name: Set up Docker Buildx
+      id: buildx
+      uses: docker/setup-buildx-action@v1
+      with:
+        version: latest
+
+    ### Provision secrets for docker
+    - name: Provision secret for docker
+      run: |
+        mkdir -p /tmp/secrets
+        cat <<EOF >/tmp/secrets/SSH_KEY
+        ${{ secrets.BUILD_SSH_KEY }}
+        EOF
+
+    ### Prepare gcloud toolchain 
+    - name: Setup gcloud CLI
+      uses: google-github-actions/setup-gcloud@2eacbe9af2a0b29f4081be4836b6e59da6e59018 # commit on master @12.02.2021
+      with:
+          project_id: ${{ secrets.GCR_ARTEFACTS_PROJECT }}
+          service_account_key: ${{ secrets.GCR_ARTEFACTS_CREDENTIALS }}
+          export_default_credentials: true
+          credentials_file_path: /tmp/secrets/gcloud
+
+    ### Authenticate against GCR
+    - run: |
+        gcloud auth configure-docker
+
+    ### Fetch build timestamp
+    - name: Get build timestamp
+      run: echo "BUILD_TS=$(date +'%Y-%m-%dT%H:%M:%SZ')" >>$GITHUB_ENV
+
+    ### Build and push the image
+    - uses: docker/build-push-action@v2.3.0
+      with:
+        context: ${{ env.CONTEXT }}
+        file: ${{ env.DOCKERFILE_PATH }}
+        target: ${{ env.TARGET }}
+        push: true
+        cache-from: |
+          type=local,src=/tmp/.buildx-cache
+        cache-to: |
+          type=local,mode=max,dest=/tmp/.buildx-cache-new
+        tags: ${{ env.TAGS }}
+        labels: |
+          org.label-schema.build-date=${{ env.BUILD_TS }}
+          org.label-schema.vcs-ref=${{ github.sha }}
+          org.label-schema.url=https://github.com/${{ github.repository }}
+          org.label-schema.vcs-url=https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          org.label-schema.name=${{ env.IMAGE_NAME }}
+          org.label-schema.version=${{ env.VERSION }}
+          org.opencontainers.image.created=${{ env.BUILD_TS }}
+          org.opencontainers.image.revision=${{ github.sha }}
+          org.opencontainers.image.url=https://github.com/${{ github.repository }}
+          org.opencontainers.image.source=https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          org.opencontainers.image.title=${{ env.IMAGE_NAME }}
+          org.opencontainers.image.version=${{ env.VERSION }}
+          org.opencontainers.image.authors=${{ env.AUTHORS }}
+          github.ref=${{ github.ref }}
+          github.event_name=${{ github.event_name }}
+          github.event_path=${{ github.event_path }}
+          github.base_ref=${{ github.base_ref }}
+          github.head_ref=${{ github.head_ref }}
+          github.repository=${{ github.repository }}
+          github.action_path=${{ github.action_path }}
+          github.action=${{ github.action }}
+          github.sha=${{ github.sha }}
+        secrets: |
+          NPM_TOKEN=${{ secrets.BUILD_NPM_TOKEN }}
+        secret-files: |
+          SSH_KEY=/tmp/secrets/SSH_KEY
+    # Temp fix
+    # https://github.com/docker/build-push-action/issues/252
+    # https://github.com/moby/buildkit/issues/1896
+    - name: Move cache
+      run: |
+          rm -rf /tmp/.buildx-cache
+          mv /tmp/.buildx-cache-new /tmp/.buildx-cache
+    ### Cleanup secrets
+    - name: Cleanup secrets
+      if: ${{ always() }} || {{ failure() }}
+      run: |
+        rm -rf /tmp/secrets
+
+
+  rollout:
+    needs: [setup,build]
+    runs-on: ubuntu-latest
+
+    # Do not run if matrix is empty
+    if: "needs.setup.outputs.is-empty-rollout-matrix == 'false'"
+
+    strategy:
+      matrix: ${{ fromJSON(needs.setup.outputs.rollout-matrix) }}
+
+    env:
+      DEPLOYMENT: ${{ matrix.deployment }}
+      NAMESPACE: ${{ matrix.namespace }}
+      TRIGGER_REF: ${{ matrix.ref }}
+
+    steps:
+    ### Prepare gcloud toolchain 
+    - name: Prepare secrets directory
+      run: |
+        mkdir -p /tmp/secrets
+    - name: Setup gcloud CLI
+      uses: google-github-actions/setup-gcloud@2eacbe9af2a0b29f4081be4836b6e59da6e59018 # commit on master @12.02.2021
+      if: github.ref == matrix.ref
+      with:
+          project_id: ${{ secrets.GCR_PROJECT }}
+          service_account_key: ${{ secrets.GCR_SERVICE_KEY }}
+          export_default_credentials: true
+          credentials_file_path: /tmp/secrets/gcloud
+
+    - name: Configure GKE access
+      if: github.ref == matrix.ref
+      run: |
+        gcloud container clusters get-credentials ${{ secrets.GKE_CLUSTER_NAME }} \
+          --project ${{ secrets.GKE_PROJECT }} \
+          --zone europe-west1
+
+    - name: Rollout deployment
+      if: github.ref == matrix.ref
+      run: |
+        kubectl rollout restart deployment ${DEPLOYMENT} -n ${NAMESPACE}
+    
+    ### Cleanup secrets
+    - name: Cleanup secrets
+      if: ${{ always() }} || {{ failure() }}
+      run: |
+        rm -rf /tmp/secrets

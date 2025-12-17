@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: tao-ignite\n"
+"POT-Creation-Date: 2025-05-19 12:57\n"
+"PO-Revision-Date: 2025-07-09 01:05\n"
+"Last-Translator: \n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: tao-i18n-tools\n"
+"X-Crowdin-Project: tao-ignite\n"
+"X-Crowdin-Project-ID: 590903\n"
+"X-Crowdin-Language: fi\n"
+"X-Crowdin-File: /[oat-sa.proctoring] develop/apps/frontend-auth-wait/src/locale/messages.pot\n"
+"X-Crowdin-File-ID: 1165\n"
+
+#: ../component/ErrorPage.svelte:102
+msgid "Reload the page"
+msgstr "Lataa sivu uudelleen"
+
+#: ../component/Wait.svelte:53
+msgid "Your test is ready"
+msgstr "Testisi on valmis"
+
+#: ../component/Wait.svelte:57
+msgid "Start test"
+msgstr "Aloita testi"
+
+#: ../component/Wait.svelte:66
+msgid "Please wait"
+msgstr "Odota hetki"
+
+#: ../component/Wait.svelte:67
+msgid "Authorization in progress..."
+msgstr "Valtuutus käynnissä..."
+
+#: ../core/errorMessage.js:28
+msgid "Timeout"
+msgstr "Aikakatkaisu"
+
+#: ../core/errorMessage.js:31
+msgid "This page cannot be reached."
+msgstr "Sivua ei voi saavuttaa."
+
+#: ../core/errorMessage.js:34
+#: ../core/errorMessage.js:43
+#: ../core/errorMessage.js:76
+msgid "Please reload the page or contact your administrator."
+msgstr "Ole hyvä ja lataa sivu uudelleen tai ota yhteyttä järjestelmänvalvojaan."
+
+#: ../core/errorMessage.js:40
+msgid "No connection to the service."
+msgstr "Ei yhteyttä palveluun."
+
+#: ../core/errorMessage.js:49
+msgid "No internet connection."
+msgstr "Ei internet-yhteyttä."
+
+#: ../core/errorMessage.js:52
+msgid "Please check your internet connection or contact your test administrator."
+msgstr "Tarkista internet-yhteytesi tai ota yhteyttä testin ylläpitäjään."
+
+#: ../core/errorMessage.js:58
+msgid "Service busy."
+msgstr "Huolto on kiireinen."
+
+#: ../core/errorMessage.js:61
+msgid "The service is temporarily unavailable due to high traffic load."
+msgstr "Palvelu on tilapäisesti poissa käytöstä suuren liikenteen vuoksi."
+
+#: ../core/errorMessage.js:64
+msgid "Please wait for a few minutes and try again."
+msgstr "Odota muutama minuutti ja yritä uudelleen."
+
+#: ../core/errorMessage.js:70
+#: ../core/errorMessage.js:82
+msgid "Unexpected error."
+msgstr "Odottamaton virhe."
+
+#: ../core/errorMessage.js:73
+msgid "Sorry, an unexpected error happened."
+msgstr "Pahoittelut, odottamaton virhe tapahtui."
+
+#: ../core/errorMessage.js:85
+msgid "The system identified multiple active sessions."
+msgstr "Järjestelmä tunnisti useita aktiivisia istuntoja."
+
+#: ../core/errorMessage.js:88
+msgid "In order to continue where you left off, please click on the Reload button."
+msgstr "Voit jatkaa mihin jäit, klikkaa Lataa uudelleen -painiketta."
+

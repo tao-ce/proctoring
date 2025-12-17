@@ -1,0 +1,8 @@
+{
+    "include":[
+        {
+            "app":"proctoring/proctoring-lti-backend",
+            "authors":"#squad-proctoring"
+        }
+    ]
+}

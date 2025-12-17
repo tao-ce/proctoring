@@ -1,0 +1,51 @@
+{
+  "aliases": {},
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "id": {
+        "type": "keyword"
+      },
+      "context_id": {
+        "type": "keyword",
+        "index": false
+      },
+      "user_id": {
+        "type": "keyword",
+        "index": false
+      },
+      "resource_link": {
+        "type": "keyword",
+        "index": false
+      },
+      "tenant_id": {
+        "type": "keyword",
+        "index": false
+      },
+      "start_assessment_url": {
+        "type": "keyword",
+        "index": false
+      },
+      "assessment_control_url": {
+        "type": "keyword",
+        "index": false
+      },
+      "session_data": {
+        "type": "keyword",
+        "index": false
+      },
+      "attempt_number": {
+        "type": "integer",
+        "index": false
+      },
+      "actions": {
+        "type": "keyword",
+        "index": false
+      },
+      "assessment_status": {
+        "type": "integer",
+        "index": false
+      }
+    }
+  }
+}

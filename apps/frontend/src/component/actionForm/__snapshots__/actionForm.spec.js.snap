@@ -1,0 +1,433 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActionForm component rendering renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="shadows"
+            style="height: 572px; width: auto;"
+          >
+            <div
+              class="shadow left hidden"
+            />
+            <div
+              class="shadow right hidden"
+            />
+            <div
+              class="shadow top hidden"
+            />
+            <div
+              class="shadow bottom hidden"
+            />
+             
+            <div
+              class="scrollable-wrapper"
+              style="height: 572px; width: auto;"
+              tabindex="0"
+            >
+              <form>
+                <div
+                  class="form-header"
+                >
+                  <p>
+                    Report test taker: Zelda
+                  </p>
+                </div>
+                 
+                <div
+                  class="form-body"
+                >
+                   
+                  <div
+                    class="cause"
+                  >
+                    <div
+                      class="label-root fullwidth"
+                    >
+                      <label
+                        class="label-text"
+                        for="undefined"
+                      >
+                        Cause
+                         
+                        <abbr
+                          aria-hidden="true"
+                          title="required"
+                        >
+                          *
+                        </abbr>
+                      </label>
+                       
+                      <div
+                        class="label-content"
+                      >
+                        <div
+                          class="cause-dropdowns-container"
+                        >
+                          <span
+                            class="select height-medium required valid"
+                            style="--visible-options: 4; --space-above: 0px;"
+                          >
+                            <button
+                              aria-expanded="false"
+                              aria-haspopup="listbox"
+                              aria-label="Select an issue"
+                              aria-roledescription="Dropdown"
+                              title="Select an issue"
+                              type="button"
+                            >
+                              <span
+                                class="dropdown-placeholder"
+                              >
+                                Select an issue
+                              </span>
+                               
+                              <svg
+                                aria-hidden="true"
+                                class="icon medium"
+                                viewBox="0 0 16 16"
+                              >
+                                <title>
+                                  Down arrow icon
+                                </title>
+                                <path
+                                  d="M15.46 4.29A.51.51 0 0015 4H1a.5.5 0 00-.38.83l7 8a.51.51 0 00.76 0l7-8a.51.51 0 00.08-.54z"
+                                />
+                              </svg>
+                            </button>
+                             
+                            <span
+                              aria-hidden="true"
+                              class="listbox-wrapper visually-hidden"
+                            >
+                              <span
+                                aria-activedescendant=""
+                                aria-roledescription="dropdown list"
+                                class="listbox"
+                                role="listbox"
+                                tabindex="-1"
+                              >
+                                <span
+                                  class="scroll-child"
+                                />
+                                 
+                                <span
+                                  aria-selected="false"
+                                  class="option"
+                                  id="tao-option"
+                                  role="option"
+                                >
+                                  a
+                                </span>
+                                <span
+                                  aria-selected="false"
+                                  class="option"
+                                  id="tao-option"
+                                  role="option"
+                                >
+                                  b
+                                </span>
+                                <span
+                                  aria-selected="false"
+                                  class="option"
+                                  id="tao-option"
+                                  role="option"
+                                >
+                                  c
+                                </span>
+                                 
+                                <span
+                                  class="scroll-child"
+                                />
+                              </span>
+                            </span>
+                             
+                            <input
+                              aria-hidden="true"
+                              aria-labelledby="undefined"
+                              class="hidden-input"
+                              data-type="select"
+                              id="undefined"
+                              name=""
+                              required=""
+                              tabindex="-1"
+                              type="text"
+                            />
+                             
+                             
+                          </span>
+                           
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                   
+                  <div
+                    class="commentary"
+                  >
+                    <div>
+                      <div
+                        class="label-root fullwidth"
+                      >
+                        <label
+                          class="label-text"
+                        >
+                          Commentary / Reason
+                           
+                          <abbr
+                            aria-hidden="true"
+                            title="required"
+                          >
+                            *
+                          </abbr>
+                        </label>
+                         
+                        <div
+                          class="label-content"
+                        >
+                          <label
+                            class="fullwidth"
+                          >
+                            <div
+                              class="label-text visually-hidden"
+                            >
+                              Textarea
+                               
+                            </div>
+                             
+                            <div
+                              class="positioning-wrapper"
+                            >
+                              <textarea
+                                class="resize-none"
+                                cols="25"
+                                required=""
+                                rows="3"
+                              />
+                            </div>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                   
+                  <div
+                    class="time"
+                  >
+                    <div
+                      class="label-root fullwidth"
+                    >
+                      <label
+                        class="label-text"
+                        for="tao-option"
+                      >
+                        Time
+                         
+                      </label>
+                       
+                      <div
+                        class="label-content"
+                      >
+                        <div
+                          class="time-inputs-container"
+                        >
+                          <div
+                            class="timer-radio-container"
+                          >
+                            <div
+                              class="radio-group grid"
+                              style="--rowNum: 1; --colNum: 2;"
+                            >
+                              <div
+                                class="radio"
+                              >
+                                <input
+                                  aria-labelledby="undefined"
+                                  id="tao-option"
+                                  type="radio"
+                                  value="current"
+                                />
+                                 
+                                <label
+                                  class="radio-label"
+                                  for="tao-option"
+                                >
+                                  <svg
+                                    class="radio-button"
+                                    viewBox="0 0 16 16"
+                                  >
+                                    <title>
+                                      Radio button
+                                    </title>
+                                    <circle
+                                      class="radio-check"
+                                      cx="8"
+                                      cy="8"
+                                      r="4"
+                                    />
+                                    <circle
+                                      class="radio-border"
+                                      cx="8"
+                                      cy="8"
+                                      fill="none"
+                                      r="7"
+                                      stroke-width="2"
+                                    />
+                                  </svg>
+                                   
+                                  <span
+                                    class="radio-label-text"
+                                  >
+                                    Current time
+                                  </span>
+                                </label>
+                                 
+                              </div>
+                              <div
+                                class="radio"
+                              >
+                                <input
+                                  aria-labelledby="undefined"
+                                  id="tao-option"
+                                  type="radio"
+                                  value="manual"
+                                />
+                                 
+                                <label
+                                  class="radio-label"
+                                  for="tao-option"
+                                >
+                                  <svg
+                                    class="radio-button"
+                                    viewBox="0 0 16 16"
+                                  >
+                                    <title>
+                                      Radio button
+                                    </title>
+                                    <circle
+                                      class="radio-border"
+                                      cx="8"
+                                      cy="8"
+                                      fill="none"
+                                      r="7"
+                                      stroke-width="2"
+                                    />
+                                  </svg>
+                                   
+                                  <span
+                                    class="radio-label-text"
+                                  >
+                                    Manual time
+                                  </span>
+                                </label>
+                                 
+                              </div>
+                            </div>
+                          </div>
+                           
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 
+                <div
+                  class="form-footer"
+                >
+                  <button
+                    aria-label="Cancel"
+                    class="actionable secondary pill medium"
+                    type="button"
+                  >
+                     
+                     
+                    Cancel
+                  </button>
+                   
+                  <button
+                    aria-disabled="true"
+                    aria-label="Report"
+                    class="actionable primary pill medium"
+                    disabled=""
+                    type="submit"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="icon medium"
+                      viewBox="0 0 16 16"
+                    >
+                      <title>
+                        Flag outline icon
+                      </title>
+                      <path
+                        d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                      />
+                    </svg>
+                     
+                     
+                    Report
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+     
+    
+  </div>
+</body>
+`;

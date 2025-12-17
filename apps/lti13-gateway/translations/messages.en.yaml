@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+#application messages:
+lti:
+  error:
+    invalid_token: 'Authorization token is missing or invalid.'
+    invalid_request: 'Request is missing the authorization header.'
+    no_context_id: 'Cannot load the Test-taker list. Sorry, we cannot start the proctoring tool. Please contact your administrator.'
+    invalid_tenant_id: 'Cannot find the associated tenant id.'
+    invalid_allow_display_all_type: 'groups.allowDisplayAll must be a boolean.'
+    invalid_all_contexts: 'groups.allContexts must be an array of objects with id and label'
+    no_all_contexts_elements: 'groups.allContexts must have at least one element'
+    jwt_token_build: 'Cannot build the JWT token.'
+
+    default: 'Proctoring tool not available. Sorry, we cannot start the proctoring tool. Please try again or contact your administrator.'
+runtime:
+  error:
+    missing_message: 'Required parameter "registration" is missing.'
+    missing_url:  'Required parameter "url" is missing.'
+nrps:
+  error:
+    default: 'Cannot load the attendance list. Sorry, we cannot start the proctoring tool. Please try again or contact your administrator.'
+frontend:
+  error:
+    title: 'Internal server error'
+acs:
+  error:
+    actions: 'Action is unsupported.'
+    search: 'ACS payload not found for the test session.'
+    invalid_context_id: 'You are not allowed to perform the action on that test session.'
+    failed_request: 'The call to the ACS service was unsuccessful. Please try again or contact your administrator.'

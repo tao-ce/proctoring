@@ -1,0 +1,386 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+# Link: https://github.com/oat-sa/ci-pipelines/releases/tag/ci-v1.1.18
+# Version: ci-v1.1.18
+# Timestamp: 2022-07-04T13:58:24Z
+# Authors: #squad-foundations
+#
+# Disclaimer
+# ==========
+#
+# This file is added through an automatic PR from oat-sa/ci-pipelines; it is strongly discouraged to edit it manually.
+# Please contact authors for any feature requests.
+#
+name: Build image
+
+on:
+    push:
+        branches:
+            - master
+            - main
+            - develop
+            - feature/**
+            - feat/**
+            - fix/**
+            - release-*
+        tags: ['*']
+
+###########################################################################################
+###      To overload - some - env, create a file in /ci/<jobs>.matrix.json              ###
+### C.f. https://github.com/oat-sa/ci-pipelines/tree/master/gh-actions/examples/config  ###
+###########################################################################################
+
+env:
+    # Enable this flag manually for a dynamic monorepo build
+    MONOREPO: false
+    # GCR Prefix where to push the image once built
+    DEFAULT_IMAGE_PATH_PREFIX: ${{ secrets.GCR_ARTEFACTS_PATH }}
+    # Authors (ideally the squad channel to track back from the image metadata)
+    DEFAULT_AUTHORS: '#squad-technical-enablers'
+    DEFAULT_RELEASE_TAG: latest
+    DEFAULT_CONTEXT: .
+    DEFAULT_DOCKERFILE_PATH: ./Dockerfile
+    DEFAULT_PUSH: true
+
+################################################################################
+###    DO NOT CHANGE ANYTHING BELOW THIS LINE                                ###
+################################################################################
+
+jobs:
+    setup:
+        runs-on: ubuntu-20.04
+        outputs:
+            build-matrix: ${{ steps.load-build-matrix.outputs.matrix }}
+            apps-changed: ${{ steps.identify-changed-apps.outputs.apps_changed }}
+            monorepo: ${{ steps.repo-strategy.outputs.monorepo }}
+        steps:
+            - name: Clone source code
+              uses: actions/checkout@v2
+              with:
+                  fetch-depth: '0'
+
+            # workaround for `env` context issues in expressions
+            # https://github.com/actions/runner/issues/480
+            - name: Repo strategy
+              id: repo-strategy
+              run: |
+                  echo "MONOREPO: ${{ env.MONOREPO }}"
+                  echo "::set-output name=monorepo::${{ env.MONOREPO }}"
+
+            - name: Identify changed applications
+              id: identify-changed-apps
+              run: |
+                  # BC with multirepos
+                  [ "${{ env.MONOREPO }}" = "false" ] && {
+                    echo "Monorepo mode is OFF, building everything following recipes from build.matrix.json (or default settings)"
+                    [ -f ci/build.matrix.json ] && cp ci/build.matrix.json ci/auto_adjusted_build.matrix.json
+                    exit 0
+                  }
+
+                  rm -f changed.apps.ci
+
+                  ref=$(echo "${{ github.ref }}" | cut -d/ -f3-)
+                  before=${{ github.event.before }}
+                  after=${{ github.event.after }}
+
+                  # First pushed commit in branch, lets build the baseline
+                  [ $before = "0000000000000000000000000000000000000000" ] && {
+                    cp ci/build.matrix.json ci/auto_adjusted_build.matrix.json
+                    echo "::set-output name=apps_changed::true"
+                    echo "First time, building all images..."
+                    exit 0
+                  }
+
+                  # Subsequent pushes, determine changed apps since last push event
+                  diff=$(git --no-pager diff $before...$after --name-only)
+
+                  jq '.include[]."app-path"' ci/build.matrix.json -r | uniq | while IFS='$\n' read -r appPath; do
+                    echo "$diff" | grep -q "^$appPath" && {
+                      echo ".\"app-path\"==\"$appPath\"" >> changed.apps.ci.raw
+                    } || true
+                  done
+
+                  [ -f changed.apps.ci.raw ] && {
+                    cat changed.apps.ci.raw | uniq > changed.apps.ci
+                    appSelector=$(cat changed.apps.ci | sed -e ':a' -e 'N' -e '$!ba' -e 's/\n/ or /g')
+                    jq ".include[] | select(${appSelector})" ci/build.matrix.json | jq -n '[inputs] | {"include": .}' > ci/auto_adjusted_build.matrix.json
+
+                    echo "USING ADJUSTED BUILD MATRIX TO DISPATCH IMAGE BUILD:"
+                    cat ci/auto_adjusted_build.matrix.json
+                    echo "::set-output name=apps_changed::true"
+                  } || {
+                    echo "No app got changed, no image build will be triggered"
+                    echo "::set-output name=apps_changed::false"
+                    exit 0
+                  }
+
+            - name: Load build matrix
+              id: load-build-matrix
+              env:
+                  BUILD_MATRIX_FILE: ci/auto_adjusted_build.matrix.json
+              run: |
+                  [[ -f ${BUILD_MATRIX_FILE} ]] || {
+                    echo "No Build Matrix ${BUILD_MATRIX_FILE} available. Using a default."
+                    IMAGE_NAME=$(echo ${{ github.repository }}| cut -f2 -d/)
+                    mkdir -p $(dirname ${BUILD_MATRIX_FILE})
+                    cat <<EOF >${BUILD_MATRIX_FILE}
+                      { "include":[ {"app": "${IMAGE_NAME}"} ] }
+                  EOF
+                  }
+                  jq . ${BUILD_MATRIX_FILE} || {
+                    echo "${BUILD_MATRIX_FILE} has a wrong JSON format. Exiting."
+                    exit 6
+                  }
+                  echo "::set-output name=matrix::$(jq -rc . ${BUILD_MATRIX_FILE})"
+
+    build:
+        needs: [setup]
+        runs-on: ubuntu-20.04
+
+        if: ${{ needs.setup.outputs.apps-changed == 'true' || needs.setup.outputs.monorepo == 'false' }}
+
+        strategy:
+            matrix: ${{ fromJSON(needs.setup.outputs.build-matrix) }}
+            fail-fast: false
+
+        env:
+            IMAGE_NAME: ${{ matrix.app }}
+            APP_PATH: ${{ matrix.app-path }}
+            IMAGE_PATH_PREFIX: ${{ matrix.image-path-prefix }}
+            DOCKERFILE_PATH: ${{ matrix.dockerfile-path }}
+            TARGET: ${{ matrix.target }}
+            CONTEXT: ${{ matrix.context}}
+            PUSH: ${{ matrix.push }}
+            RELEASE_TAG: ${{ matrix.release-tag}}
+            AUTHORS: ${{ matrix.authors}}
+            BUILD_ARGS: ${{ matrix.args }}
+
+        steps:
+            ### Clone repo source
+            - name: Clone source code
+              uses: actions/checkout@v2
+              with:
+                  fetch-depth: 0
+
+            ### Interpolate variables from matrix
+            - name: Interpolate variables
+              env:
+                  ENV_FILE: ci/${{ github.job }}.env
+              run: |
+                  cat <<EOF >> $GITHUB_ENV
+                  IMAGE_NAME=${{ matrix.app }}
+                  IMAGE_PATH_PREFIX=${IMAGE_PATH_PREFIX:-${{ env.DEFAULT_IMAGE_PATH_PREFIX }}}
+                  DOCKERFILE_PATH=${DOCKERFILE_PATH:-${{env.DEFAULT_DOCKERFILE_PATH }}}
+                  CONTEXT=${CONTEXT:-${{ env.DEFAULT_CONTEXT }}}
+                  PUSH=${PUSH:-${{ env.DEFAULT_PUSH }}}
+                  RELEASE_TAG=${RELEASE_TAG:-${{ env.DEFAULT_RELEASE_TAG }}}
+                  AUTHORS=${AUTHORS:-${{ env.DEFAULT_AUTHORS }}}
+                  EOF
+                  mkdir -p ci/.tmp/artifact
+                  cat >ci/.tmp/artifact/name <<EOF
+                  ${IMAGE_PATH_PREFIX:-${{ env.DEFAULT_IMAGE_PATH_PREFIX }}}${{ matrix.app }}
+                  EOF
+
+            ### Prepare tags for branch build
+            - name: Branch build
+              if: startsWith(github.ref, 'refs/heads')
+              run: |
+                  VERSION=$(echo ${{ github.ref }}| sed -e 's@^refs/heads/@@')
+                  cat <<EOF >> $GITHUB_ENV
+                  VERSION=${VERSION}
+                  TAGS<<EOT
+                  ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${{ github.sha }}
+                  ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:$(echo ${VERSION} | sed -e 's@^[^0-9a-zA-Z_]*@@' -e 's@[^0-9a-zA-Z_.-]@_@g' | head -c128 )
+                  EOT
+                  EOF
+
+            ### Prepare tags for Tag release build
+            - name: Tag release build
+              if: startsWith(github.ref, 'refs/tags')
+              run: |
+                  VERSION=$(echo ${{ github.ref }}| sed -e s@^refs/tags/@@)
+                  cat <<EOF >> $GITHUB_ENV
+                  VERSION=${VERSION}
+                  TAGS<<EOT
+                  ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${{ env.RELEASE_TAG }}
+                  ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${{ github.sha }}
+                  ${{ env.IMAGE_PATH_PREFIX }}${{ env.IMAGE_NAME }}:${VERSION}
+                  EOT
+                  EOF
+
+            ### Setup cache layers for Docker
+            - name: Cache Docker layers
+              uses: actions/cache@v2
+              with:
+                  path: /tmp/.buildx-cache
+                  key: ${{ runner.os }}-${{hashFiles('ci/.tmp/artifact/name')}}-buildx-${{ github.sha }}
+                  restore-keys: |
+                      ${{ runner.os }}-${{hashFiles('ci/.tmp/artifact/name')}}-buildx-
+
+            ### Prepare Docker toolchain
+            - name: Set up Docker Buildx
+              id: buildx
+              uses: docker/setup-buildx-action@v1
+              with:
+                  version: latest
+
+            ### Provision secrets for docker
+            - name: Provision secret for docker
+              run: |
+                  mkdir -p /tmp/secrets
+                  cat <<EOF >/tmp/secrets/SSH_KEY
+                  ${{ secrets.BUILD_SSH_KEY }}
+                  EOF
+
+            ### Prepare gcloud toolchain
+            - name: Setup gcloud CLI
+              uses: google-github-actions/setup-gcloud@2eacbe9af2a0b29f4081be4836b6e59da6e59018 # commit on master @12.02.2021
+              with:
+                  project_id: ${{ secrets.GCR_ARTEFACTS_PROJECT }}
+                  service_account_key: ${{ secrets.GCR_ARTEFACTS_CREDENTIALS }}
+                  export_default_credentials: true
+                  credentials_file_path: /tmp/secrets/gcloud
+
+            ### Authenticate against GCR
+            - run: |
+                  gcloud auth configure-docker
+                  gcloud auth configure-docker europe-west1-docker.pkg.dev
+
+            ### Fetch build timestamp
+            - name: Get build timestamp
+              run: echo "BUILD_TS=$(date +'%Y-%m-%dT%H:%M:%SZ')" >> $GITHUB_ENV
+
+            ### Get latest tag from current branch
+            - name: Get latest tag from current branch
+              run: echo "LATEST_TAG=$(git describe --tags --abbrev=0)" >> $GITHUB_ENV
+
+            - name: Set branch name to env var in case there is not any tag
+              run: |
+                  if [[ $LATEST_TAG == '' ]]; then
+                    echo "LATEST_TAG=${GITHUB_REF#refs/*/}" >> $GITHUB_ENV
+                  else
+                    echo "No change was made"
+                  fi
+
+            ### Build and push the image
+            - uses: docker/build-push-action@v2.3.0
+              with:
+                  context: ${{ env.CONTEXT }}
+                  file: ${{ env.DOCKERFILE_PATH }}
+                  target: ${{ env.TARGET }}
+                  push: ${{ env.PUSH }}
+                  build-args: |
+                      LATEST_TAG=${{ env.LATEST_TAG }}
+                      ${{ env.BUILD_ARGS }}
+                  cache-from: |
+                      type=local,src=/tmp/.buildx-cache
+                  cache-to: |
+                      type=local,mode=max,dest=/tmp/.buildx-cache-new
+                  tags: ${{ env.TAGS }}
+                  labels: |
+                      org.label-schema.build-date=${{ env.BUILD_TS }}
+                      org.label-schema.vcs-ref=${{ github.sha }}
+                      org.label-schema.url=https://github.com/${{ github.repository }}
+                      org.label-schema.vcs-url=https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+                      org.label-schema.name=${{ env.IMAGE_NAME }}
+                      org.label-schema.version=${{ env.VERSION }}
+                      org.opencontainers.image.created=${{ env.BUILD_TS }}
+                      org.opencontainers.image.revision=${{ github.sha }}
+                      org.opencontainers.image.url=https://github.com/${{ github.repository }}
+                      org.opencontainers.image.source=https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+                      org.opencontainers.image.title=${{ env.IMAGE_NAME }}
+                      org.opencontainers.image.version=${{ env.VERSION }}
+                      org.opencontainers.image.authors=${{ env.AUTHORS }}
+                      github.ref=${{ github.ref }}
+                      github.event_name=${{ github.event_name }}
+                      github.event_path=${{ github.event_path }}
+                      github.base_ref=${{ github.base_ref }}
+                      github.head_ref=${{ github.head_ref }}
+                      github.repository=${{ github.repository }}
+                      github.action_path=${{ github.action_path }}
+                      github.action=${{ github.action }}
+                      github.sha=${{ github.sha }}
+                  secrets: |
+                      NPM_TOKEN=${{ secrets.BUILD_NPM_TOKEN }}
+                  secret-files: |
+                      SSH_KEY=/tmp/secrets/SSH_KEY
+
+            ### Define variables
+            - name: Set variables
+              uses: kanga333/variable-mapper@master
+              with:
+                  key: '${{github.event.repository.name}}'
+                  map: |
+                      {
+                        "environment-management": {
+                          "k8s_target_folder": "environment_management",
+                          "apps": "admin_api admin_client sidecar_api auth_server test_app lti_gateway",
+                          "image_folder": "em"
+                        },
+                        "tao-deliver-be": {
+                          "k8s_target_folder": "testrunner",
+                          "apps": "tao_deliver_be",
+                          "image_folder": "testrunner"
+                        },
+                        "tao-deliver-fe": {
+                          "k8s_target_folder": "testrunner",
+                          "apps": "fe_bootstrap fe_static",
+                          "image_folder": "testrunner"
+                        },
+                        "proctoring": {
+                          "k8s_target_folder": "proctoring",
+                          "apps": "forwarder fe_bootstrap fe_static ingester initiator lti_backend orchestrator websocket acs_storer",
+                          "image_folder": "proctoring"
+                        }
+                      }
+                  export_to: env,log,output
+
+            # Checkout target branch
+            - name: Checkout code (target)
+              if: ${{ github.ref == 'refs/heads/develop' &&	(env.apps)}}
+              uses: actions/checkout@v2
+              with:
+                  repository: 'oat-sa/taocloud-k8s'
+                  token: ${{ secrets.CI_GITHUB_TOKEN }}
+                  ref: 'develop'
+                  path: 'target'
+
+            - name: Update target
+              if: ${{ github.ref == 'refs/heads/develop' &&	(env.apps)}}
+              env:
+                  BASE_URL: 'https://github.com/oat-sa/${{ github.event.repository.name }}/commit'
+              run: |
+                  set -eux
+                  BRANCH="${GITHUB_REF##*/}"
+                  APPS="${{ env.apps }}"
+
+                  for app_in_k8s in ${APPS[*]}; do
+                    app_image=${app_in_k8s//_/-}
+                    IMAGE="${DEFAULT_IMAGE_PATH_PREFIX}${{ env.image_folder }}/$app_image:${GITHUB_SHA}"
+                    sed -i "s~$app_in_k8s:.*~$app_in_k8s: '$IMAGE',~g" target/${{ env.k8s_target_folder }}/images.libsonnet
+                  done
+
+                  # Configure git
+                  git config --global user.email "happybot+devops@taotesting.com"
+                  git config --global user.name "HappyBot"
+                  # Update target
+                  cd target
+                  git add ./"${{ env.k8s_target_folder }}"/images.libsonnet
+                  git commit -m " released:  ${BASE_URL}/${GITHUB_SHA}" | true
+                  git push
+
+            # Temp fix
+            # https://github.com/docker/build-push-action/issues/252
+            # https://github.com/moby/buildkit/issues/1896
+            - name: Move cache
+              run: |
+                  rm -rf /tmp/.buildx-cache
+                  mv /tmp/.buildx-cache-new /tmp/.buildx-cache
+
+            ### Cleanup secrets
+            - name: Cleanup secrets
+              if: ${{ always() }} || {{ failure() }}
+              run: |
+                  rm -rf /tmp/secrets

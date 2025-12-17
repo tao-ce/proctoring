@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+parameters:
+  .container.dumper.inline_factories: true
+
+services:
+    OAT\Bundle\BigtableDocumentManagerBundle\Configuration\ConfigurationProviderInterface:
+        class: OAT\Bundle\BigtableDocumentManagerBundle\Configuration\AuthCacheItemPoolConfigurationProvider
+
+    Google\Cloud\Bigtable\BigtableClient:
+        lazy: true
+        arguments:
+            $config:
+                projectId: '%env(BIGTABLE_PROJECT_ID)%'
+                transport: 'grpc'

@@ -1,0 +1,38 @@
+<!--
+SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+-->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf8" />
+    <base href="${process.env.STATIC_URL}" />
+    <title>Proctoring</title>
+    <style type="text/css">
+      body,
+      #page {
+          height: 100%;
+      }
+    </style>
+    <link rel="dns-prefetch" href="https://find.userpilot.io/" />
+  </head>
+  <body>
+    <div id="page"></div>
+    <script>
+      // set global environment variables stored on .env from node environment into window.env object
+      env = {
+          STATIC_URL: '${process.env.STATIC_URL}',
+          WS_URL: '${process.env.WS_URL}',
+          LTI_BACKEND_SERVICE: '${process.env.LTI_BACKEND_SERVICE}',
+          APP_NAMESPACE: '${process.env.APP_NAMESPACE}',
+          NODE_ENV: '${process.env.NODE_ENV}',
+          JWT_TOKEN: '${process.env.JWT_TOKEN}',
+          USERPILOT_TOKEN: '${process.env.USERPILOT_TOKEN}',
+          GA_TAG: '${process.env.GA_TAG}',
+      };
+    </script>
+    <script src="bundle.js" type="module" crossorigin="anonymous"></script>
+  </body>
+</html>

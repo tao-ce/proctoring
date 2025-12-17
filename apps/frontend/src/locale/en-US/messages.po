@@ -1,0 +1,813 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2025-01-07 08:44\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+"Report-Msgid-Bugs-To: \n"
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:35
+msgid "1 day"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:35
+msgid "%d days"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:38
+msgid "1 hour"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:38
+msgid "%d hours"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:41
+msgid "1 minute"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:41
+msgid "%d minutes"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:44
+msgid "%d second"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:44
+msgid "%d seconds"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:62
+msgid "%dd"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:65
+msgid "%dh"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:68
+msgid "%dmin"
+msgstr ""
+
+#: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:71
+msgid "%ds"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:368
+#: ../component/details/Details.svelte:209
+msgid "Additional time"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:379
+msgid "Positive integer number or 0"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:380
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] "minute"
+msgstr[1] "minutes"
+
+#: ../component/actionForm/ActionForm.svelte:384
+msgid "Cause"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:389
+msgid "Select an issue"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:398
+msgid "Select a subcategory"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:408
+msgid "Commentary"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:408
+msgid "Reason"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:419
+msgid "Time"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:454
+#: ../component/actionForm/ActionForm.svelte:455
+#: ../component/actionForm/ActionForm.svelte:478
+msgid "Cancel"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:35
+msgid "Current time"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:36
+msgid "Manual time"
+msgstr ""
+
+#: ../component/actionForm/ActionForm.svelte:52
+msgid "at"
+msgstr ""
+
+#: ../component/details/Details.svelte:160
+msgid "Test taker"
+msgstr ""
+
+#: ../component/details/Details.svelte:181
+msgid "Status"
+msgstr ""
+
+#: ../component/details/Details.svelte:182
+msgid "Test title"
+msgstr ""
+
+#: ../component/details/Details.svelte:185
+msgid "IP address"
+msgstr ""
+
+#: ../component/details/Details.svelte:190
+msgid "Time remaining"
+msgstr ""
+
+#: ../component/details/Details.svelte:220
+msgid "Finish time"
+msgstr ""
+
+#: ../component/details/Details.svelte:227
+msgid "Time spent"
+msgstr ""
+
+#: ../component/details/Details.svelte:236
+msgid "Completion"
+msgstr ""
+
+#: ../component/details/Details.svelte:237
+msgid "Position"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:1072
+msgid "Proctoring Screen"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:1091
+msgid "Proctoring Table"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:1113
+msgid "There may be other users who have not started the session. In order to see them, please take a look at"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:1115
+msgid "the session overview page"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:64
+#: ../component/monitoring/Monitoring.svelte:72
+#: ../component/monitoring/Monitoring.svelte:110
+#: ../component/monitoring/Monitoring.svelte:123
+msgid "Name"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:667
+msgid "Awaiting Authorization"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:673
+msgid "In progress"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:677
+msgid "Paused"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:681
+msgid "Finished"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:688
+msgid "Not started"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:757
+msgid "Authorize"
+msgstr ""
+
+#: ../component/monitoring/Monitoring.svelte:862
+msgid "Resume"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:5
+msgid "Environment"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:7
+msgid "Proctor/Staff"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:8
+msgid "Technical"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:9
+#: ../component/report/dropdownOptions.js:21
+#: ../component/report/dropdownOptions.js:30
+#: ../component/report/dropdownOptions.js:37
+#: ../component/report/dropdownOptions.js:45
+msgid "Other"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:16
+msgid "Comfort"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:17
+msgid "Disturbance"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:18
+msgid "Noise"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:19
+msgid "Power outage"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:20
+msgid "Weather"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:24
+#: ../component/report/dropdownOptions.js:33
+msgid "Behaviour"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:25
+msgid "Complaint"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:26
+msgid "Id/Authorization"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:27
+msgid "Illness"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:28
+#: ../component/report/dropdownOptions.js:36
+msgid "Late"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:29
+msgid "Navigation"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:34
+msgid "Compliance"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:35
+msgid "Error"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:40
+msgid "Freezing"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:41
+msgid "Launching"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:42
+msgid "Network"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:43
+msgid "Printing"
+msgstr ""
+
+#: ../component/report/dropdownOptions.js:44
+msgid "Testing workstation"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:223
+msgid "Failed authorizations"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:223
+msgid "Failed authorization"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:225
+msgid "Failed reports"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:225
+msgid "Failed report"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:227
+msgid "Failed pauses"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:227
+msgid "Failed pause"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:229
+msgid "Failed resumes"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:229
+msgid "Failed resume"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:231
+msgid "Failed terminations"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:231
+msgid "Failed termination"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:233
+msgid "Failed reopenings"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:233
+msgid "Failed reopening"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:235
+msgid "Failed extend time"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:243
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the authorization process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:243
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the authorization process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:245
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the report process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:245
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the report process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:247
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the pause process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:247
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the pause process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:249
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the resume process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:249
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the resume process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:252
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the termination process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:253
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the termination process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:255
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the reopening process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:255
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the reopening process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:258
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the extend time process for these test takers"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:259
+msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the extend time process for"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:271
+msgid "Time (manual)"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:277
+msgid "Abort"
+msgstr ""
+
+#: ../component/retryActionForm/RetryActionForm.svelte:278
+msgid "Retry"
+msgstr ""
+
+#: ../component/ui-elements/durationCell/DurationCell.svelte:55
+msgid "none"
+msgstr ""
+
+#: ../component/ui-elements/durationCell/DurationCell.svelte:65
+msgid "%s, additional time %s"
+msgstr ""
+
+#: ../component/ui-elements/durationCell/DurationCell.svelte:77
+msgid "delivery"
+msgstr ""
+
+#: ../component/ui-elements/durationCell/DurationCell.svelte:79
+#: ../core/utils/parseInteractionsArray.js:35
+#: ../core/utils/parseInteractionsArray.js:36
+msgid "part"
+msgstr ""
+
+#: ../component/ui-elements/durationCell/DurationCell.svelte:81
+msgid "section"
+msgstr ""
+
+#: ../component/ui-elements/durationCell/DurationCell.svelte:83
+msgid "question"
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:15
+msgid "No internet connection. Trying to reconnect."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:20
+msgid "No internet connection. Please verify your connection or contact your system administrator."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:25
+msgid "Unable to update test taker progress. Trying to reconnect."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:30
+msgid "Unable to update test taker progress. Please restart proctoring or contact your system administrator."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:35
+msgid "Attendance list could not be loaded. Trying to reload."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:35
+msgid "Test taker information could not be loaded. Trying to reload."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:42
+msgid "Unable to load attendance list. Please restart proctoring or contact your system administrator."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:43
+msgid "Unable to load test taker information. Please restart proctoring or contact your system administrator."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:48
+msgid "Test sessions could not be loaded. Trying to reload."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:53
+msgid "Unable to load test sessions. Please restart proctoring. If the problem persists contact your system administrator."
+msgstr ""
+
+#: ../component/ui-elements/ribbonContainer/ribbonPresets.js:58
+msgid "Unexpected errors occurred. Please restart proctoring. If the problem persists, contact your system administrator."
+msgstr ""
+
+#: ../controller/error/error.js:47
+msgid "Internal server error"
+msgstr ""
+
+#: ../controller/error/error.js:48
+msgid "Your session ID has expired. Try to refresh the page or contact the system administrator."
+msgstr ""
+
+#: ../core/utils/parseInteractionsArray.js:40
+msgid "informational"
+msgstr ""
+
+#: ../core/utils/parseInteractionsArray.js:43
+msgid "item %s of %s"
+msgstr ""
+
+#: ../store/acs.js:106 ../store/acs.js:107
+msgid "Close"
+msgstr ""
+
+#: ../store/acs.js:112 ../store/acs.js:113
+msgid "Details"
+msgstr ""
+
+#: ../store/acs.js:162
+msgid "Authorizing test takers"
+msgstr ""
+
+#: ../store/acs.js:163
+msgid "The authorization of the test taker"
+msgstr ""
+
+#: ../store/acs.js:170
+msgid "Reporting test takers"
+msgstr ""
+
+#: ../store/acs.js:171
+msgid "Report for test taker"
+msgstr ""
+
+#: ../store/acs.js:178
+msgid "Terminating tests"
+msgstr ""
+
+#: ../store/acs.js:179
+msgid "The termination of the test taker"
+msgstr ""
+
+#: ../store/acs.js:186
+msgid "Reopening tests"
+msgstr ""
+
+#: ../store/acs.js:187
+msgid "The reopening of the test taker"
+msgstr ""
+
+#: ../store/acs.js:194
+msgid "Pausing test takers"
+msgstr ""
+
+#: ../store/acs.js:195
+msgid "The pause of the test taker"
+msgstr ""
+
+#: ../store/acs.js:203
+msgid "The extend time of the test taker"
+msgstr ""
+
+#: ../store/acs.js:211
+#: dynamicKeys.js:61
+#: dynamicKeys.js:116
+#: dynamicKeys.js:62
+#: dynamicKeys.js:117
+#: dynamicKeys.js:85
+#: dynamicKeys.js:86
+msgid "Remove additional time"
+msgstr ""
+
+#: ../store/acs.js:212
+msgid "Remove additional time of the test taker"
+msgstr ""
+
+#: ../store/acs.js:210
+msgid "Tests resumed"
+msgstr ""
+
+#: ../store/acs.js:211
+msgid "The resume of the test taker"
+msgstr ""
+
+#: dynamicKeys.js:13
+msgid "Test taker information up to date."
+msgstr ""
+
+#: dynamicKeys.js:14
+msgid "Test taker data up to date."
+msgstr ""
+
+#: dynamicKeys.js:15
+msgid "Internet connected."
+msgstr ""
+
+#: dynamicKeys.js:16
+msgid "Test session list up to date."
+msgstr ""
+
+#: dynamicKeys.js:18 dynamicKeys.js:19 dynamicKeys.js:22 dynamicKeys.js:23
+#: dynamicKeys.js:26 dynamicKeys.js:27 dynamicKeys.js:30 dynamicKeys.js:31
+#: dynamicKeys.js:34 dynamicKeys.js:35 dynamicKeys.js:38 dynamicKeys.js:39
+#: dynamicKeys.js:42 dynamicKeys.js:43
+msgid "succeeded"
+msgstr ""
+
+#: dynamicKeys.js:20 dynamicKeys.js:21 dynamicKeys.js:24 dynamicKeys.js:25
+#: dynamicKeys.js:28 dynamicKeys.js:29 dynamicKeys.js:32 dynamicKeys.js:33
+#: dynamicKeys.js:36 dynamicKeys.js:37 dynamicKeys.js:40 dynamicKeys.js:41
+#: dynamicKeys.js:44 dynamicKeys.js:45
+msgid "failed"
+msgstr ""
+
+#: dynamicKeys.js:49 dynamicKeys.js:50 dynamicKeys.js:96 dynamicKeys.js:97
+msgid "Report"
+msgstr ""
+
+#: dynamicKeys.js:51 dynamicKeys.js:52
+msgid "Pause"
+msgstr ""
+
+#: dynamicKeys.js:55 dynamicKeys.js:56 dynamicKeys.js:102 dynamicKeys.js:103
+msgid "Terminate"
+msgstr ""
+
+#: dynamicKeys.js:57 dynamicKeys.js:58 dynamicKeys.js:104 dynamicKeys.js:105
+msgid "Reopen"
+msgstr ""
+
+#: dynamicKeys.js:59 dynamicKeys.js:106
+#: dynamicKeys.js:60 dynamicKeys.js:107
+msgid "Extend time"
+msgstr ""
+
+#: dynamicKeys.js:63
+msgid "Do you want to proceed pausing the test for test taker %s?"
+msgstr ""
+
+#: dynamicKeys.js:64
+msgid "Do you want to proceed pausing these %d tests?"
+msgstr ""
+
+#: dynamicKeys.js:65
+msgid "Do you want to proceed with the termination of the test for test taker %s?"
+msgstr ""
+
+#: dynamicKeys.js:66
+msgid "Do you want to proceed with the termination of these %d tests?"
+msgstr ""
+
+#: dynamicKeys.js:67
+msgid "Do you want to proceed with the reopening of the test for test taker %s?"
+msgstr ""
+
+#: dynamicKeys.js:68
+msgid "Do you want to proceed with the reopening of these %d tests?"
+msgstr ""
+
+#: dynamicKeys.js:69
+msgid "Do you want to proceed extending the time for test taker %s?"
+msgstr ""
+
+#: dynamicKeys.js:70
+msgid "Do you want to proceed extending the time for these %d tests?"
+msgstr ""
+
+#: dynamicKeys.js:73
+msgid "Yes, pause test"
+msgstr ""
+
+#: dynamicKeys.js:74
+msgid "Yes, pause %d tests"
+msgstr ""
+
+#: dynamicKeys.js:75
+msgid "Yes, terminate test"
+msgstr ""
+
+#: dynamicKeys.js:76
+msgid "Yes, terminate %d tests"
+msgstr ""
+
+#: dynamicKeys.js:77
+msgid "Yes, reopen test"
+msgstr ""
+
+#: dynamicKeys.js:78
+msgid "Yes, reopen %d tests"
+msgstr ""
+
+#: dynamicKeys.js:79
+#: dynamicKeys.js:80
+msgid "Yes, extend time"
+msgstr ""
+
+#: dynamicKeys.js:83
+msgid "Report test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:84
+msgid "Report test takers (%d)"
+msgstr ""
+
+#: dynamicKeys.js:85
+msgid "Pause test for test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:86
+msgid "Pause test for test takers (%d)"
+msgstr ""
+
+#: dynamicKeys.js:87
+msgid "Resume test for test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:88
+msgid "Resume test for test taker (%d)"
+msgstr ""
+
+#: dynamicKeys.js:89
+msgid "Terminate session for test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:90
+msgid "Terminate sessions (%d)"
+msgstr ""
+
+#: dynamicKeys.js:91
+msgid "Reopen session for test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:92
+msgid "Reopen sessions (%d)"
+msgstr ""
+
+#: dynamicKeys.js:93
+msgid "Extend time for test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:94
+msgid "Extend time for test takers (%d)"
+msgstr ""
+
+#: dynamicKeys.js:73
+msgid "Remove additional time for test taker: %s"
+msgstr ""
+
+#: dynamicKeys.js:74
+#: dynamicKeys.js:102
+msgid "Remove additional time for %d test takers"
+msgstr ""
+
+#: dynamicKeys.js:77
+#: dynamicKeys.js:78
+msgid "Keep in mind that any additional time given before the session has started will not be removed."
+msgstr ""
+
+#: dynamicKeys.js:98
+msgid "Pause test"
+msgstr ""
+
+#: dynamicKeys.js:99
+msgid "Pause tests"
+msgstr ""
+
+#: dynamicKeys.js:100
+msgid "Resume test"
+msgstr ""
+
+#: dynamicKeys.js:101
+msgid "Resume tests"
+msgstr ""
+
+#: dynamicKeys.js:109
+msgid "Awaiting authorization"
+msgstr ""
+
+#: dynamicKeys.js:110
+msgid "Authorized"
+msgstr ""
+
+#: dynamicKeys.js:111
+msgid "Interacting"
+msgstr ""
+
+#: dynamicKeys.js:113
+msgid "Terminated by proctor"
+msgstr ""
+
+#: dynamicKeys.js:114
+msgid "Examinee submission"
+msgstr ""
+
+#: dynamicKeys.js:115
+msgid "Canceled"
+msgstr ""
+
+#: dynamicKeys.js:116
+msgid "Unknown"
+msgstr ""
+
+#: dynamicKeys.js:128
+msgid "All"
+msgstr ""
+
+#: dynamicKeys.js:129
+msgid "selected"
+msgstr ""
+
+#~ msgid "Monitoring"
+#~ msgstr ""

@@ -1,0 +1,49 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+syntax = "proto3";
+option go_package = "github.com/oat-sa/proctoring/apps/protobuf/interaction";
+
+package interaction;
+import "google/protobuf/timestamp.proto";
+
+message User {
+        string id = 1;
+        string name = 2;
+}
+
+message Delivery {
+        string id = 1;
+}
+
+message DeliveryExecution {
+        string id = 1;
+        Delivery delivery = 2;
+        google.protobuf.Timestamp startTs = 3;
+        google.protobuf.Timestamp endTs = 4;
+}
+
+message Position {
+        int32 part = 1;
+        int32 informationalIndex = 2;
+        int32 item = 3;
+        int32 total = 4;
+}
+
+message Interaction {
+        User user = 1;
+        DeliveryExecution deliveryExecution = 2;
+        string tenantId = 3;
+        Position position = 4;
+        int32 total = 6;
+        int32 questions = 7;
+        int32 questionsViewed = 8;
+        int32 answered = 9;
+        int32 flagged = 10;
+        int32 viewed = 11;
+        double progressPercentage = 12;
+        string ipAddress = 13;
+        string title = 14;
+        string locale = 15;
+}

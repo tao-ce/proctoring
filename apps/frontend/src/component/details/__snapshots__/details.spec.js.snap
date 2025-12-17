@@ -1,0 +1,3020 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Details component Finished tab 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REOPEN"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Redo icon
+                    </title>
+                    <path
+                      d="M4 5h7V1l5 5-5 5V7H4a2 2 0 00-2 2v5H0V9a4 4 0 014-4"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  REOPEN
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    Finished
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Cause:
+                    </strong>
+                     
+                    EXAMINEE SUBMISSION
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Finish time:
+                    </strong>
+                     
+                    Feb 22, 2023 at 9:59 am
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        10 minutes 29 seconds
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        10min 29s
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab no timers 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="PAUSE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Pause icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M2 0H6V16H2V0ZM10 0H14V16H10V0Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  PAUSE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab with IP address extraColumn and with locale 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              />
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Language:
+                    </strong>
+                     
+                    Norwegian Bokmål (Norway)
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      IP address: 
+                    </strong>
+                    111.11.1.1
+                  </p>
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab with no actions 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              />
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab with no current timers and no extra-time 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="EXTEND TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Clock icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M14 7.5C14 3.92 11.08 1 7.5 1C3.91 1 1 3.92 1 7.5C1 11.08 3.92 14 7.5 14C11.08 14 14 11.08 14 7.5ZM0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 11.64 11.64 15 7.5 15C3.36 15 0 11.64 0 7.5ZM7 8V3H8V7H10V8H7Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  EXTEND TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="PAUSE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Pause icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M2 0H6V16H2V0ZM10 0H14V16H10V0Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  PAUSE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time remaining:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        none
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        -
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Additional time:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        none
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        -
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab with timers and extra-time removed 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="EXTEND TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Clock icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M14 7.5C14 3.92 11.08 1 7.5 1C3.91 1 1 3.92 1 7.5C1 11.08 3.92 14 7.5 14C11.08 14 14 11.08 14 7.5ZM0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 11.64 11.64 15 7.5 15C3.36 15 0 11.64 0 7.5ZM7 8V3H8V7H10V8H7Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  EXTEND TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="PAUSE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Pause icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M2 0H6V16H2V0ZM10 0H14V16H10V0Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  PAUSE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time remaining:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        0 seconds
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        0s
+                      </span>
+                       
+                      - 
+                      section
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Additional time:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        none
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        -
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab with timers and extra-time timed-out 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="EXTEND TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Clock icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M14 7.5C14 3.92 11.08 1 7.5 1C3.91 1 1 3.92 1 7.5C1 11.08 3.92 14 7.5 14C11.08 14 14 11.08 14 7.5ZM0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 11.64 11.64 15 7.5 15C3.36 15 0 11.64 0 7.5ZM7 8V3H8V7H10V8H7Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  EXTEND TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="PAUSE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Pause icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M2 0H6V16H2V0ZM10 0H14V16H10V0Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  PAUSE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time remaining:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        0 seconds, additional time 0 seconds
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        0s (+ 0s)
+                      </span>
+                       
+                      - 
+                      section
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Additional time:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        4 seconds
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        4s
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component InProgress tab with timers and with extra-time 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="EXTEND TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Clock icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M14 7.5C14 3.92 11.08 1 7.5 1C3.91 1 1 3.92 1 7.5C1 11.08 3.92 14 7.5 14C11.08 14 14 11.08 14 7.5ZM0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 11.64 11.64 15 7.5 15C3.36 15 0 11.64 0 7.5ZM7 8V3H8V7H10V8H7Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  EXTEND TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REMOVE ADDITIONAL TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Trashcan icon
+                    </title>
+                    <path
+                      d="M 14,1.9999795 H 10 C 10,1.4499805 9.55,0.99998052 9,0.99998052 H 7 c -0.55,0 -1,0.44999998 -1,0.99999898 H 2 c -0.55,0 -1,0.45 -1,1 v 1 c 0,0.55 0.45,1 1,1 h 1 v 8.5000395 c 0,0.83 0.67,1.5 1.5,1.5 h 7 c 0.83,0 1.5,-0.67 1.5,-1.5 V 4.9999795 h 1 c 0.55,0 1,-0.45 1,-1 v -1 c 0,-0.55 -0.45,-1 -1,-1 z M 12,13.500019 c 0,0.28 -0.22,0.5 -0.5,0.5 H 10 V 9.9999795 H 9 V 14.000019 H 7 V 9.9999795 H 6 V 14.000019 H 4.5 c -0.28,0 -0.5,-0.22 -0.5,-0.5 V 4.9999795 h 8 z M 14,3.9999795 H 13 3 2 v -1 h 4 1 v -1 h 2 v 1 h 1 4 z"
+                    />
+                  </svg>
+                   
+                   
+                  REMOVE ADDITIONAL TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="PAUSE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Pause icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M2 0H6V16H2V0ZM10 0H14V16H10V0Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  PAUSE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    In progress
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Time remaining:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 seconds, additional time 1 second
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2s (+ 1s)
+                      </span>
+                       
+                      - 
+                      question
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Additional time:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        4 seconds
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        4s
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                   
+                  <p>
+                    <strong>
+                      Time spent: 
+                    </strong>
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        2 hours 10 minutes
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        2h 10min
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component Paused tab no timers 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="RESUME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Play icon
+                    </title>
+                    <path
+                      d="M1 0V16L15 8L1 0Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                   
+                   
+                  RESUME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    Paused
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component Paused tab with timers and extra-time 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="EXTEND TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Clock icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M14 7.5C14 3.92 11.08 1 7.5 1C3.91 1 1 3.92 1 7.5C1 11.08 3.92 14 7.5 14C11.08 14 14 11.08 14 7.5ZM0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 11.64 11.64 15 7.5 15C3.36 15 0 11.64 0 7.5ZM7 8V3H8V7H10V8H7Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  EXTEND TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REMOVE ADDITIONAL TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Trashcan icon
+                    </title>
+                    <path
+                      d="M 14,1.9999795 H 10 C 10,1.4499805 9.55,0.99998052 9,0.99998052 H 7 c -0.55,0 -1,0.44999998 -1,0.99999898 H 2 c -0.55,0 -1,0.45 -1,1 v 1 c 0,0.55 0.45,1 1,1 h 1 v 8.5000395 c 0,0.83 0.67,1.5 1.5,1.5 h 7 c 0.83,0 1.5,-0.67 1.5,-1.5 V 4.9999795 h 1 c 0.55,0 1,-0.45 1,-1 v -1 c 0,-0.55 -0.45,-1 -1,-1 z M 12,13.500019 c 0,0.28 -0.22,0.5 -0.5,0.5 H 10 V 9.9999795 H 9 V 14.000019 H 7 V 9.9999795 H 6 V 14.000019 H 4.5 c -0.28,0 -0.5,-0.22 -0.5,-0.5 V 4.9999795 h 8 z M 14,3.9999795 H 13 3 2 v -1 h 4 1 v -1 h 2 v 1 h 1 4 z"
+                    />
+                  </svg>
+                   
+                   
+                  REMOVE ADDITIONAL TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="RESUME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Play icon
+                    </title>
+                    <path
+                      d="M1 0V16L15 8L1 0Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                   
+                   
+                  RESUME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    Paused
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Additional time:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        4 seconds
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        4s
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;
+
+exports[`Details component Paused tab with timers and no extra-time 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <div
+        aria-modal="false"
+        class="overlay-box"
+        role="dialog"
+        tabindex="-1"
+      >
+        <div
+          class="overlay-box-header"
+          style="--action-items: 1;"
+        >
+          <ol
+            class="actions start"
+          >
+            <li
+              class="inverted"
+            >
+              <button
+                aria-label="close"
+                class="icon-bar-btn actionable base-16 default"
+                title="close"
+              >
+                <svg
+                  aria-hidden="false"
+                  class="icon medium"
+                  viewBox="0 0 16 16"
+                >
+                  <title>
+                    Remove icon
+                  </title>
+                  <path
+                    d="M1 0l7 7 7-7 1 1-7 7 7 7-1 1-7-7-7 7-1-1 7-7-7-7 1-1z"
+                  />
+                </svg>
+                 
+                 
+              </button>
+               
+            </li>
+          </ol>
+           
+           
+          <ol
+            class="actions end"
+          />
+        </div>
+         
+        <div
+          class="overlay-box-content"
+        >
+          <div
+            class="info-container"
+          >
+            <div
+              class="details-header"
+            >
+              <p
+                class="info-title"
+              >
+                Test taker
+                :
+                        
+                Who is this?
+                 
+                
+              </p>
+               
+              <div
+                class="actions-container"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="TERMINATE"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                   
+                  TERMINATE
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="EXTEND TIME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Clock icon
+                    </title>
+                    <path
+                      clip-rule="evenodd"
+                      d="M14 7.5C14 3.92 11.08 1 7.5 1C3.91 1 1 3.92 1 7.5C1 11.08 3.92 14 7.5 14C11.08 14 14 11.08 14 7.5ZM0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 11.64 11.64 15 7.5 15C3.36 15 0 11.64 0 7.5ZM7 8V3H8V7H10V8H7Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                    />
+                  </svg>
+                   
+                   
+                  EXTEND TIME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="RESUME"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    width="16"
+                  >
+                    <title>
+                      Play icon
+                    </title>
+                    <path
+                      d="M1 0V16L15 8L1 0Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                   
+                   
+                  RESUME
+                </button>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="REPORT"
+                  class="actionable secondary pill small"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                   
+                  REPORT
+                </button>
+              </div>
+            </div>
+             
+            <div
+              class="shadows"
+              style="height: 556px; width: auto;"
+            >
+              <div
+                class="shadow left hidden"
+              />
+              <div
+                class="shadow right hidden"
+              />
+              <div
+                class="shadow top hidden"
+              />
+              <div
+                class="shadow bottom hidden"
+              />
+               
+              <div
+                class="scrollable-wrapper"
+                style="height: 556px; width: auto;"
+                tabindex="0"
+              >
+                <div
+                  class="details-container"
+                >
+                  <p>
+                    <strong>
+                      Status: 
+                    </strong>
+                    Paused
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Test title:
+                    </strong>
+                     
+                    What is this?
+                  </p>
+                   
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Additional time:
+                    </strong>
+                     
+                    <span>
+                      <span
+                        class="visually-hidden"
+                      >
+                        none
+                      </span>
+                       
+                      <span
+                        aria-hidden="true"
+                      >
+                        -
+                      </span>
+                       
+                    </span>
+                     
+                    
+                  </p>
+                   
+                   
+                   
+                  <p>
+                    <strong>
+                      Completion: 
+                    </strong>
+                    0
+                    %
+                  </p>
+                   
+                  <p>
+                    <strong>
+                      Position: 
+                    </strong>
+                    part 1 - 1/7
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+     
+    
+     
+    <div
+      aria-label="Notifications"
+      class="notification-container"
+      role="log"
+    />
+  </div>
+</body>
+`;

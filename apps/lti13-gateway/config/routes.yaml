@@ -1,0 +1,48 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+api_v1_lti_launch:
+    path: /api/v1/lti1p3/launch
+    methods: [GET, POST]
+    controller: App\Action\LtiLaunchAction
+
+api_v1_lti_acs_log:
+    path: '/api/v1/acs/{assessmentId}/log'
+    methods: [GET]
+    controller: App\Action\GetAcsLogAction
+
+api_v1_lti_memberships:
+    path: /api/v1/lti1p3/memberships
+    methods: [GET]
+    controller: App\Action\LtiMembershipAction
+
+api_v1_lti_start_proctoring:
+    path: /api/v1/actions/proctoring/start
+    methods: [POST]
+    controller: App\Action\StartProctoringMessageAction
+
+api_v1_lti_acs:
+    path: /api/v1/actions/acs
+    methods: [POST]
+    controller: App\Action\AssessmentControlAction
+
+api_v1_assessment_authorize:
+    path: /api/v1/assessments/authorize
+    methods: POST
+    controller: App\Action\Assessment\AuthorizeAction
+
+api_v1_assessment_start:
+    path: /api/v1/assessments/start
+    methods: POST
+    controller: App\Action\Assessment\StartAction
+
+api_v1_delete_delivery_execution:
+    path: /api/v1/delivery-executions/{id}
+    methods: DELETE
+    controller: App\Action\DeliveryExecution\DeleteDeliveryExecutionAction
+
+api_v1_configuration:
+    path: /api/v1/configuration
+    methods: [GET]
+    controller: App\Action\Configuration\GetConfigurationAction

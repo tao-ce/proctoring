@@ -1,0 +1,59 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+syntax = "proto3";
+option go_package = "github.com/oat-sa/proctoring/apps/protobuf/storer";
+
+package storer;
+import "google/protobuf/wrappers.proto";
+
+message StorePayloadsRequest {
+	repeated Payload payloads  = 1;
+}
+
+message GetPayloadsRequest {
+	repeated string payloadsID = 1;
+}
+
+message GetPayloadsResponse {
+	repeated Payload payloads = 1;
+}
+
+message StorePayloadRequest {
+	Payload payload  = 1;
+}
+
+message GetPayloadRequest {
+	string payloadID = 1;
+}
+
+message GetPayloadResponse {
+	Payload payload = 1;
+}
+
+message Payload {
+	string id = 1;
+	string contextID = 2;
+	string userID = 3;
+	string resourceLink = 4;
+	string startAssessmentURL = 5;
+	string assessmentControlURL = 6;
+	string sessionData = 7;
+	int32 attemptNumber = 8;
+	repeated string actions = 9;
+	string tenantID = 10;
+	AssessmentStatus assessmentStatus = 11;
+}
+
+service StorerService {
+	rpc StorePayload(StorePayloadRequest) returns (google.protobuf.BoolValue) {};
+	rpc GetPayload(GetPayloadRequest) returns (GetPayloadResponse) {};
+	rpc StorePayloads(StorePayloadsRequest) returns (google.protobuf.BoolValue) {};
+	rpc GetPayloads(GetPayloadsRequest) returns (GetPayloadsResponse) {};
+}
+
+enum AssessmentStatus {
+	INITIAL = 0;
+	AUTHORIZED = 1;
+}

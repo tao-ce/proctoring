@@ -1,0 +1,2288 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Test taker: Zelda
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Test taker: Zelda
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/extendTime 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/pause"
+            >
+              Pause
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Additional time
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/pause"
+            >
+              Pause
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Additional time
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/pause 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Pause
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Pause
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/reopen 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Reopen
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Reopen
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/report 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Report
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Report
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryAuthorize 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed authorizations
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed authorizations
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryExtendTime 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed extend time
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed extend time
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryPause 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed pauses
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed pauses
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryReopen 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed reopenings
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed reopenings
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryReport 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed reports
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed reports
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryResume 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed resumes
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed resumes
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/retryTerminate 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Failed terminations
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Failed terminations
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Navigation rendering Renders correct breadcrumb for monitoring/details/terminate 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper"
+    >
+      <button
+        aria-label="Return"
+        class="icon-bar-btn actionable base-24 default"
+        title="Return"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Arrow left icon
+          </title>
+          <path
+            d="M7.7-.13l2 2-4.5 4.5h10.5v3H5.2l4.5 4.5-2 2-8-8 8-8z"
+            fill-rule="evenodd"
+          />
+        </svg>
+         
+         
+      </button>
+       
+      <ul
+        aria-hidden="true"
+        aria-label="breadcrumb"
+        class="breadcrumb resize-helper visually-hidden"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <button
+              class="ui-link text-md flyout-toggle"
+            >
+              ...
+            </button>
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li>
+          <span
+            class="content"
+          >
+            <span>
+              Terminate
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+       
+      <ul
+        aria-label="breadcrumb"
+        class="breadcrumb"
+      >
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/"
+            >
+              Monitoring - in progress
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+        </li>
+         
+         
+        <li>
+          <span
+            class="content"
+          >
+            <a
+              href="/details"
+            >
+              Test taker: Zelda
+            </a>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+        <li
+          aria-current="location"
+        >
+          <span
+            class="content"
+          >
+            <span>
+              Terminate
+            </span>
+            
+          </span>
+           
+          <span
+            class="separator"
+          >
+            /
+          </span>
+           
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+`;

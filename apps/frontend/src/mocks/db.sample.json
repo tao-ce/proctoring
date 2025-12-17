@@ -1,0 +1,1146 @@
+{
+    "init": {
+        "errors": [],
+        "errors-disabled": ["ws", "interactions", "nrps"],
+        "websocketURL": "ws://echo.websocket.org",
+
+        "groupName": "",
+        "refresh_token_url": "http://localhost:3000/refreshAccessToken",
+        "interactions": [
+            {
+                "userId": "0",
+                "deliveryExecution": {
+                    "id": "0",
+                    "startTs": "2021-03-12T12:27:14Z"
+                },
+                "ipAddress": "90.164.131.227",
+                "title": "Foreign Speech",
+                "position": {
+                    "item": 3,
+                    "total": 44
+                },
+                "progressPercentage": 0
+            },
+            {
+                "userId": "1",
+                "deliveryExecution": {
+                    "id": "1",
+                    "startTs": "2021-03-12T09:40:59Z"
+                },
+                "ipAddress": "128.1.239.234",
+                "title": "Alien Biochemistry",
+                "position": {
+                    "part": 1,
+                    "item": 44,
+                    "total": 44
+                },
+                "progressPercentage": 10
+            },
+            {
+                "userId": "2",
+                "deliveryExecution": {
+                    "id": "2",
+                    "startTs": "2021-03-12T11:15:59Z"
+                },
+                "ipAddress": "187.226.92.106",
+                "title": "Space Survival",
+                "position": {
+                    "part": 2,
+                    "item": 3,
+                    "total": 10
+                },
+                "progressPercentage": 20
+            },
+            {
+                "userId": "3",
+                "deliveryExecution": {
+                    "id": "3",
+                    "startTs": "2021-03-12T10:44:59Z"
+                },
+                "ipAddress": "81.159.186.212",
+                "title": "Enhanced Therapy",
+                "position": {
+                    "part": 3,
+                    "item": 5,
+                    "total": 10
+                },
+                "progressPercentage": 30
+            },
+            {
+                "userId": "4",
+                "deliveryExecution": {
+                    "id": "4",
+                    "startTs": "2021-03-12T08:30:00Z"
+                },
+                "ipAddress": "213.141.244.127",
+                "title": "Planetary Physics",
+                "position": {
+                    "part": 1,
+                    "item": 1,
+                    "total": 2
+                },
+                "progressPercentage": 40
+            },
+            {
+                "userId": "5",
+                "deliveryExecution": {
+                    "id": "5",
+                    "startTs": "2021-03-12T14:05:15Z"
+                },
+                "ipAddress": "215.236.100.167",
+                "title": "Alien Cellular Biology",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 5,
+                    "item": 2,
+                    "total": 5
+                },
+                "progressPercentage": 50
+            },
+            {
+                "userId": "6",
+                "deliveryExecution": {
+                    "id": "6",
+                    "startTs": "2021-03-12T07:22:34Z"
+                },
+                "ipAddress": "238.213.229.217",
+                "title": "Alien Criminal Justice",
+                "position": {
+                    "part": 3,
+                    "informationalIndex": 3,
+                    "item": 3,
+                    "total": 10
+                },
+                "progressPercentage": 60
+            },
+            {
+                "userId": "7",
+                "deliveryExecution": {
+                    "id": "7",
+                    "startTs": "2021-03-12T21:12:32Z"
+                },
+                "ipAddress": "175.206.75.45",
+                "title": "Monster Recognition",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 1,
+                    "item": 2,
+                    "total": 10
+                },
+                "progressPercentage": 70
+            },
+            {
+                "userId": "8",
+                "deliveryExecution": {
+                    "id": "8",
+                    "startTs": "2021-03-12T00:00:00Z"
+                },
+                "ipAddress": "244.192.241.107",
+                "title": "Foreign Therapy",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 4,
+                    "item": 1,
+                    "total": 10
+                },
+                "progressPercentage": 80
+            },
+            {
+                "userId": "9",
+                "deliveryExecution": {
+                    "id": "9",
+                    "startTs": "2021-03-12T03:44:30Z"
+                },
+                "ipAddress": "209.116.31.20",
+                "title": "Magic Law",
+                "position": {
+                    "item": 2,
+                    "total": 20
+                },
+                "progressPercentage": 90
+            },
+            {
+                "userId": "10",
+                "deliveryExecution": {
+                    "id": "10",
+                    "startTs": "2021-03-12T09:00:32Z",
+                    "endTs": "2021-03-12T10:55:55Z"
+                },
+                "ipAddress": "88.182.172.250",
+                "title": "Alien Fashion",
+                "position": {
+                    "part": 4,
+                    "informationalIndex": 1,
+                    "item": 5,
+                    "total": 5
+                },
+                "progressPercentage": 50
+            },
+            {
+                "userId": "11",
+                "deliveryExecution": {
+                    "id": "11",
+                    "startTs": "2021-03-12T09:24:21Z",
+                    "endTs": "2021-03-12T11:07:31Z"
+                },
+                "ipAddress": "191.154.124.108",
+                "title": "Healing Magic",
+                "position": {
+                    "part": 1,
+                    "item": 10,
+                    "total": 10
+                },
+                "progressPercentage": 100
+            },
+            {
+                "userId": "12",
+                "deliveryExecution": {
+                    "id": "12",
+                    "startTs": "2021-03-12T07:12:33Z",
+                    "endTs": "2021-03-12T12:15:31Z"
+                },
+                "ipAddress": "217.8.124.124",
+                "title": "Alien Political Sciences",
+                "position": {
+                    "part": 2,
+                    "item": 10,
+                    "total": 10
+                },
+                "progressPercentage": 100
+            }
+        ],
+        "testTakers": [
+            { "id": "0", "name": "Violet Oswald", "sourcedId": "XBQ12-V" },
+            { "id": "1", "name": "пользователь", "sourcedId": "XBQ22-S" },
+            { "id": "2", "name": "Адриан", "sourcedId": "CBQ12-F" },
+            { "id": "3", "name": "John O'Grady", "sourcedId": "RBQ12-A" },
+            { "id": "4", "name": "Steven Collier", "sourcedId": "XBU12-R" },
+            { "id": "5", "name": "Linda Savage", "sourcedId": "KBQ22-G" },
+            { "id": "6", "name": "Lowri Elliott", "sourcedId": "ROQ15-T" },
+            { "id": "7", "name": "Ella-Mai French", "sourcedId": "PBQ62-B" },
+            { "id": "8", "name": "Shanon Mcdougall", "sourcedId": "OBW12-T" },
+            { "id": "9", "name": "Shah Simmonds", "sourcedId": "TYQ82-Z" },
+            { "id": "10", "name": "Björk Guðmundsdóttire", "sourcedId": "OIQ72-J" },
+            { "id": "11", "name": "Alfie Moreno", "sourcedId": "TBU75-P" },
+            { "id": "12", "name": "Rajan Esparza", "sourcedId": "LBQ62-R" },
+            { "id": "13", "name": "Alan Emrick", "sourcedId": "XBT88-J" },
+            { "id": "14", "name": "Frazer Bishop", "sourcedId": "XYQ62-M" },
+            { "id": "15", "name": "Афанасий" }
+        ]
+    },
+    "refreshAccessToken": {
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwczovL3B1cmwuaW1zZ2xvYmFsLm9yZy9zcGVjL2x0aS1ucnBzL2NsYWltL25hbWVzcm9sZXNlcnZpY2UiOiJmb28iLCJjb250ZXh0SWQiOjEzMzcsImh0dHBzOi8vcHVybC5pbXNnbG9iYWwub3JnL3NwZWMvbHRpL2NsYWltL2NvbnRleHQiOnsiaWQiOiIxMjMiLCJsYWJlbCI6IkNsYXNzcm9vbSBBIn0sImh0dHBzOi8vcHVybC5pbXNnbG9iYWwub3JnL3NwZWMvbHRpL2NsYWltL2N1c3RvbSI6eyJncm91cHMuYWxsQ29udGV4dHMiOlt7ImlkIjoiNDU2IiwibGFiZWwiOiJDbGFzc3Jvb20gQiJ9LHsiaWQiOiI3ODkiLCJsYWJlbCI6IkNsYXNzcm9vbSBDIn0seyJpZCI6ImlkLXVzZWQtYXMtbGFiZWwifV0sImF2YWlsYWJsZUFjdGlvbnMiOlsicmVwb3J0IiwidGVybWluYXRlIiwicmVvcGVuIl0sImV4dHJhQ29sdW1ucyI6WyJpcCJdfX0.-cYe-cH0oheTBDNZxBFQ95HRYQhnyO2-J3wMPbCGOVs"
+    },
+    "sessions-123": {
+        "errors": [],
+        "errors-disabled": ["ws", "interactions", "nrps"],
+        "websocketURL": "ws://echo.websocket.org",
+        "interactions": [
+            {
+                "userId": "0",
+                "deliveryExecution": {
+                    "id": "0",
+                    "startTs": "2021-03-12T12:27:14Z"
+                },
+                "ipAddress": "90.164.131.227",
+                "title": "Foreign Speech",
+                "position": {
+                    "item": 3,
+                    "total": 44
+                },
+                "progressPercentage": 0
+            },
+            {
+                "userId": "1",
+                "deliveryExecution": {
+                    "id": "1",
+                    "startTs": "2021-03-12T09:40:59Z"
+                },
+                "ipAddress": "128.1.239.234",
+                "title": "Alien Biochemistry",
+                "position": {
+                    "part": 1,
+                    "item": 44,
+                    "total": 44
+                },
+                "progressPercentage": 10
+            },
+            {
+                "userId": "2",
+                "deliveryExecution": {
+                    "id": "2",
+                    "startTs": "2021-03-12T11:15:59Z"
+                },
+                "ipAddress": "187.226.92.106",
+                "title": "Space Survival",
+                "position": {
+                    "part": 2,
+                    "item": 3,
+                    "total": 10
+                },
+                "progressPercentage": 20
+            },
+            {
+                "userId": "3",
+                "deliveryExecution": {
+                    "id": "3",
+                    "startTs": "2021-03-12T10:44:59Z"
+                },
+                "ipAddress": "81.159.186.212",
+                "title": "Enhanced Therapy",
+                "position": {
+                    "part": 3,
+                    "item": 5,
+                    "total": 10
+                },
+                "progressPercentage": 30
+            },
+            {
+                "userId": "4",
+                "deliveryExecution": {
+                    "id": "4",
+                    "startTs": "2021-03-12T08:30:00Z"
+                },
+                "ipAddress": "213.141.244.127",
+                "title": "Planetary Physics",
+                "position": {
+                    "part": 1,
+                    "item": 1,
+                    "total": 2
+                },
+                "progressPercentage": 40
+            },
+            {
+                "userId": "5",
+                "deliveryExecution": {
+                    "id": "5",
+                    "startTs": "2021-03-12T14:05:15Z"
+                },
+                "ipAddress": "215.236.100.167",
+                "title": "Alien Cellular Biology",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 5,
+                    "item": 2,
+                    "total": 5
+                },
+                "progressPercentage": 50
+            },
+            {
+                "userId": "6",
+                "deliveryExecution": {
+                    "id": "6",
+                    "startTs": "2021-03-12T07:22:34Z"
+                },
+                "ipAddress": "238.213.229.217",
+                "title": "Alien Criminal Justice",
+                "position": {
+                    "part": 3,
+                    "informationalIndex": 3,
+                    "item": 3,
+                    "total": 10
+                },
+                "progressPercentage": 60
+            },
+            {
+                "userId": "7",
+                "deliveryExecution": {
+                    "id": "7",
+                    "startTs": "2021-03-12T21:12:32Z"
+                },
+                "ipAddress": "175.206.75.45",
+                "title": "Monster Recognition",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 1,
+                    "item": 2,
+                    "total": 10
+                },
+                "progressPercentage": 70
+            },
+            {
+                "userId": "8",
+                "deliveryExecution": {
+                    "id": "8",
+                    "startTs": "2021-03-12T00:00:00Z"
+                },
+                "ipAddress": "244.192.241.107",
+                "title": "Foreign Therapy",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 4,
+                    "item": 1,
+                    "total": 10
+                },
+                "progressPercentage": 80
+            },
+            {
+                "userId": "9",
+                "deliveryExecution": {
+                    "id": "9",
+                    "startTs": "2021-03-12T03:44:30Z"
+                },
+                "ipAddress": "209.116.31.20",
+                "title": "Magic Law",
+                "position": {
+                    "item": 2,
+                    "total": 20
+                },
+                "progressPercentage": 90
+            },
+            {
+                "userId": "10",
+                "deliveryExecution": {
+                    "id": "10",
+                    "startTs": "2021-03-12T09:00:32Z",
+                    "endTs": "2021-03-12T10:55:55Z"
+                },
+                "ipAddress": "88.182.172.250",
+                "title": "Alien Fashion",
+                "position": {
+                    "part": 4,
+                    "informationalIndex": 1,
+                    "item": 5,
+                    "total": 5
+                },
+                "progressPercentage": 50
+            },
+            {
+                "userId": "11",
+                "deliveryExecution": {
+                    "id": "11",
+                    "startTs": "2021-03-12T09:24:21Z",
+                    "endTs": "2021-03-12T11:07:31Z"
+                },
+                "ipAddress": "191.154.124.108",
+                "title": "Healing Magic",
+                "position": {
+                    "part": 1,
+                    "item": 10,
+                    "total": 10
+                },
+                "progressPercentage": 100
+            },
+            {
+                "userId": "12",
+                "deliveryExecution": {
+                    "id": "12",
+                    "startTs": "2021-03-12T07:12:33Z",
+                    "endTs": "2021-03-12T12:15:31Z"
+                },
+                "ipAddress": "217.8.124.124",
+                "title": "Alien Political Sciences",
+                "position": {
+                    "part": 2,
+                    "item": 10,
+                    "total": 10
+                },
+                "progressPercentage": 100
+            }
+        ],
+        "testTakers": [
+            { "id": "0", "name": "Violet Oswald", "sourcedId": "XBQ12-V" },
+            { "id": "1", "name": "пользователь", "sourcedId": "XBQ22-S" },
+            { "id": "2", "name": "Адриан", "sourcedId": "CBQ12-F" },
+            { "id": "3", "name": "John O'Grady", "sourcedId": "RBQ12-A" },
+            { "id": "4", "name": "Steven Collier", "sourcedId": "XBU12-R" },
+            { "id": "5", "name": "Linda Savage", "sourcedId": "KBQ22-G" },
+            { "id": "6", "name": "Lowri Elliott", "sourcedId": "ROQ15-T" },
+            { "id": "7", "name": "Ella-Mai French", "sourcedId": "PBQ62-B" },
+            { "id": "8", "name": "Shanon Mcdougall", "sourcedId": "OBW12-T" },
+            { "id": "9", "name": "Shah Simmonds", "sourcedId": "TYQ82-Z" },
+            { "id": "10", "name": "Björk Guðmundsdóttire", "sourcedId": "OIQ72-J" },
+            { "id": "11", "name": "Alfie Moreno", "sourcedId": "TBU75-P" },
+            { "id": "12", "name": "Rajan Esparza", "sourcedId": "LBQ62-R" },
+            { "id": "13", "name": "Alan Emrick", "sourcedId": "XBT88-J" },
+            { "id": "14", "name": "Frazer Bishop", "sourcedId": "XYQ62-M" },
+            { "id": "15", "name": "Афанасий" }
+        ]
+    },
+    "sessions-456": {
+        "errors": [],
+        "errors-disabled": ["ws", "interactions", "nrps"],
+        "websocketURL": "ws://echo.websocket.org",
+        "interactions": [
+            {
+                "userId": "0",
+                "deliveryExecution": {
+                    "id": "0",
+                    "startTs": "2021-03-12T12:27:14Z"
+                },
+                "ipAddress": "241.201.243.46",
+                "title": "Foreign Speech",
+                "position": {
+                    "item": 2,
+                    "total": 10
+                },
+                "progressPercentage": 0
+            },
+            {
+                "userId": "1",
+                "deliveryExecution": {
+                    "id": "1",
+                    "startTs": "2021-03-12T11:40:59Z"
+                },
+                "ipAddress": "220.29.121.233",
+                "title": "Alien Biochemistry",
+                "position": {
+                    "part": 2,
+                    "item": 12,
+                    "total": 15
+                },
+                "progressPercentage": 13
+            },
+            {
+                "userId": "2",
+                "deliveryExecution": {
+                    "id": "2",
+                    "startTs": "2021-03-12T10:30:59Z"
+                },
+                "ipAddress": "165.248.23.16",
+                "title": "Space Survival",
+                "position": {
+                    "part": 3,
+                    "item": 4,
+                    "total": 15
+                },
+                "progressPercentage": 23
+            },
+            {
+                "userId": "3",
+                "deliveryExecution": {
+                    "id": "3",
+                    "startTs": "2021-03-12T09:21:59Z"
+                },
+                "ipAddress": "169.240.241.160",
+                "title": "Enhanced Therapy",
+                "position": {
+                    "part": 1,
+                    "item": 5,
+                    "total": 5
+                },
+                "progressPercentage": 33
+            },
+            {
+                "userId": "4",
+                "deliveryExecution": {
+                    "id": "4",
+                    "startTs": "2021-03-12T08:44:59Z"
+                },
+                "ipAddress": "210.240.113.189",
+                "title": "Planetary Physics",
+                "position": {
+                    "part": 2,
+                    "item": 22,
+                    "total": 22
+                },
+                "progressPercentage": 43
+            },
+            {
+                "userId": "5",
+                "deliveryExecution": {
+                    "id": "5",
+                    "startTs": "2021-03-12T07:52:59Z"
+                },
+                "ipAddress": "195.159.171.113",
+                "title": "Alien Cellular Biology",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 3,
+                    "item": 3,
+                    "total": 5
+                },
+                "progressPercentage": 53
+            },
+            {
+                "userId": "6",
+                "deliveryExecution": {
+                    "id": "6",
+                    "startTs": "2021-03-12T06:23:59Z"
+                },
+                "ipAddress": "6.96.50.46",
+                "title": "Alien Criminal Justice",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 2,
+                    "item": 3,
+                    "total": 4
+                },
+                "progressPercentage": 63
+            },
+            {
+                "userId": "7",
+                "deliveryExecution": {
+                    "id": "7",
+                    "startTs": "2021-03-12T05:42:59Z"
+                },
+                "ipAddress": "65.214.99.8",
+                "title": "Monster Recognition",
+                "position": {
+                    "part": 3,
+                    "informationalIndex": 2,
+                    "item": 5,
+                    "total": 15
+                },
+                "progressPercentage": 73
+            },
+            {
+                "userId": "8",
+                "deliveryExecution": {
+                    "id": "8",
+                    "startTs": "2021-03-12T13:33:59Z"
+                },
+                "ipAddress": "199.212.61.0",
+                "title": "Foreign Therapy",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 2,
+                    "item": 3,
+                    "total": 10
+                },
+                "progressPercentage": 83
+            },
+            {
+                "userId": "9",
+                "deliveryExecution": {
+                    "id": "9",
+                    "startTs": "2021-03-12T14:21:59Z"
+                },
+                "ipAddress": "101.214.3.199",
+                "title": "Magic Law",
+                "position": {
+                    "item": 1,
+                    "total": 12
+                },
+                "progressPercentage": 93
+            },
+            {
+                "userId": "10",
+                "deliveryExecution": {
+                    "id": "10",
+                    "startTs": "2021-03-12T11:44:59Z",
+                    "endTs": "2021-03-12T14:35:31Z"
+                },
+                "ipAddress": "29.54.73.126",
+                "title": "Alien Fashion",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 2,
+                    "item": 5,
+                    "total": 6
+                },
+                "progressPercentage": 53
+            },
+            {
+                "userId": "11",
+                "deliveryExecution": {
+                    "id": "11",
+                    "startTs": "2021-03-12T11:40:59Z",
+                    "endTs": "2021-03-12T13:21:22Z"
+                },
+                "ipAddress": "113.204.116.18",
+                "title": "Healing Magic",
+                "position": {
+                    "part": 3,
+                    "item": 100,
+                    "total": 100
+                },
+                "progressPercentage": 100
+            },
+            {
+                "userId": "12",
+                "deliveryExecution": {
+                    "id": "12",
+                    "startTs": "2021-03-12T10:30:59Z",
+                    "endTs": "2021-03-12T12:05:55Z"
+                },
+                "ipAddress": "61.114.162.163",
+                "title": "Alien Political Sciences",
+                "position": {
+                    "part": 1,
+                    "item": 2,
+                    "total": 2
+                },
+                "progressPercentage": 100
+            }
+        ],
+        "testTakers": [
+            { "id": "0", "name": "Евфросинья Улья́нова" },
+            { "id": "1", "name": "Kaleb Beaumont" },
+            { "id": "2", "name": "Адриан" },
+            { "id": "3", "name": "Tyla Hendricks" },
+            { "id": "4", "name": "Delores Galloway" },
+            { "id": "5", "name": "Исаия Лавров" },
+            { "id": "6", "name": "Lyla-Rose Holman" },
+            { "id": "7", "name": "Harrison Berg" },
+            { "id": "8", "name": "Ираклий Воронов" },
+            { "id": "9", "name": "Yolanda Price" },
+            { "id": "10", "name": "Presley Tomlinson" },
+            { "id": "11", "name": "Трофим Казаков" },
+            { "id": "12", "name": "Kristian Davison" },
+            { "id": "13", "name": "Cynthia Matthews" },
+            { "id": "14", "name": "Sarah-Jayne Munro" },
+            { "id": "15", "name": "Лука Пономарёв" }
+        ]
+    },
+    "sessions-789": {
+        "errors": [],
+        "errors-disabled": ["ws", "interactions", "nrps"],
+        "websocketURL": "ws://echo.websocket.org",
+        "interactions": [
+            {
+                "userId": "0",
+                "deliveryExecution": {
+                    "id": "0",
+                    "startTs": "2021-03-12T12:27:14Z"
+                },
+                "ipAddress": "130.212.119.156",
+                "title": "Foreign Speech",
+                "position": {
+                    "item": 5,
+                    "total": 10
+                },
+                "progressPercentage": 5
+            },
+            {
+                "userId": "1",
+                "deliveryExecution": {
+                    "id": "1",
+                    "startTs": "2021-03-12T11:40:59Z"
+                },
+                "ipAddress": "79.2.153.225",
+                "title": "Alien Biochemistry",
+                "position": {
+                    "part": 1,
+                    "item": 12,
+                    "total": 20
+                },
+                "progressPercentage": 15
+            },
+            {
+                "userId": "2",
+                "deliveryExecution": {
+                    "id": "2",
+                    "startTs": "2021-03-12T12:40:59Z"
+                },
+                "ipAddress": "154.21.46.175",
+                "title": "Space Survival",
+                "position": {
+                    "part": 3,
+                    "item": 3,
+                    "total": 33
+                },
+                "progressPercentage": 25
+            },
+            {
+                "userId": "3",
+                "deliveryExecution": {
+                    "id": "3",
+                    "startTs": "2021-03-12T13:43:59Z"
+                },
+                "ipAddress": "57.86.181.216",
+                "title": "Enhanced Therapy",
+                "position": {
+                    "part": 1,
+                    "item": 5,
+                    "total": 10
+                },
+                "progressPercentage": 35
+            },
+            {
+                "userId": "4",
+                "deliveryExecution": {
+                    "id": "4",
+                    "startTs": "2021-03-12T14:44:59Z"
+                },
+                "ipAddress": "140.230.164.95",
+                "title": "Planetary Physics",
+                "position": {
+                    "part": 4,
+                    "item": 5,
+                    "total": 5
+                },
+                "progressPercentage": 45
+            },
+            {
+                "userId": "5",
+                "deliveryExecution": {
+                    "id": "5",
+                    "startTs": "2021-03-12T15:45:59Z"
+                },
+                "ipAddress": "138.193.70.126",
+                "title": "Alien Cellular Biology",
+                "position": {
+                    "part": 12,
+                    "informationalIndex": 6,
+                    "item": 2,
+                    "total": 100
+                },
+                "progressPercentage": 55
+            },
+            {
+                "userId": "6",
+                "deliveryExecution": {
+                    "id": "6",
+                    "startTs": "2021-03-12T16:46:59Z"
+                },
+                "ipAddress": "54.90.238.96",
+                "title": "Alien Criminal Justice",
+                "position": {
+                    "part": 4,
+                    "informationalIndex": 4,
+                    "item": 4,
+                    "total": 5
+                },
+                "progressPercentage": 65
+            },
+            {
+                "userId": "7",
+                "deliveryExecution": {
+                    "id": "7",
+                    "startTs": "2021-03-12T10:30:59Z"
+                },
+                "ipAddress": "130.14.190.125",
+                "title": "Monster Recognition",
+                "position": {
+                    "part": 3,
+                    "informationalIndex": 2,
+                    "item": 1,
+                    "total": 12
+                },
+                "progressPercentage": 75
+            },
+            {
+                "userId": "8",
+                "deliveryExecution": {
+                    "id": "8",
+                    "startTs": "2021-03-12T09:20:59Z"
+                },
+                "ipAddress": "27.78.95.94",
+                "title": "Foreign Therapy",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 2,
+                    "item": 4,
+                    "total": 10
+                },
+                "progressPercentage": 85
+            },
+            {
+                "userId": "9",
+                "deliveryExecution": {
+                    "id": "9",
+                    "startTs": "2021-03-12T08:10:59Z"
+                },
+                "ipAddress": "168.29.90.98",
+                "title": "Magic Law",
+                "position": {
+                    "item": 12,
+                    "total": 20
+                },
+                "progressPercentage": 95
+            },
+            {
+                "userId": "10",
+                "deliveryExecution": {
+                    "id": "10",
+                    "startTs": "2021-03-12T07:00:59Z",
+                    "endTs": "2021-03-12T13:33:15Z"
+                },
+                "ipAddress": "249.3.122.148",
+                "title": "Alien Fashion",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 2,
+                    "item": 3,
+                    "total": 3
+                },
+                "progressPercentage": 55
+            },
+            {
+                "userId": "11",
+                "deliveryExecution": {
+                    "id": "11",
+                    "startTs": "2021-03-12T06:00:59Z",
+                    "endTs": "2021-03-12T08:55:13Z"
+                },
+                "ipAddress": "214.67.39.14",
+                "title": "Healing Magic",
+                "position": {
+                    "part": 5,
+                    "item": 10,
+                    "total": 10
+                },
+                "progressPercentage": 100
+            },
+            {
+                "userId": "12",
+                "deliveryExecution": {
+                    "id": "12",
+                    "startTs": "2021-03-12T05:45:59Z",
+                    "endTs": "2021-03-12T07:05:55Z"
+                },
+                "ipAddress": "28.182.36.103",
+                "title": "Alien Political Sciences",
+                "position": {
+                    "part": 1,
+                    "item": 5,
+                    "total": 5
+                },
+                "progressPercentage": 100
+            }
+        ],
+        "testTakers": [
+            { "id": "0", "name": "Леонид Соломин" },
+            { "id": "1", "name": "Amirah Graham" },
+            { "id": "2", "name": "Sheridan Kennedy" },
+            { "id": "3", "name": "Kourtney Hines" },
+            { "id": "4", "name": "Olivia-Grace Quintana" },
+            { "id": "5", "name": "Linda Savage" },
+            { "id": "6", "name": "Роксана Баранова" },
+            { "id": "7", "name": "Scarlett-Rose Phillips" },
+            { "id": "8", "name": "Варвара Селезнёва" },
+            { "id": "9", "name": "Ronan Cuevas" },
+            { "id": "10", "name": "Parker Cartwright" },
+            { "id": "11", "name": "Amaan Hawkins" },
+            { "id": "12", "name": "Никодим Аксёнов" },
+            { "id": "13", "name": "Zayyan Johnson" },
+            { "id": "14", "name": "Sonya Lott" },
+            { "id": "15", "name": "Роберт Голубев" }
+        ]
+    },
+    "sessions-id-used-as-label": {
+        "errors": [],
+        "errors-disabled": ["ws", "interactions", "nrps"],
+        "websocketURL": "ws://echo.websocket.org",
+        "interactions": [
+            {
+                "userId": "0",
+                "deliveryExecution": {
+                    "id": "0",
+                    "startTs": "2021-03-12T12:27:14Z"
+                },
+                "ipAddress": "143.60.166.139",
+                "title": "Foreign Speech",
+                "position": {
+                    "item": 3,
+                    "total": 12
+                },
+                "progressPercentage": 0
+            },
+            {
+                "userId": "1",
+                "deliveryExecution": {
+                    "id": "1",
+                    "startTs": "2021-03-12T11:40:59Z"
+                },
+                "ipAddress": "95.107.115.153",
+                "title": "Alien Biochemistry",
+                "position": {
+                    "part": 3,
+                    "item": 4,
+                    "total": 12
+                },
+                "progressPercentage": 12
+            },
+            {
+                "userId": "2",
+                "deliveryExecution": {
+                    "id": "2",
+                    "startTs": "2021-03-12T12:40:59Z"
+                },
+                "ipAddress": "178.80.32.196",
+                "title": "Space Survival",
+                "position": {
+                    "part": 1,
+                    "item": 3,
+                    "total": 20
+                },
+                "progressPercentage": 22
+            },
+            {
+                "userId": "3",
+                "deliveryExecution": {
+                    "id": "3",
+                    "startTs": "2021-03-12T13:21:59Z"
+                },
+                "ipAddress": "50.238.191.191",
+                "title": "Enhanced Therapy",
+                "position": {
+                    "part": 2,
+                    "item": 15,
+                    "total": 30
+                },
+                "progressPercentage": 32
+            },
+            {
+                "userId": "4",
+                "deliveryExecution": {
+                    "id": "4",
+                    "startTs": "2021-03-12T14:23:59Z"
+                },
+                "ipAddress": "61.231.197.122",
+                "title": "Planetary Physics",
+                "position": {
+                    "part": 3,
+                    "item": 31,
+                    "total": 42
+                },
+                "progressPercentage": 42
+            },
+            {
+                "userId": "5",
+                "deliveryExecution": {
+                    "id": "5",
+                    "startTs": "2021-03-12T15:12:59Z"
+                },
+                "ipAddress": "36.214.86.87",
+                "title": "Alien Cellular Biology",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 4,
+                    "item": 5,
+                    "total": 5
+                },
+                "progressPercentage": 52
+            },
+            {
+                "userId": "6",
+                "deliveryExecution": {
+                    "id": "6",
+                    "startTs": "2021-03-12T07:41:59Z"
+                },
+                "ipAddress": "153.37.75.0",
+                "title": "Alien Criminal Justice",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 1,
+                    "item": 1,
+                    "total": 5
+                },
+                "progressPercentage": 62
+            },
+            {
+                "userId": "7",
+                "deliveryExecution": {
+                    "id": "7",
+                    "startTs": "2021-03-12T06:21:59Z"
+                },
+                "ipAddress": "20.252.183.82",
+                "title": "Monster Recognition",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 3,
+                    "item": 3,
+                    "total": 25
+                },
+                "progressPercentage": 72
+            },
+            {
+                "userId": "8",
+                "deliveryExecution": {
+                    "id": "8",
+                    "startTs": "2021-03-12T05:33:59Z"
+                },
+                "ipAddress": "236.203.226.194",
+                "title": "Foreign Therapy",
+                "position": {
+                    "part": 1,
+                    "informationalIndex": 3,
+                    "item": 4,
+                    "total": 12
+                },
+                "progressPercentage": 82
+            },
+            {
+                "userId": "9",
+                "deliveryExecution": {
+                    "id": "9",
+                    "startTs": "2021-03-12T12:21:59Z"
+                },
+                "ipAddress": "78.60.213.108",
+                "title": "Magic Law",
+                "position": {
+                    "item": 24,
+                    "total": 50
+                },
+                "progressPercentage": 92
+            },
+            {
+                "userId": "10",
+                "deliveryExecution": {
+                    "id": "10",
+                    "startTs": "2021-03-12T10:09:59Z",
+                    "endTs": "2021-03-12T11:14:33Z"
+                },
+                "ipAddress": "4.111.105.77",
+                "title": "Alien Fashion",
+                "position": {
+                    "part": 2,
+                    "informationalIndex": 3,
+                    "item": 4,
+                    "total": 6
+                },
+                "progressPercentage": 52
+            },
+            {
+                "userId": "11",
+                "deliveryExecution": {
+                    "id": "11",
+                    "startTs": "2021-03-12T11:00:59Z",
+                    "endTs": "2021-03-12T11:05:00Z"
+                },
+                "ipAddress": "207.181.5.11",
+                "title": "Healing Magic",
+                "position": {
+                    "part": 3,
+                    "item": 3,
+                    "total": 5
+                },
+                "progressPercentage": 100
+            },
+            {
+                "userId": "12",
+                "deliveryExecution": {
+                    "id": "12",
+                    "startTs": "2021-03-12T07:33:59Z",
+                    "endTs": "2021-03-12T12:05:55Z"
+                },
+                "ipAddress": "145.120.156.181",
+                "title": "Alien Political Sciences",
+                "position": {
+                    "part": 2,
+                    "item": 20,
+                    "total": 20
+                },
+                "progressPercentage": 100
+            }
+        ],
+        "testTakers": [
+            { "id": "0" },
+            { "id": "1" },
+            { "id": "2" },
+            { "id": "3" },
+            { "id": "4", "name": "Маргарита Глебова" },
+            { "id": "5", "name": "Алевтина Назарова" },
+            { "id": "6", "name": "Abbas Grey" },
+            { "id": "7", "name": "Ishmael Gomez" },
+            { "id": "8", "name": "Прокл Глебов" },
+            { "id": "9", "name": "Abigail Foreman" },
+            { "id": "10", "name": "Konnor Truong" },
+            { "id": "11", "name": "Виктор Артёмов" },
+            { "id": "12", "name": "Edmund Vang" },
+            { "id": "13", "name": "Sonia Milner" },
+            { "id": "14", "name": "Velma Alvarez" },
+            { "id": "15", "name": "Родион Калинин" }
+        ]
+    },
+    "acs": {
+        "0": {
+            "success": true
+        },
+        "1": {
+            "success": true
+        }
+    }
+}

@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.1.1\n"
+"Report-Msgid-Bugs-To: \n"
+
+#: ..\component\monitoring\Monitoring.svelte:85
+#: ..\component\monitoring\Monitoring.svelte:98
+msgid "Completion"
+msgstr "Выполнено"
+
+#: ..\component\error\errorPopup\ErrorPopup.svelte:18
+msgid "Error"
+msgstr "Ошибка"
+
+#: ..\component\monitoring\Monitoring.svelte:50
+msgid "Finished"
+msgstr "Завершено"
+
+#: ..\controller\error\error.js:35
+msgid "Internal server error"
+msgstr "Внутренняя ошибка сервера"
+
+#: ..\component\monitoring\Monitoring.svelte:46
+msgid "In progress"
+msgstr "В прогрессе"
+
+#: ..\component\monitoring\Monitoring.svelte:40
+msgid "Not started"
+msgstr "Не начато"
+
+#: ..\component\monitoring\Monitoring.svelte:90
+msgid "Position"
+msgstr "Позиция"
+
+#: ..\component\monitoring\Monitoring.svelte:356
+msgid "Proctoring Screen"
+msgstr "Экран проктора"
+
+#: ..\component\monitoring\Monitoring.svelte:361
+msgid "Proctoring Table"
+msgstr "Таблица проктора"
+
+#: ..\controller\error\error.js:36
+msgid "Your session ID has expired. Try to refresh the page or contact the system administrator."
+msgstr "ID сессии истек. Попытайтесь обновить страницу или обратитесь к системному администратору."
+
+#: ..\component\monitoring\Monitoring.svelte:103
+msgid "Finish time"
+msgstr "Время отправки"
+
+#: ..\component\monitoring\Monitoring.svelte:91
+#: ..\component\monitoring\Monitoring.svelte:104
+msgid "Time spent"
+msgstr "Время выполнения"
+
+#: ..\component\monitoring\Monitoring.svelte:78
+#: ..\component\monitoring\Monitoring.svelte:82
+#: ..\component\monitoring\Monitoring.svelte:95
+msgid "Name"
+msgstr "Имя пользователя"
+
+#: ..\component\details\Details.svelte:85
+#: ..\component\details\Details.svelte:29
+msgid "Test taker"
+msgstr "Экзаменуемый"
+
+#: ..\component\details\Details.svelte:88
+msgid "Status"
+msgstr "Статус"
+
+#: ..\component\details\Details.svelte:25
+msgid "Monitoring"
+msgstr "Мониторинг"
+
+#: ..\core\utils\parsePositionLabel.js:21
+msgid "part"
+msgstr "часть"
+
+#: ../core/utils/parseInteractionsArray.js:110
+msgid "at"
+msgstr "в"

@@ -1,0 +1,133 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`visual test renders 1`] = `
+<body>
+  <div>
+    <div
+      class="wrapper hiddenVisibility"
+    >
+      <section
+        class="inverted"
+      >
+        <div
+          class="headerbar"
+        >
+          <header>
+             
+             
+            <div
+              class="content"
+            >
+              <span
+                class="selectbar-span"
+                role="button"
+                tabindex="0"
+              >
+                <span
+                  class="selectbar-span"
+                  tabindex="-1"
+                >
+                  <button
+                    aria-label=""
+                    class="icon-bar-btn actionable base-16 default"
+                    title=""
+                  >
+                    <svg
+                      aria-hidden="false"
+                      class="icon medium"
+                      viewBox="0 0 16 16"
+                    >
+                      <title>
+                        Checkbox unchecked icon
+                      </title>
+                    </svg>
+                     
+                     
+                  </button>
+                </span>
+                 
+                <span
+                  class="selectbar-span"
+                >
+                  0
+                   
+                  SELECTED
+                </span>
+              </span>
+            </div>
+          </header>
+           
+          <aside>
+            <ol
+              class="end"
+            >
+              <li>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="Terminate"
+                  class="icon-bar-btn actionable base-16 default with-label"
+                >
+                  <svg
+                    aria-hidden="false"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Terminate icon
+                    </title>
+                    <path
+                      d="M8,13A5,5,0,0,1,6.33,3.3l.34,1a4,4,0,1,0,2.66,0l.34-1A5,5,0,0,1,8,13Z"
+                    />
+                    <path
+                      d="M15,1V15H1V1H15m0-1H1A1,1,0,0,0,0,1V15a1,1,0,0,0,1,1H15a1,1,0,0,0,1-1V1a1,1,0,0,0-1-1Z"
+                    />
+                    <path
+                      d="M8,8a.5.5,0,0,1-.5-.5v-4a.5.5,0,0,1,1,0v4A.5.5,0,0,1,8,8Z"
+                    />
+                  </svg>
+                   
+                  <span
+                    class="label"
+                  >
+                    Terminate
+                  </span>
+                   
+                </button>
+              </li>
+              <li>
+                <button
+                  aria-haspopup="dialog"
+                  aria-label="Report"
+                  class="icon-bar-btn actionable base-16 default with-label"
+                >
+                  <svg
+                    aria-hidden="false"
+                    class="icon medium"
+                    viewBox="0 0 16 16"
+                  >
+                    <title>
+                      Flag outline icon
+                    </title>
+                    <path
+                      d="M13.41,6l2.3-2.29a1,1,0,0,0,.21-1.09A1,1,0,0,0,15,2H3V.5a.5.5,0,0,0-1,0V15H.5a.5.5,0,0,0,0,1h4a.5.5,0,0,0,0-1H3V10H15a1,1,0,0,0,.92-.62,1,1,0,0,0-.21-1.09ZM3,9V3H15L12,6l3,3Z"
+                    />
+                  </svg>
+                   
+                  <span
+                    class="label"
+                  >
+                    Report
+                  </span>
+                   
+                </button>
+              </li>
+               
+            </ol>
+             
+          </aside>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+`;

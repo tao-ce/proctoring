@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ErrorScreen component renders 1`] = `
+<body>
+  <div>
+    <div
+      id="wrapper"
+    >
+      <div
+        class="icon-container"
+      >
+        <svg
+          aria-hidden="false"
+          class="icon medium"
+          viewBox="0 0 16 16"
+        >
+          <title>
+            Lightning bolt icon
+          </title>
+          <path
+            d="M8 0h4.08L9 6h4L5 16l2-7H4l4-9z"
+          />
+        </svg>
+      </div>
+       
+      <section>
+        <h5>
+          testing error title
+        </h5>
+         
+        <p>
+          testing error info
+        </p>
+      </section>
+    </div>
+  </div>
+</body>
+`;

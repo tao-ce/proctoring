@@ -1,0 +1,14 @@
+{
+    "include":[
+        {
+            "app": "proctoring/proctoring-fe-bootstrap",
+            "dockerfile-path": "docker/gcp/bootstrap.dockerfile",
+            "authors":"#squad-proctoring"
+        },
+        {
+            "app": "proctoring/proctoring-fe-static",
+            "dockerfile-path": "docker/gcp/static.dockerfile",
+            "authors":"#squad-proctoring"
+        }
+    ]
+}

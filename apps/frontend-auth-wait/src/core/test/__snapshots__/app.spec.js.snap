@@ -1,0 +1,325 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`app polling error component on error: 500 response 1`] = `
+<body>
+  <div
+    id="page"
+  >
+    <div
+      class="error-page"
+    >
+      <div
+        class="container"
+      >
+        <div
+          class="icon-container"
+        >
+          <svg
+            aria-hidden="false"
+            class="icon medium"
+            viewBox="0 0 16 16"
+          >
+            <title>
+              Lightning bolt icon
+            </title>
+            <path
+              d="M8 0h4.08L9 6h4L5 16l2-7H4l4-9z"
+            />
+          </svg>
+        </div>
+         
+        <div
+          class="info"
+        >
+          <h1
+            class="ui-heading-xl"
+            tabindex="-1"
+          >
+            Unexpected error.
+          </h1>
+           
+          <p>
+            Sorry, an unexpected error happened.
+          </p>
+           
+          <p>
+            Please reload the page or contact your administrator.
+          </p>
+           
+          <div
+            class="button-container"
+          >
+            <button
+              class="actionable secondary pill small"
+              type="button"
+            >
+               
+               
+              Reload the page
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`app polling error component on error: retires 1`] = `
+<body>
+  <div
+    id="page"
+  >
+    <div
+      class="error-page"
+    >
+      <div
+        class="container"
+      >
+        <div
+          class="icon-container"
+        >
+          <svg
+            aria-hidden="false"
+            class="icon medium"
+            viewBox="0 0 16 16"
+          >
+            <title>
+              Lightning bolt icon
+            </title>
+            <path
+              d="M8 0h4.08L9 6h4L5 16l2-7H4l4-9z"
+            />
+          </svg>
+        </div>
+         
+        <div
+          class="info"
+        >
+          <h1
+            class="ui-heading-xl"
+            tabindex="-1"
+          >
+            Unexpected error.
+          </h1>
+           
+          <p>
+            Sorry, an unexpected error happened.
+          </p>
+           
+          <p>
+            Please reload the page or contact your administrator.
+          </p>
+           
+          <div
+            class="button-container"
+          >
+            <button
+              class="actionable secondary pill small"
+              type="button"
+            >
+               
+               
+              Reload the page
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`app polling error component on error: timeout 1`] = `
+<body>
+  <div
+    id="page"
+  >
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Please wait
+      </h2>
+       
+      <div
+        aria-live="assertive"
+        class="loading-wrapper "
+        role="status"
+      >
+        <div
+          class="loading"
+        />
+         
+        <div
+          class="content"
+        >
+          <p
+            class="text"
+          >
+            Authorization in progress...
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+`;
+
+exports[`app polling polls considering env options 1`] = `
+<body>
+  <div
+    id="page"
+  />
+</body>
+`;
+
+exports[`app polling polls considering env options 2`] = `
+<body>
+  <div
+    id="page"
+  >
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Please wait
+      </h2>
+       
+      <div
+        aria-live="assertive"
+        class="loading-wrapper "
+        role="status"
+      >
+        <div
+          class="loading"
+        />
+         
+        <div
+          class="content"
+        >
+          <p
+            class="text"
+          >
+            Authorization in progress...
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+`;
+
+exports[`app polling polls considering env options 3`] = `
+<body>
+  <div
+    id="page"
+  >
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Your test is ready
+      </h2>
+       
+      <div
+        class="btn-container"
+      >
+        <button
+          class="actionable primary pill small fullwidth"
+          name="start-test"
+          type="button"
+        >
+           
+           
+          Start test
+        </button>
+      </div>
+    </main>
+  </div>
+</body>
+`;
+
+exports[`app polling polls until success then renders start button 1`] = `
+<body>
+  <div
+    id="page"
+  />
+</body>
+`;
+
+exports[`app polling polls until success then renders start button 2`] = `
+<body>
+  <div
+    id="page"
+  >
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Please wait
+      </h2>
+       
+      <div
+        aria-live="assertive"
+        class="loading-wrapper "
+        role="status"
+      >
+        <div
+          class="loading"
+        />
+         
+        <div
+          class="content"
+        >
+          <p
+            class="text"
+          >
+            Authorization in progress...
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+`;
+
+exports[`app polling polls until success then renders start button 3`] = `
+<body>
+  <div
+    id="page"
+  >
+    <main
+      class="wait-page"
+    >
+      <h2
+        tabindex="-1"
+      >
+        Your test is ready
+      </h2>
+       
+      <div
+        class="btn-container"
+      >
+        <button
+          class="actionable primary pill small fullwidth"
+          name="start-test"
+          type="button"
+        >
+           
+           
+          Start test
+        </button>
+      </div>
+    </main>
+  </div>
+</body>
+`;

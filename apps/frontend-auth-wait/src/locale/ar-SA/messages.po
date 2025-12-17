@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+msgid ""
+msgstr ""
+"Project-Id-Version: tao-ignite\n"
+"POT-Creation-Date: 2025-05-19 12:57\n"
+"PO-Revision-Date: 2025-05-19 14:11\n"
+"Last-Translator: \n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: tao-i18n-tools\n"
+"X-Crowdin-Project: tao-ignite\n"
+"X-Crowdin-Project-ID: 590903\n"
+"X-Crowdin-Language: ar\n"
+"X-Crowdin-File: /[oat-sa.proctoring] develop/apps/frontend-auth-wait/src/locale/messages.pot\n"
+"X-Crowdin-File-ID: 1165\n"
+
+#: ../component/ErrorPage.svelte:102
+msgid "Reload the page"
+msgstr "إعادة تحميل الصفحة"
+
+#: ../component/Wait.svelte:53
+msgid "Your test is ready"
+msgstr "إختبارك جاهز"
+
+#: ../component/Wait.svelte:57
+msgid "Start test"
+msgstr "بدء الاختبار"
+
+#: ../component/Wait.svelte:66
+msgid "Please wait"
+msgstr "الرجاء الانتظار"
+
+#: ../component/Wait.svelte:67
+msgid "Authorization in progress..."
+msgstr "الترخيص قيد التقدم..."
+
+#: ../core/errorMessage.js:28
+msgid "Timeout"
+msgstr "مهلة"
+
+#: ../core/errorMessage.js:31
+msgid "This page cannot be reached."
+msgstr "لا يمكن الوصول إلى هذه الصفحة."
+
+#: ../core/errorMessage.js:34
+#: ../core/errorMessage.js:43
+#: ../core/errorMessage.js:76
+msgid "Please reload the page or contact your administrator."
+msgstr "الرجاء إعادة تحميل الصفحة أو الاتصال بالمسؤول."
+
+#: ../core/errorMessage.js:40
+msgid "No connection to the service."
+msgstr "لا يوجد اتصال بالخدمة."
+
+#: ../core/errorMessage.js:49
+msgid "No internet connection."
+msgstr "لا يوجد اتصال بالإنترنت."
+
+#: ../core/errorMessage.js:52
+msgid "Please check your internet connection or contact your test administrator."
+msgstr "الرجاء التحقق من اتصالك بالإنترنت أو الاتصال بمسؤول الاختبار الخاص بك."
+
+#: ../core/errorMessage.js:58
+msgid "Service busy."
+msgstr "الخدمة مشغولة."
+
+#: ../core/errorMessage.js:61
+msgid "The service is temporarily unavailable due to high traffic load."
+msgstr "الخدمة غير متوفرة مؤقتاً بسبب ارتفاع حجم حركة المرور."
+
+#: ../core/errorMessage.js:64
+msgid "Please wait for a few minutes and try again."
+msgstr "الرجاء الانتظار لبضع دقائق وحاول مرة أخرى."
+
+#: ../core/errorMessage.js:70
+#: ../core/errorMessage.js:82
+msgid "Unexpected error."
+msgstr "خطأ غير متوقع."
+
+#: ../core/errorMessage.js:73
+msgid "Sorry, an unexpected error happened."
+msgstr "عذراً، حدث خطأ غير متوقع."
+
+#: ../core/errorMessage.js:85
+msgid "The system identified multiple active sessions."
+msgstr "وحدد النظام عدة دورات نشطة."
+
+#: ../core/errorMessage.js:88
+msgid "In order to continue where you left off, please click on the Reload button."
+msgstr "للمتابعة حيث توقفت، يرجى النقر على زر إعادة التحميل."
+

@@ -1,0 +1,33 @@
+// SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+//
+// SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+syntax = "proto3";
+option go_package = "github.com/oat-sa/proctoring/apps/protobuf/grpc";
+
+package grpc;
+import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
+import "interaction/interaction.proto";
+
+// EventMessage represents a simple message transfered to message queue
+message EventMessage {
+	string key = 1;
+	Payload payload = 2;
+}
+
+message Payload {
+	string version = 1;
+	interaction.Interaction payload  = 2;
+}
+
+// Gateway service provides a helper for PHP applications
+service Gateway {
+	// Publish method receives an event and publishes it to a message queue
+	rpc Publish(EventMessage) returns (google.protobuf.BoolValue) {
+		option (google.api.http) = {
+			post: "/publish"
+			body: "*"
+		};
+	}
+}

@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+document_manager:
+    connections:
+        memory_connection:
+            driver: array
+            options: [ ]
+    handlers:
+        domain_handler:
+            connection: memory_connection
+            classes:
+                App\DocumentManager\Document\AssessmentDocument:
+                    storageName: '%env(DOCUMENT_MANAGER_TABLE_NAME_ASSESSMENT)%'

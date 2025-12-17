@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+#
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+#application messages:
+lti:
+  error:
+    invalid_token: 'Ugyldig autorisasjonstoken.'
+    invalid_request: 'Det manglar autorisasjonsheader i førespurnaden.'
+    no_context_id: 'Kan ikkje opne kandidatoversikten. Beklager, vi kan ikke starte monitoreringsverktøyet. Kontakt systemadministrator.'
+    invalid_tenant_id: 'Finn ikkje tilknytta tenant id.'
+    invalid_allow_display_all_type: 'groups.allowDisplayAll must be a boolean.'
+    invalid_all_contexts: 'groups.allContexts must be an array of objects with id and label'
+    no_all_contexts_elements: 'groups.allContexts must have at least one element'
+    jwt_token_build: 'Kan ikkje byggje JWT token.'
+    default: 'Monitoreringsverktøyet er ikkje tilgjengeleg. (Beklagar, vi kan ikkje opne monitoreringsbilete). Prøv igjen eller kontakt systemadministrator.'
+runtime:
+  error:
+    missing_message: 'Nødvendig parameter "registrering" manglar.'
+    missing_url:  'Nødvendig parameter "url" manglar.'
+nrps:
+  error:
+    default: 'Kan ikkje opne deltakerlista. Beklager, vi kan ikkje starte monitoreringsverktøyet. Prøv igjen eller kontakt systemadministrator.'
+frontend:
+  error:
+    title: 'Intern server feil'
+acs:
+  error:
+    actions: 'Handling støttes ikke.'
+    search: 'ACS-nyttelast ble ikke funnet for testøkten.'
+    invalid_context_id: 'Du har ikke lov til å utføre handlingen på den testøkten.'
+    failed_request: 'Samtalen til ACS-tjenesten lyktes ikke. Prøv igjen eller kontakt administratoren din.'

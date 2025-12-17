@@ -1,0 +1,18 @@
+{
+  "url": "https://pr-lti-be-proctoring-dev.dev.gcp-eu.taocloud.org",
+  "contextId": "k6",
+
+  "acs": {
+    "endpoint": "/api/v1/actions/acs",
+    "deliveryExecutionId": "2fc1d811af17-suomynona#d8341be00a89#0a92fab3230134cca6eadd9898325b9b2ae67998#1",
+    "sub": "anonymous-71fa118d1cf2"
+  },
+
+  "jwt": {
+    "privateKeyPath": "/app/lti13-gateway/credentials/private.key",
+    "privateKeyID": "kid1",
+    
+    "issuer": "https://devkit-proctoring-dev.dev.gcp-eu.taocloud.org/platform",
+    "targetLinkEndpoint": "/api/v1/lti1p3/launch"
+  }
+}

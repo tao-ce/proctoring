@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["./src/*"],
+            "core/*": ["./node_modules/@oat-sa/tao-core-sdk/src/core/*"],
+            "tao-core-sdk/*": ["./node_modules/@oat-sa/tao-core-sdk/src/*"]
+        }
+    },
+    "exclude": ["node_modules", "dist"]
+}
