@@ -122,9 +122,6 @@
             "config/packages/nyholm_psr7.yaml"
         ]
     },
-    "oat-sa/bundle-bigtable-document-manager": {
-        "version": "0.10.0"
-    },
     "oat-sa/bundle-document-manager": {
         "version": "0.7.0"
     },
