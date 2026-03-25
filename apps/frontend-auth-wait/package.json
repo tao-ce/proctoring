@@ -87,10 +87,10 @@
     "svelte-preprocess": "^5.1.4"
   },
   "dependencies": {
-    "@oat-sa-private/ui-components": "^17.13.0",
-    "@oat-sa-private/ui-core": "^1.3.3",
-    "@oat-sa-private/ui-elements": "^12.2.4",
-    "@oat-sa-private/ui-identity": "^6.5.0"
+    "@oat-sa-private/ui-components": "npm:@tao-ce/ui-components@^17.16.0",
+    "@oat-sa-private/ui-core": "npm:@tao-ce/ui-core@^1.4.0",
+    "@oat-sa-private/ui-elements": "npm:@tao-ce/ui-elements@^12.3.6",
+    "@oat-sa-private/ui-identity": "npm:@tao-ce/ui-identity@^6.9.1"
   },
   "author": {
     "name": "Open Assessment Technologies S.A.",
