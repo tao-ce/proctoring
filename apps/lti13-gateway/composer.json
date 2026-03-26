@@ -16,7 +16,7 @@
     "grpc/grpc": "^1.5",
     "lcobucci/jwt": "4.*",
     "nelmio/cors-bundle": "^2.2",
-    "oat-sa/bundle-document-manager": "*",
+    "oat-sa/bundle-document-manager": "dev-main as 0.7",
     "oat-sa/bundle-elasticsearch-document-manager": "*",
     "oat-sa/bundle-em-client": "*",
     "oat-sa/bundle-health-check": "*",
