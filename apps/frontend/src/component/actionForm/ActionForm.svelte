@@ -155,6 +155,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         $selectedInteractions.forEach(interaction => {
             const action = Object.keys(actionsList).find(key => actionsList[key] === type);
             const interactionAcs = {
+                resource_link_id: interaction.resourceLinkId || '',
                 delivery_execution_id: interaction.deliveryExecution.id,
                 userName: interaction.user.name,
                 sub: interaction.user.id,

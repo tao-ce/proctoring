@@ -41,7 +41,7 @@ class AuthorizeActionTest extends WebTestCase
                 $this->callback(
                     function ($metadata) {
                         $this->assertInstanceOf(ProctorActionMetadata::class, $metadata);
-                        $this->assertSame('bar', $metadata->getProctorName());
+                        $this->assertSame('base name', $metadata->getProctorName());
                         $this->assertSame('foo', $metadata->getProctorId());
                         $this->assertSame('127.0.0.1', $metadata->getIp());
                         $this->assertSame('Symfony BrowserKit', $metadata->getUserAgent());
@@ -71,6 +71,7 @@ class AuthorizeActionTest extends WebTestCase
         $claims = [
             'sub' => '',
             'given_name' => 'bar',
+            'name' => 'base name',
             'ltiClaims' => ['sub' => 'foo'],
         ];
 

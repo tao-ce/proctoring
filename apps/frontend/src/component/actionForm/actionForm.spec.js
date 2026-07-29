@@ -38,6 +38,7 @@ const interaction = {
         name: 'Zelda',
         id: 'zelda-id'
     },
+    resourceLinkId: 'resource-link-id',
     deliveryExecution: {
         startTs: '2020-11-26T10:10:17',
         id: 'inProgress-id'
@@ -439,6 +440,7 @@ describe('report redirections', () => {
         expect(router.redirect).toHaveBeenCalledWith(routes.home);
         const receivedFormData = apiModule.postAcs.mock.calls[0][0];
         expect(receivedFormData[0].reason_msg).toBe('my custom message');
+        expect(receivedFormData[0].resource_link_id).toBe('resource-link-id');
         expect(receivedFormData[0].delivery_execution_id).toBe('inProgress-id');
         expect(receivedFormData[0].sub).toBe('zelda-id');
         expect(receivedFormData[0].action).toBe('report');
@@ -501,6 +503,7 @@ describe('terminate redirections', () => {
         expect(router.redirect).toHaveBeenCalledWith(routes.home);
         const receivedFormData = apiModule.postAcs.mock.calls[0][0];
         expect(receivedFormData[0].reason_msg).toBe('my custom message');
+        expect(receivedFormData[0].resource_link_id).toBe('resource-link-id');
         expect(receivedFormData[0].delivery_execution_id).toBe('inProgress-id');
         expect(receivedFormData[0].sub).toBe('zelda-id');
         expect(receivedFormData[0].action).toBe('terminate');

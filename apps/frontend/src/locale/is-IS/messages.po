@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-09-18 09:48\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Icelandic\n"
 "Language: is\n"
@@ -710,11 +710,11 @@ msgstr "%dmín"
 msgid "%ds"
 msgstr "%dsek"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Þú getur lesið meira um þetta í"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "og"
 
@@ -847,19 +847,19 @@ msgstr "Lokið"
 msgid "Position"
 msgstr "Staðsetning"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Fylgjast með"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Yfirlit"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Það gætu verið aðrir notendur sem hafa ekki hafið lotuna. Til að sjá þá, vinsamlegast skoðaðu"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "yfirlitssíða fyrirlagnar"
 
@@ -894,11 +894,11 @@ msgstr "Skilað"
 msgid "Not started"
 msgstr "Próf ekki hafið"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Heimila"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Halda áfram"
 
@@ -1250,7 +1250,7 @@ msgstr "Prófi lokað"
 
 #: ../store/acs.js:179
 msgid "The termination of the test taker"
-msgstr ""
+msgstr "Fjarlægja próftaka"
 
 #: ../store/acs.js:186
 msgid "Reopening tests"
@@ -1266,11 +1266,11 @@ msgstr "Hlé gert á prófi"
 
 #: ../store/acs.js:195
 msgid "The pause of the test taker"
-msgstr ""
+msgstr "Pása próftaka"
 
 #: ../store/acs.js:203
 msgid "The extend time of the test taker"
-msgstr ""
+msgstr "Framlenging á tíma próftaka"
 
 #: ../store/acs.js:210
 msgid "Remove additional time"
@@ -1286,15 +1286,15 @@ msgstr "Próftaka hefst aftur"
 
 #: ../store/acs.js:219
 msgid "The resume of the test taker"
-msgstr ""
+msgstr "Enduropnun próftaka"
 
 #: ../store/acs.js:226
 msgid "Resetting sessions"
-msgstr ""
+msgstr "Endurstilla próffyrirlagnir"
 
 #: ../store/acs.js:227
 msgid "Resetting session for test taker"
-msgstr ""
+msgstr "Endurstilla próffyrirlögn fyrir próftaka"
 
 #: dynamicKeys.js:13
 msgid "Test taker information up to date."
@@ -1385,7 +1385,7 @@ msgstr "Opna aftur"
 #: dynamicKeys.js:154
 #: dynamicKeys.js:155
 msgid "Extend time"
-msgstr ""
+msgstr "Framlengja tíma"
 
 #: dynamicKeys.js:71
 #: dynamicKeys.js:72
@@ -1396,35 +1396,35 @@ msgstr "Endurræsa"
 
 #: dynamicKeys.js:75
 msgid "Do you want to proceed pausing the test for test taker %s?"
-msgstr ""
+msgstr "Viltu halda áfram að gera hlé á prófi fyrir próftaka %s?"
 
 #: dynamicKeys.js:76
 msgid "Do you want to proceed pausing these %d tests?"
-msgstr ""
+msgstr "Viltu halda áfram að gera hlé á þessum %d prófum?"
 
 #: dynamicKeys.js:77
 msgid "Do you want to proceed with the termination of the test for test taker %s?"
-msgstr ""
+msgstr "Viltu halda áfram að fjarlægja próffyrirlögn af próftaka %s?"
 
 #: dynamicKeys.js:81
 msgid "Do you want to proceed with the termination of these %d tests?"
-msgstr ""
+msgstr "Viltu halda áfram að fjarlægja þessi %d próf?"
 
 #: dynamicKeys.js:85
 msgid "Do you want to proceed with the reopening of the test for test taker %s?"
-msgstr ""
+msgstr "Viltu halda áfram að enduropna próf fyrir próftaka %s?"
 
 #: dynamicKeys.js:89
 msgid "Do you want to proceed with the reopening of these %d tests?"
-msgstr ""
+msgstr "Viltu halda áfram með enduropnun þessara %d prófa?"
 
 #: dynamicKeys.js:90
 msgid "Do you want to proceed extending the time for test taker %s?"
-msgstr ""
+msgstr "Viltu halda áfram að framlengja tíma fyrir próftaka %s?"
 
 #: dynamicKeys.js:94
 msgid "Do you want to proceed extending the time for these %d tests?"
-msgstr ""
+msgstr "Viltu halda áfram að framlengja tíma í þessum %d prófum?"
 
 #: dynamicKeys.js:98
 #: dynamicKeys.js:139
@@ -1438,11 +1438,11 @@ msgstr "Fjarlægja auka tíma frá %d próftökum"
 
 #: dynamicKeys.js:100
 msgid "Do you want to reset these %d sessions?"
-msgstr ""
+msgstr "Viltu endurstilla þessar %d próffyrirlagnir?"
 
 #: dynamicKeys.js:101
 msgid "Do you want to reset the session for test taker %s?"
-msgstr ""
+msgstr "Viltu endurstilla þessar próffyrirlagnir fyrir próftaka %s?"
 
 #: dynamicKeys.js:104
 #: dynamicKeys.js:107
@@ -1451,11 +1451,11 @@ msgstr "Munið að allur auka tími sem er gefinn áður en lota byrjar verður 
 
 #: dynamicKeys.js:112
 msgid "Yes, pause test"
-msgstr ""
+msgstr "Já, gera hlé á prófi"
 
 #: dynamicKeys.js:113
 msgid "Yes, pause %d tests"
-msgstr ""
+msgstr "Já, gera hlé á %d prófum"
 
 #: dynamicKeys.js:114
 msgid "Yes, terminate test"
@@ -1463,7 +1463,7 @@ msgstr "Já, ég vil ljúka prófi"
 
 #: dynamicKeys.js:115
 msgid "Yes, terminate %d tests"
-msgstr ""
+msgstr "Já, ljúka %d prófum"
 
 #: dynamicKeys.js:116
 msgid "Yes, reopen test"
@@ -1471,40 +1471,40 @@ msgstr "Já, ég vil opna prófið"
 
 #: dynamicKeys.js:117
 msgid "Yes, reopen %d tests"
-msgstr ""
+msgstr "Já, enduropna %d próf"
 
 #: dynamicKeys.js:118
 #: dynamicKeys.js:119
 msgid "Yes, extend time"
-msgstr ""
+msgstr "Já, framlengja tíma"
 
 #: dynamicKeys.js:122
 msgid "Yes, reset the session"
-msgstr ""
+msgstr "Já. endurræsa próffyrirlögn"
 
 #: dynamicKeys.js:123
 msgid "Yes, reset the sessions"
-msgstr ""
+msgstr "Já, endurræsa próffyrirlagnirnar"
 
 #: dynamicKeys.js:124
 msgid "Yes, reset %d sessions"
-msgstr ""
+msgstr "Já, endurræsa %d próffyrirlagnir"
 
 #: dynamicKeys.js:127
 msgid "Report test taker: %s"
-msgstr ""
+msgstr "Tilkynna próftaka: %s"
 
 #: dynamicKeys.js:128
 msgid "Report test takers (%d)"
-msgstr ""
+msgstr "Tilkynna próftaka (%d)"
 
 #: dynamicKeys.js:129
 msgid "Pause test for test taker: %s"
-msgstr ""
+msgstr "Gera hlé á prófi fyrir próftaka: %s"
 
 #: dynamicKeys.js:130
 msgid "Pause test for test takers (%d)"
-msgstr ""
+msgstr "Gera hlé á prófi fyrir próftaka (%d)"
 
 #: dynamicKeys.js:131
 msgid "Resume test for test taker: %s"
@@ -1512,83 +1512,83 @@ msgstr "Halda áfram með prófið"
 
 #: dynamicKeys.js:132
 msgid "Resume test for test taker (%d)"
-msgstr ""
+msgstr "Halda áfram með próf fyrir próftaka (%d)"
 
 #: dynamicKeys.js:133
 msgid "Terminate session for test taker: %s"
-msgstr ""
+msgstr "Loka próffyrirlögn fyrir próftaka: %s"
 
 #: dynamicKeys.js:134
 msgid "Terminate sessions (%d)"
-msgstr ""
+msgstr "Loka próffyrirlögnum (%d)"
 
 #: dynamicKeys.js:135
 msgid "Reopen session for test taker: %s"
-msgstr ""
+msgstr "Enduropna próffyrirlögn fyrir próftaka: %s"
 
 #: dynamicKeys.js:136
 msgid "Reopen sessions (%d)"
-msgstr ""
+msgstr "Enduropna próffyrirlagnir (%d)"
 
 #: dynamicKeys.js:137
 msgid "Extend time for test taker: %s"
-msgstr ""
+msgstr "Framlengja tíma fyrir próftaka: %s"
 
 #: dynamicKeys.js:138
 msgid "Extend time for test takers (%d)"
-msgstr ""
+msgstr "Framlengja tíma fyrir próftaka (%d)"
 
 #: dynamicKeys.js:141
 msgid "Reset session for test taker: %s"
-msgstr ""
+msgstr "Endurstilla próffyrirlögn fyrir próftaka: %s"
 
 #: dynamicKeys.js:142
 msgid "Reset sessions (%d)"
-msgstr ""
+msgstr "Endurstilla próffyrirlögn (%d)"
 
 #: dynamicKeys.js:146
 msgid "Pause test"
-msgstr ""
+msgstr "Gera hlé á prófi"
 
 #: dynamicKeys.js:147
 msgid "Pause tests"
-msgstr ""
+msgstr "Gera hlé á prófum"
 
 #: dynamicKeys.js:148
 msgid "Resume test"
-msgstr ""
+msgstr "Halda áfram með próf"
 
 #: dynamicKeys.js:149
 msgid "Resume tests"
-msgstr ""
+msgstr "Halda áfram með prófin"
 
 #: dynamicKeys.js:161
 msgid "Awaiting authorization"
-msgstr ""
+msgstr "Beðið aftir aðgangsheimild"
 
 #: dynamicKeys.js:162
 msgid "Authorized"
-msgstr ""
+msgstr "Heimilað"
 
 #: dynamicKeys.js:163
 msgid "Interacting"
-msgstr ""
+msgstr "Samskipti"
 
 #: dynamicKeys.js:165
 msgid "Terminated by proctor"
-msgstr ""
+msgstr "Lokað af prófaumsjón"
 
 #: dynamicKeys.js:166
 msgid "Examinee submission"
-msgstr ""
+msgstr "Skil próftaka"
 
 #: dynamicKeys.js:167
 msgid "Canceled"
-msgstr ""
+msgstr "Hætt við"
 
 #: dynamicKeys.js:168
 msgid "Unknown"
-msgstr ""
+msgstr "Óþekkt"
 
 #: dynamicKeys.js:180
 msgid "All"
@@ -1598,3 +1598,5 @@ msgstr "Allt"
 msgid "selected"
 msgstr "Valið"
 
+msgid "Battery / Delivery"
+msgstr "Auðkenni fyrirlagnarraðar / Fyrirlagnarútgáfa"

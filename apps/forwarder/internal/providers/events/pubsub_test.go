@@ -8,8 +8,6 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"github.com/oat-sa/proctoring/apps/forwarder/internal/providers/transformer"
-	"github.com/oat-sa/proctoring/apps/go-shared/pkg/models"
 	"math/rand"
 	"reflect"
 	"strconv"
@@ -17,9 +15,12 @@ import (
 	"testing"
 	"time"
 
+	"github.com/oat-sa/proctoring/apps/forwarder/internal/providers/transformer"
+	"github.com/oat-sa/proctoring/apps/go-shared/pkg/models"
+
 	"github.com/rs/zerolog"
 
-	"cloud.google.com/go/pubsub"
+	"cloud.google.com/go/pubsub/v2"
 )
 
 type mockPubsub struct {
@@ -82,9 +83,9 @@ func TestConsume(t *testing.T) {
 
 	wg := sync.WaitGroup{}
 	wg.Add(1)
-	msgs := make(chan *models.Message, 10)
+	msgs := make(chan *models.DeliveryMessage, 10)
 	go testConsume(nMsgs, expectedMsgs, msgs, &wg, t)
-	if err := Consume(msgs, 10, m, log); err != nil {
+	if err := Consume(context.Background(), msgs, 10, m, log); err != nil {
 		if err != expectErr {
 			t.Errorf("expected to get error='%v' but got error='%v'", expectErr, err)
 		}
@@ -138,9 +139,10 @@ func TestToModelUnexpectedInteractionType(t *testing.T) {
 	_ = toModel(input, log)
 }
 
-func testConsume(expectMsgs int, expectedMsgs map[string]*models.Message, msgs chan *models.Message, wg *sync.WaitGroup, t *testing.T) {
+func testConsume(expectMsgs int, expectedMsgs map[string]*models.Message, msgs chan *models.DeliveryMessage, wg *sync.WaitGroup, t *testing.T) {
 	var n int
-	for msg := range msgs {
+	for env := range msgs {
+		msg := env.Message
 		if !reflect.DeepEqual(msg, expectedMsgs[msg.ID]) {
 			t.Errorf("expected to receive message=%+v but got message=%+v", expectedMsgs[msg.ID], msg)
 		}

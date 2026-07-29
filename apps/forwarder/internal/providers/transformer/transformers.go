@@ -35,8 +35,9 @@ type ProctoringAssessmentInteractionBody struct {
 }
 
 type MessageServiceData struct {
-	ID    string
-	PubTS int64
+	Attributes map[string]string
+	ID         string
+	PubTS      int64
 }
 
 func TransformProctoringAssessmentInteractionToMessage(
@@ -54,6 +55,7 @@ func TransformProctoringAssessmentInteractionToMessage(
 		},
 	}
 	return &models.Message{
+		Attributes:           msgServiceData.Attributes,
 		ID:                   msgServiceData.ID,
 		ContextID:            proctoringAssessmentInteractionBody.ContextID,
 		DeliveryExecutionID:  proctoringAssessmentInteractionBody.AssessmentID,
@@ -92,6 +94,7 @@ func TransformTestRunnerInteractionToMessage(
 	payload := testRunnerInteractionBody.Payload
 
 	return &models.Message{
+		Attributes:           msgServiceData.Attributes,
 		ID:                   msgServiceData.ID,
 		ContextID:            contextID,
 		TenantID:             payload["tenantId"].(string),

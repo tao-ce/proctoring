@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-19 00:38\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -710,11 +710,11 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Erről bővebben olvashat a mi"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "és"
 
@@ -847,19 +847,19 @@ msgstr "Teljesítés"
 msgid "Position"
 msgstr "Pozíció"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Adminisztrációs képernyő"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Adminisztrációs táblázat"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Lehetséges, hogy vannak más felhasználók, akik még nem kezdték el a munkamenetet. Ahhoz, hogy megtekinthesse őket, kérjük, tekintse meg a következőt"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "a munkamenet áttekintése oldal"
 
@@ -894,11 +894,11 @@ msgstr "Befejezett"
 msgid "Not started"
 msgstr "El nem kezdett"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Engedélyezés"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Folytatás"
 
@@ -1598,3 +1598,5 @@ msgstr "Összes"
 msgid "selected"
 msgstr "kiválasztott"
 
+msgid "Battery / Delivery"
+msgstr "Akkumulátor / Kiszállítás"

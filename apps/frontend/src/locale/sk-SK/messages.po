@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-26 02:56\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Slovak\n"
 "Language: sk\n"
@@ -710,11 +710,11 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Viac si o tom môžete prečítať v našom"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "a"
 
@@ -849,19 +849,19 @@ msgstr "Dokončenie"
 msgid "Position"
 msgstr "Pozícia"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Obrazovka administrácie "
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Tabuľka administrácie"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Zobraziť používateľov, ktorý nezačali"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "stránka prehľad záznamu"
 
@@ -878,7 +878,7 @@ msgstr "Meno"
 
 #: ../component/monitoring/Monitoring.svelte:682
 msgid "Awaiting Authorization"
-msgstr "Štítok čaká sa na autorizáciu"
+msgstr "Čaká sa na autorizáciu"
 
 #: ../component/monitoring/Monitoring.svelte:686
 msgid "In progress"
@@ -896,11 +896,11 @@ msgstr "Ukončené"
 msgid "Not started"
 msgstr "Nespustené"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Autorizovať"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Pokračovať"
 
@@ -1394,7 +1394,7 @@ msgstr "Predĺženia času"
 #: dynamicKeys.js:158
 #: dynamicKeys.js:159
 msgid "Reset"
-msgstr "Obnoviť"
+msgstr "Resetovanie testu"
 
 #: dynamicKeys.js:75
 msgid "Do you want to proceed pausing the test for test taker %s?"
@@ -1530,7 +1530,7 @@ msgstr "OBNOVIŤ TEST PRE SKÚŠANÉHO"
 
 #: dynamicKeys.js:136
 msgid "Reopen sessions (%d)"
-msgstr "OBNOVIŤ TESTY"
+msgstr "RESETOVAŤ TESTY"
 
 #: dynamicKeys.js:137
 msgid "Extend time for test taker: %s"
@@ -1542,11 +1542,11 @@ msgstr "PREDĹŽIŤ ČAS PRE SKÚŠANÝCH"
 
 #: dynamicKeys.js:141
 msgid "Reset session for test taker: %s"
-msgstr "Obnoviť záznam pre účastníka testu: %s"
+msgstr "Resetovať záznam pre účastníka testu: %s"
 
 #: dynamicKeys.js:142
 msgid "Reset sessions (%d)"
-msgstr "Obnoviť záznamov(%d)"
+msgstr "Resetovanie záznamov(%d)"
 
 #: dynamicKeys.js:146
 msgid "Pause test"
@@ -1600,3 +1600,5 @@ msgstr "Všetko"
 msgid "selected"
 msgstr "vybrané"
 
+msgid "Battery / Delivery"
+msgstr "Batéria / Dodávka"

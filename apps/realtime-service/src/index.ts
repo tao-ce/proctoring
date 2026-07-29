@@ -1,14 +1,13 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2025 (original work) Open Assessment Technologies SA ;
+// Copyright (C) 2025-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
 import cors from 'cors';
 import http from 'http';
 import express, { Express, Request, Response } from 'express';
-import { createSocketServer } from './server/socket';
-import { createRestServer } from './server/rest';
-import { config } from './config';
+import { activeSessions, createSocketServer } from './server/socket';
+import { config } from './config/app';
 import { handleSignal, handleUncaughtException, handleUnhandledRejection } from './service/errorHandling.service';
 import jwks from 'jwks-rsa';
 import { Server } from 'socket.io';
@@ -45,10 +44,9 @@ app.get('/health', (req: Request, res: Response) => {
 socketApp.use(cors());
 socketApp.use(express.json());
 
-const restServer = createRestServer(app, config);
 createSocketServer(socketApp, socketServer, io.of(config.SOCKET_NAMESPACE), firestore, jwksClient, config);
 
-['SIGINT', 'SIGTERM', 'SIGQUIT'].forEach(signal => process.on(signal, handleSignal(signal, restServer)));
+['SIGINT', 'SIGTERM', 'SIGQUIT'].forEach(signal => process.once(signal, handleSignal(signal, socketServer, activeSessions)));
 
 process.on('uncaughtException', handleUncaughtException);
 process.on('unhandledRejection', handleUnhandledRejection);

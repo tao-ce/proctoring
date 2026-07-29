@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA;
+// Copyright (C) 2023-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -9,7 +9,7 @@ declare(strict_types=1);
 
 namespace App\Action\Assessment;
 
-use App\Service\AssessmentIdCookie\Contract\AssessmentIdCookieExtractorInterface;
+use App\Service\AssessmentIdCookie\Contract\AssessmentIdRequestExtractorInterface;
 use App\Service\AssessmentIdCookie\Exception\AssessmentIdCookieNotProvided;
 use App\Service\SessionControl\Assessment\Contract\StartAuthorizedAssessmentServiceInterface;
 use App\Service\SessionControl\Assessment\Exception\AssessmentNotAuthorized;
@@ -24,7 +24,7 @@ class StartAction
     public function __construct(
         private readonly StartAuthorizedAssessmentServiceInterface $startAuthorizedAssessmentService,
         private readonly LoggerInterface $logger,
-        private readonly AssessmentIdCookieExtractorInterface $assessmentIdCookieExtractor,
+        private readonly AssessmentIdRequestExtractorInterface $assessmentIdCookieExtractor,
     ) {
     }
 

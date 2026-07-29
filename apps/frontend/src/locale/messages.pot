@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2025-09-12 10:02\n"
+"POT-Creation-Date: 2026-05-21 09:30\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -533,10 +533,10 @@ msgstr ""
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:71
 msgid "%ds"
 msgstr ""
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr ""
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr ""
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:23
@@ -561,40 +561,40 @@ msgstr ""
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:46
 msgid "Privacy Policy"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:390
+#: ../component/actionForm/ActionForm.svelte:391
 msgid "Additional time"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:392
+#: ../component/actionForm/ActionForm.svelte:393
 msgid "Increases the total session time for the selected test takers. This amount will be added to the extra time previously set, if any."
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:406
+#: ../component/actionForm/ActionForm.svelte:407
 msgid "Positive integer number or 0"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:407
+#: ../component/actionForm/ActionForm.svelte:408
 msgid "minute"
 msgid_plural "minutes"
 msgstr[0] ""
-#: ../component/actionForm/ActionForm.svelte:412
+#: ../component/actionForm/ActionForm.svelte:413
 msgid "Cause"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:417
+#: ../component/actionForm/ActionForm.svelte:418
 msgid "Select an issue"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:426
+#: ../component/actionForm/ActionForm.svelte:427
 msgid "Select a subcategory"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:437
+#: ../component/actionForm/ActionForm.svelte:438
 msgid "Commentary"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:437
+#: ../component/actionForm/ActionForm.svelte:438
 msgid "Reason"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:449
+#: ../component/actionForm/ActionForm.svelte:450
 msgid "Time"
 msgstr ""
-#: ../component/actionForm/ActionForm.svelte:489
 #: ../component/actionForm/ActionForm.svelte:490
-#: ../component/actionForm/ActionForm.svelte:513
+#: ../component/actionForm/ActionForm.svelte:491
+#: ../component/actionForm/ActionForm.svelte:514
 msgid "Cancel"
 msgstr ""
 #: ../component/actionForm/ActionForm.svelte:44
@@ -606,46 +606,116 @@ msgstr ""
 #: ../component/actionForm/ActionForm.svelte:61
 msgid "at"
 msgstr ""
-#: ../component/details/Details.svelte:160
+#: ../component/details/Details.svelte:442
 msgid "Test taker"
 msgstr ""
-#: ../component/details/Details.svelte:181
+#: ../component/details/Details.svelte:463
 msgid "Status"
 msgstr ""
-#: ../component/details/Details.svelte:182
+#: ../component/details/Details.svelte:464
 msgid "Test title"
 msgstr ""
-#: ../component/details/Details.svelte:185
+#: ../component/details/Details.svelte:467
 msgid "Language"
 msgstr ""
-#: ../component/details/Details.svelte:190
+#: ../component/details/Details.svelte:472
 msgid "IP address"
 msgstr ""
-#: ../component/details/Details.svelte:195
+#: ../component/details/Details.svelte:477
 msgid "Time remaining"
 msgstr ""
-#: ../component/details/Details.svelte:225
+#: ../component/details/Details.svelte:507
 msgid "Finish time"
 msgstr ""
-#: ../component/details/Details.svelte:232
+#: ../component/details/Details.svelte:514
 msgid "Time spent"
 msgstr ""
-#: ../component/details/Details.svelte:241
+#: ../component/details/Details.svelte:523
 msgid "Completion"
 msgstr ""
-#: ../component/details/Details.svelte:242
+#: ../component/details/Details.svelte:524
 msgid "Position"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/details/Details.svelte:534
+msgid "Unable to load event history"
+msgstr ""
+#: ../component/details/Details.svelte:536
+msgid "Something went wrong while loading the data"
+msgstr ""
+#: ../component/details/Details.svelte:539
+msgid "Retry"
+msgstr ""
+#: ../component/details/Details.svelte:546
+msgid "No events yet"
+msgstr ""
+#: ../component/details/Details.svelte:548
+msgid "Event history will appear once the session starts"
+msgstr ""
+#: ../component/details/Details.svelte:551
+msgid "Refresh"
+msgstr ""
+#: ../component/details/Details.svelte:569
+msgid "Showing %s-%s of %s"
+msgstr ""
+#: ../component/details/Details.svelte:117
+msgid "Action"
+msgstr ""
+#: ../component/details/Details.svelte:118
+msgid "Result"
+msgstr ""
+#: ../component/details/Details.svelte:119
+msgid "Actor"
+msgstr ""
+#: ../component/details/Details.svelte:120
+msgid "Login"
+msgstr ""
+#: ../component/details/Details.svelte:121
+msgid "Item ID"
+msgstr ""
+#: ../component/details/Details.svelte:122
+msgid "State"
+msgstr ""
+#: ../component/details/Details.svelte:123
+msgid "Details"
+msgstr ""
+#: ../component/details/Details.svelte:202
+msgid "Succeeded"
+msgstr ""
+#: ../component/details/Details.svelte:206
+msgid "Failed"
+msgstr ""
+#: ../component/details/Details.svelte:210
+#: ../component/details/Details.svelte:230
+msgid "In progress"
+msgstr ""
+#: ../component/details/Details.svelte:226
+msgid "Awaiting authorization"
+msgstr ""
+#: ../component/details/Details.svelte:234
+msgid "Paused"
+msgstr ""
+#: ../component/details/Details.svelte:238
+msgid "Completed"
+msgstr ""
+#: ../component/details/Details.svelte:242
+msgid "Terminated"
+msgstr ""
+#: ../component/details/Details.svelte:246
+msgid "Deleted"
+msgstr ""
+#: ../component/details/Details.svelte:270
+msgid "Code"
+msgstr ""
+#: ../component/monitoring/Monitoring.svelte:1231
 msgid "Proctoring Screen"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1250
 msgid "Proctoring Table"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1272
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1276
 msgid "the session overview page"
 msgstr ""
 #: ../component/monitoring/Monitoring.svelte:62
@@ -657,25 +727,19 @@ msgstr ""
 #: ../component/monitoring/Monitoring.svelte:125
 msgid "Name"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:682
+#: ../component/monitoring/Monitoring.svelte:686
 msgid "Awaiting Authorization"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:686
-msgid "In progress"
-msgstr ""
-#: ../component/monitoring/Monitoring.svelte:690
-msgid "Paused"
-msgstr ""
-#: ../component/monitoring/Monitoring.svelte:694
+#: ../component/monitoring/Monitoring.svelte:698
 msgid "Finished"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:701
+#: ../component/monitoring/Monitoring.svelte:705
 msgid "Not started"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:787
 msgid "Authorize"
 msgstr ""
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:906
 msgid "Resume"
 msgstr ""
 #: ../component/report/dropdownOptions.js:5
@@ -850,10 +914,6 @@ msgstr ""
 #: ../component/retryActionForm/RetryActionForm.svelte:329
 msgid "Abort"
 msgstr ""
-#: ../component/retryActionForm/RetryActionForm.svelte:333
-#: ../component/retryActionForm/RetryActionForm.svelte:333
-msgid "Retry"
-msgstr ""
 #: ../component/ui-elements/durationCell/DurationCell.svelte:55
 msgid "none"
 msgstr ""
@@ -920,10 +980,6 @@ msgstr ""
 #: ../store/acs.js:106
 #: ../store/acs.js:107
 msgid "Close"
-msgstr ""
-#: ../store/acs.js:112
-#: ../store/acs.js:113
-msgid "Details"
 msgstr ""
 #: ../store/acs.js:162
 msgid "Authorizing test takers"
@@ -1188,9 +1244,6 @@ msgid "Resume test"
 msgstr ""
 #: dynamicKeys.js:149
 msgid "Resume tests"
-msgstr ""
-#: dynamicKeys.js:161
-msgid "Awaiting authorization"
 msgstr ""
 #: dynamicKeys.js:162
 msgid "Authorized"

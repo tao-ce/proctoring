@@ -42,12 +42,26 @@ class ConfigurationRetriever
 
     public function getAll(string $tenantId): array
     {
-        $configuration = [];
         $thirdPartyConfiguration = $this->get($tenantId, 'thirdParty');
 
-        $configuration['userpilot'] = $thirdPartyConfiguration['userpilot'] ?? [];
-        $configuration['cookiePolicy'] = $this->get($tenantId, 'cookiePolicy');
+        return [
+            'userpilot' => $thirdPartyConfiguration['userpilot'] ?? [],
+            'cookiePolicy' => $this->get($tenantId, 'cookiePolicy'),
+            'acsLogColumns' => $this->getAcsLogColumns($tenantId),
+        ];
+    }
 
-        return $configuration;
+    private function getAcsLogColumns(string $tenantId): array
+    {
+        return $this->get($tenantId, 'proctoring.acs.logColumns') ?: [
+            ['id' => 'incidentTime', 'visible' => true],
+            ['id' => 'action', 'visible' => true],
+            ['id' => 'actionStatus', 'visible' => true],
+            ['id' => 'actor', 'visible' => true],
+            ['id' => 'login', 'visible' => true],
+            ['id' => 'itemId', 'visible' => true],
+            ['id' => 'status', 'visible' =>  true],
+            ['id' => 'reasonMessage', 'visible' => true],
+        ];
     }
 }

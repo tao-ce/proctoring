@@ -85,7 +85,7 @@ func (e *FirestoreStorage) RunTransaction(
 	ctx context.Context,
 	f func(context.Context, *firestore.Transaction) error,
 ) error {
-	if err := e.firestoreClient.RunTransaction(ctx, f); err != nil {
+	if err := e.firestoreClient.RunTransaction(ctx, f, firestore.MaxAttempts(20)); err != nil {
 		log.Println("Error in firestore issue with transaction")
 		return err
 	}

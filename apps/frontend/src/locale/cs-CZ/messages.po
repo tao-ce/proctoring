@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:29\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
 "Language: cs\n"
@@ -710,11 +710,11 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Více o tom si můžete přečíst v našem"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "a"
 
@@ -849,19 +849,19 @@ msgstr "Ukončení"
 msgid "Position"
 msgstr "Pozice"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Proktorační obrazovka"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Proktorační stůl"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Mohou existovat další uživatelé, kteří nezačali relaci. Chcete-li je vidět, podívejte se na"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "stránka s přehledem relace"
 
@@ -896,11 +896,11 @@ msgstr "Dokončeno"
 msgid "Not started"
 msgstr "Nezahájeno"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Autorizovat"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Pokračovat"
 
@@ -1600,3 +1600,5 @@ msgstr "Vše"
 msgid "selected"
 msgstr "vybráno"
 
+msgid "Battery / Delivery"
+msgstr "Baterie / Dodání"

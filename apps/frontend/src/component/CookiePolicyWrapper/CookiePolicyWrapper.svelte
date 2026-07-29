@@ -35,11 +35,12 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         }
     }
 
-    config.privacyPolicyLink.url = $configurationStore.cookiePolicy?.privacyPolicyLink || config.privacyPolicyLink.url;
-    config.cookiePolicyLink.url = $configurationStore.cookiePolicy?.cookiePolicyLink || config.cookiePolicyLink.url;
+    config.privacyPolicyLink.url = $configurationStore?.cookiePolicy?.privacyPolicyLink || config.privacyPolicyLink.url;
+    config.cookiePolicyLink.url = $configurationStore?.cookiePolicy?.cookiePolicyLink || config.cookiePolicyLink.url;
+    config.display = $configurationStore?.cookiePolicy?.display !== false;
 </script>
 
-{#if userId && tenantId && config && !portalLaunch}
+{#if userId && tenantId && config?.display &&!portalLaunch}
     <CookiePolicy
         storageId={`${tenantId}-${userId}`}
         {storage}

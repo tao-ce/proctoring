@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:28\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese\n"
 "Language: pt\n"
@@ -710,11 +710,11 @@ msgstr ""
 msgid "%ds"
 msgstr ""
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Você pode ler mais sobre isso em nossa"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "e"
 
@@ -847,19 +847,19 @@ msgstr "Conclusão"
 msgid "Position"
 msgstr "Posição"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Tela de navegação"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Mesa de Proctoring"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Pode haver outros usuários que não iniciaram a sessão. Para vê-los, por favor, dê uma olhada em"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "página de visão geral da sessão"
 
@@ -894,11 +894,11 @@ msgstr "Finalizado."
 msgid "Not started"
 msgstr "Não Iniciado"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Autorizar"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Retomar"
 

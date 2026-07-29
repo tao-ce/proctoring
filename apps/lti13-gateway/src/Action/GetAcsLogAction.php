@@ -9,38 +9,29 @@ declare(strict_types=1);
 
 namespace App\Action;
 
-use App\Exception\InvalidContextIdException;
 use App\Repository\AcsLogSearchCriteria;
 use App\Repository\Pagination;
 use App\Service\Acs\AcsLogService;
-use OAT\Library\Lti1p3Core\Exception\LtiException;
+use Symfony\Component\HttpFoundation\Exception\BadRequestException;
 use Symfony\Component\HttpFoundation\JsonResponse;
-use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 
 class GetAcsLogAction
 {
     private const DEFAULT_PAGE_SIZE = 10;
+    private const DEFAULT_SORT_ORDER = 'DESC';
 
-    public function __construct(
-        private readonly AcsLogService $acsLogService,
-    ) {
+    public function __construct(private readonly AcsLogService $acsLogService)
+    {
     }
 
-    /**
-     * @return RedirectResponse
-     *
-     * @throws InvalidContextIdException
-     * @throws LtiException
-     */
-    public function __invoke(
-        string $assessmentId,
-        Request $request,
-    ): Response {
+    public function __invoke(string $assessmentId, Request $request): Response
+    {
         $pagination = new Pagination(
             (int)$request->get('pageSize', self::DEFAULT_PAGE_SIZE),
             (int)$request->get('pageNum', 0),
+            $this->getSortOrder($request),
         );
         $searchCriteria = new AcsLogSearchCriteria(
             urldecode(urldecode($assessmentId)),
@@ -49,5 +40,22 @@ class GetAcsLogAction
         );
 
         return new JsonResponse($this->acsLogService->getAcsLog($searchCriteria), Response::HTTP_OK);
+    }
+
+    private function getSortOrder(Request $request): string
+    {
+        $sortOrder = $request->get('sortOrder', self::DEFAULT_SORT_ORDER);
+
+        if (!is_string($sortOrder)) {
+            throw new BadRequestException('Sort order must be a string', 400);
+        }
+
+        $sortOrder = strtoupper($sortOrder);
+
+        if (!in_array($sortOrder, ['ASC', 'DESC'], true)) {
+            throw new BadRequestException('Sort order must be a valid ASC or DESC', 400);
+        }
+
+        return $sortOrder;
     }
 }

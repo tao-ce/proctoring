@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:29\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Swedish\n"
 "Language: sv\n"
@@ -416,7 +416,7 @@ msgstr "Engelska (Indien)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:627
 msgid "English (United States)"
-msgstr "Svenska (Sverige)"
+msgstr "Engelska (USA)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:633
 msgid "Spanish (Spain)"
@@ -710,11 +710,11 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Du kan läsa mer om detta i vår"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "och"
 
@@ -847,19 +847,19 @@ msgstr "Slutförande"
 msgid "Position"
 msgstr "Befattning"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Skärmen Proctoring"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Proctoring tabell"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Det kan finnas andra användare som inte har startat sessionen. För att se dem, ta en titt på"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "sidan sessionsöversikten"
 
@@ -894,11 +894,11 @@ msgstr "Slutförd"
 msgid "Not started"
 msgstr "Inte startad"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Auktorisera"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Fortsätt"
 
@@ -1598,3 +1598,5 @@ msgstr "Alla"
 msgid "selected"
 msgstr "vald"
 
+msgid "Battery / Delivery"
+msgstr "Batteri / Leverans"

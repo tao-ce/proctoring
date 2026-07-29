@@ -3,6 +3,8 @@
 # SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
 parameters:
+    env(GOOGLE_CLOUD_BIGTABLE_INSTANCE): 'emulator-instance'
+    env(GOOGLE_CLOUD_BIGTABLE_APP_PROFILE): 'primary'
     proctoring.frontend.url: '%env(resolve:PROCTORING_FRONTEND_URL)%'
     proctoring.authorizationAwaiting.url: '%env(resolve:PROCTORING_AUTHORIZATION_AWAITING_URL)%'
     oauth2_public_key_path: '%env(resolve:OAUTH2_PUBLIC_KEY_PATH)%'
@@ -19,6 +21,10 @@ parameters:
     bigtable.family.default: 'pr-acs'
     bigtable.prefix.tenantId: '%env(string:TENANT_ID_PREFIX)%'
     deliverUrl: '%env(resolve:DELIVER_URL)%'
+    env(OTEL_PRODUCER_CAPTURE_PAYLOAD): 'false'
+    env(OTEL_CONSUMER_CAPTURE_PAYLOAD): 'true'
+    tracing.producer.capture_payloads: '%env(bool:OTEL_PRODUCER_CAPTURE_PAYLOAD)%'
+    tracing.consumer.capture_payloads: '%env(bool:OTEL_CONSUMER_CAPTURE_PAYLOAD)%'
 
 services:
     _defaults:
@@ -66,14 +72,13 @@ services:
 
     OAT\Library\Lti1p3Proctoring\Service\Client\AcsServiceClient: ~
 
-    OAT\Bundle\BigtableDocumentManagerBundle\Configuration\ConfigurationProviderInterface:
-        class: App\DocumentManager\Configuration\DefaultConfigurationProvider
-
-    OAT\Bundle\ElasticsearchDocumentManagerBundle\Configuration\ConfigurationProviderInterface:
-        class: App\DocumentManager\Configuration\DefaultConfigurationProvider
-
     App\FeatureFlag\FeatureFlagServiceInterface:
         class: App\FeatureFlag\FeatureFlagService
+
+    App\OpenTelemetry\Messenger\Middleware\Telemetry:
+        arguments:
+            $captureProducerPayload: '%tracing.producer.capture_payloads%'
+            $captureConsumerPayload: '%tracing.consumer.capture_payloads%'
 
     grpc.credentials.insecure:
         class: Grpc\ChannelCredentials
@@ -89,7 +94,7 @@ services:
 
     storer_assessment_repo:
         class: App\Repository\AssessmentRepository
+
     App\Repository\Contract\AcsReadRepositoryInterface: '@document_assessment_repository'
     App\Repository\Contract\AcsWriteRepositoryInterface: '@document_assessment_repository'
     App\Repository\Contract\AssessmentRepositoryInterface: '@document_assessment_repository'
-

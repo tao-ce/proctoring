@@ -231,6 +231,70 @@
     "refreshAccessToken": {
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwczovL3B1cmwuaW1zZ2xvYmFsLm9yZy9zcGVjL2x0aS1ucnBzL2NsYWltL25hbWVzcm9sZXNlcnZpY2UiOiJmb28iLCJjb250ZXh0SWQiOjEzMzcsImh0dHBzOi8vcHVybC5pbXNnbG9iYWwub3JnL3NwZWMvbHRpL2NsYWltL2NvbnRleHQiOnsiaWQiOiIxMjMiLCJsYWJlbCI6IkNsYXNzcm9vbSBBIn0sImh0dHBzOi8vcHVybC5pbXNnbG9iYWwub3JnL3NwZWMvbHRpL2NsYWltL2N1c3RvbSI6eyJncm91cHMuYWxsQ29udGV4dHMiOlt7ImlkIjoiNDU2IiwibGFiZWwiOiJDbGFzc3Jvb20gQiJ9LHsiaWQiOiI3ODkiLCJsYWJlbCI6IkNsYXNzcm9vbSBDIn0seyJpZCI6ImlkLXVzZWQtYXMtbGFiZWwifV0sImF2YWlsYWJsZUFjdGlvbnMiOlsicmVwb3J0IiwidGVybWluYXRlIiwicmVvcGVuIl0sImV4dHJhQ29sdW1ucyI6WyJpcCJdfX0.-cYe-cH0oheTBDNZxBFQ95HRYQhnyO2-J3wMPbCGOVs"
     },
+    "acs-events": {
+        "events": [
+            {
+                "deliveryExecutionId": "00-21_20-80-3202bob#1684867a479e#0a92fab3230134cca6eadd9898325b9b2ae67998#1",
+                "reasonMessage": "[Full Screen] Test taker tried to go out from full screen mode.",
+                "ip": "83.222.48.59",
+                "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36",
+                "login": "bob2023-08-02_12-00",
+                "actor": "test-taker",
+                "itemId": "item-1",
+                "deliveryId": "1684867a479e",
+                "actionStatus": "succeeded",
+                "tenantId": "1",
+                "name": "bob",
+                "action": "flag",
+                "incidentTime": 1691059249000,
+                "resourceLink": "14dca15f-dafa-4452-ae1f-6e593cedc75e",
+                "reasonCode": 20060,
+                "testTaker": "bob2023-08-02_12-00",
+                "status": "interacting",
+                "last_update_date": 1725635351909
+            },
+            {
+                "deliveryExecutionId": "00-21_20-80-3202bob#1684867a479e#0a92fab3230134cca6eadd9898325b9b2ae67998#1",
+                "reasonMessage": "[Copy/Paste] Test taker attempted to paste content into the assessment.",
+                "ip": "83.222.48.59",
+                "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36",
+                "login": "bob2023-08-02_12-00",
+                "actor": "test-taker",
+                "itemId": "item-2",
+                "deliveryId": "1684867a479e",
+                "actionStatus": "failed",
+                "tenantId": "1",
+                "name": "bob",
+                "action": "flag",
+                "incidentTime": 1691059310000,
+                "resourceLink": "14dca15f-dafa-4452-ae1f-6e593cedc75e",
+                "reasonCode": 20012,
+                "testTaker": "bob2023-08-02_12-00",
+                "status": "interacting",
+                "last_update_date": 1725635352909
+            },
+            {
+                "deliveryExecutionId": "00-21_20-80-3202bob#1684867a479e#0a92fab3230134cca6eadd9898325b9b2ae67998#1",
+                "reasonMessage": "[Window Focus] Test taker switched to another window.",
+                "ip": "83.222.48.59",
+                "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36",
+                "login": "bob2023-08-02_12-00",
+                "actor": "test-taker",
+                "itemId": "item-2",
+                "deliveryId": "1684867a479e",
+                "actionStatus": "succeeded",
+                "tenantId": "1",
+                "name": "bob",
+                "action": "flag",
+                "incidentTime": 1691059450000,
+                "resourceLink": "14dca15f-dafa-4452-ae1f-6e593cedc75e",
+                "reasonCode": 20014,
+                "testTaker": "bob2023-08-02_12-00",
+                "status": "interacting",
+                "last_update_date": 1725635353909
+            }
+        ]
+    },
     "sessions-123": {
         "errors": [],
         "errors-disabled": ["ws", "interactions", "nrps"],

@@ -1,14 +1,33 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021-2022 (original work) Open Assessment Technologies SA
+// Copyright (C) 2021-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 import env from '@/config/env';
 import request from 'tao-core-sdk/core/fetchRequest';
-import {getEndpointUrl} from '@/core/api/apiRequest';
-import {accessToken as accessTokenStore} from '@/store/accessToken';
-import { ltiClaims} from "@/core/utils/consts";
+import { getEndpointUrl } from '@/core/api/apiRequest';
+import { accessToken as accessTokenStore } from '@/store/accessToken';
+import { ltiClaims } from '@/core/utils/consts';
 
 let accessToken = null;
+
+function createRequestHeaders(refreshUrlHref, refreshTokenId) {
+    const headers = {};
+    const refreshUrl = new URL(refreshUrlHref);
+    // A precaution measure that would fall back to cookie-based auth when session-storage auth had been enabled and then switched back to cookie mode
+    if (refreshUrl.origin !== window.location.origin) {
+        return headers;
+    }
+
+    const refreshToken = sessionStorage.getItem(refreshTokenId);
+    if (refreshToken) {
+        try {
+            headers['refresh-token'] = JSON.parse(refreshToken);
+        } catch {
+            // ignore invalid refresh token values
+        }
+    }
+    return headers;
+}
 
 /**
  * Checks if current accessToken is outdated. If it is, a new accessToken is requested
@@ -21,7 +40,7 @@ export function refreshAccessToken() {
         let tenantId = urlParams.get('tenantId');
         let context = urlParams.get('context');
 
-        const refreshUrl = getEndpointUrl({domain: 'LTI_BACKEND_SERVICE', endpoint: 'refreshToken'}, {}, {});
+        const refreshUrl = getEndpointUrl({ domain: 'LTI_BACKEND_SERVICE', endpoint: 'refreshToken' }, {}, {});
 
         if (tenantId == null || context == null) {
             const jwtToken = parseJwtPayload(sessionStorage.getItem('accessToken'));
@@ -29,21 +48,21 @@ export function refreshAccessToken() {
             tenantId = jwtToken && jwtToken['tenant_id'];
         }
 
-        request(refreshUrl,
-            {
-                method: 'POST',
-                credentials: 'include',
-                body: JSON.stringify({
-                    refreshTokenId: `${tenantId}_${context}`
-                })
-            })
+        const refreshTokenId = `${tenantId}_${context}`;
+        const headers = createRequestHeaders(refreshUrl, refreshTokenId);
+        request(refreshUrl, {
+            method: 'POST',
+            credentials: 'include',
+            headers,
+            body: JSON.stringify({ refreshTokenId })
+        })
             .then(response => {
                 accessToken = response.accessToken;
                 setAccessToken();
                 resolve();
             })
             .catch(() => {
-                reject({message: 'Token not available and cannot be refreshed'});
+                reject({ message: 'Token not available and cannot be refreshed' });
             });
     });
 }

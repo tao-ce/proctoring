@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA
+// Copyright (C) 2023-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -39,7 +39,7 @@ export const app = () =>
                 target: container
             });
 
-            const pollPromise = new Promise((resolve, reject) => {
+            return new Promise((resolve, reject) => {
                 let retries = 0;
                 let abortTimeoutId;
                 const abortController = new AbortController();
@@ -48,12 +48,17 @@ export const app = () =>
                     abortTimeoutId = setTimeout(() => {
                         abortController.abort();
                     }, config.startTest.timeoutMs);
+                    const headers = {
+                        'Content-Type': 'text/html; charset=utf-8'
+                    };
+                    const urlParams = new URLSearchParams(window.location.search);
+                    if (urlParams.get('assessment-id')) {
+                        headers['Assessment-Id'] = sessionStorage.getItem(urlParams.get('assessment-id'));
+                    }
                     fetch(config.startTest.url, {
                         method: config.startTest.method,
                         credentials: 'include',
-                        headers: {
-                            'Content-Type': 'text/html; charset=utf-8'
-                        },
+                        headers,
                         signal: abortController.signal
                     })
                         .then(response => {
@@ -94,15 +99,15 @@ export const app = () =>
                             }
                         });
                 }
+
                 doPoll();
             });
-            return pollPromise;
         })
         .then(startFormHtml => {
             //ready to redirect
             waitComponent.$set({ isReady: true });
 
-            const startPromise = new Promise((resolve, reject) => {
+            return new Promise((resolve, reject) => {
                 waitComponent.$on('start-test', () => {
                     const formContainer = document.createElement('div');
                     formContainer.style.display = 'none';
@@ -118,7 +123,6 @@ export const app = () =>
                     }
                 });
             });
-            return startPromise;
         })
         .catch(error => {
             // eslint-disable-next-line no-console

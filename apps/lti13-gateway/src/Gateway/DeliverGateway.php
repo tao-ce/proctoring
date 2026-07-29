@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2025 (original work) Open Assessment Technologies SA;
+// Copyright (C) 2025-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -50,6 +50,15 @@ class DeliverGateway
         if (Response::HTTP_ACCEPTED !== $response->getStatusCode()) {
             throw new Exception(sprintf('Failed to delete delivery execution. Status code: %s. Content: %s', $response->getStatusCode(), $response->getContent()));
         }
+    }
+
+    public function createAcsUrl(string $deliveryExecutionId): string
+    {
+        return sprintf(
+            '%s/api/v1/proctoring/assessment-control/%s',
+            $this->deliverUrl,
+            $this->cleanUrlEncode($deliveryExecutionId),
+        );
     }
 
     private function cleanUrlEncode(string $deliveryExecutionId): string

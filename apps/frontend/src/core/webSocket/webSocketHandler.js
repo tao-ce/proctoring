@@ -63,7 +63,7 @@ export function initWebSocket(webSocketUrl, contextId) {
     }
     socket = io(webSocketUrl, socketClientOptions);
     socket.on('status-updates', events => {
-        console.log('message have been sent', JSON.stringify(events));
+        // console.log('message have been sent', JSON.stringify(events));
 
         Object.entries(events).forEach(event => {
             updateInteractions(event[1].data);

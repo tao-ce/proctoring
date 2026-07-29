@@ -50,22 +50,22 @@ func run(log *zerolog.Logger, cfg *config.Config, wg *sync.WaitGroup) {
 			Msg("could not connect to firestore store")
 	}
 
-	psClient, err := consumer.NewClient(context.Background(), cfg.PubsubConfig.ProjectID, cfg.PubsubConfig.SubscriptionID)
+	psClient, err := consumer.NewClient(ctx, cfg.PubsubConfig.ProjectID, cfg.PubsubConfig.SubscriptionID)
 	if err != nil {
 		log.Fatal().
 			Err(err).
 			Msg("can not listen to pubsub")
 	}
 
-	msgs := make(chan *models.Message, cfg.ServiceConfig.QueueSize)
+	msgs := make(chan *models.DeliveryMessage, cfg.ServiceConfig.QueueSize)
 	go func() {
-		if err := events.Consume(msgs, cfg.PubsubConfig.QueueSize, psClient, log); err != nil {
+		if err := events.Consume(ctx, msgs, cfg.PubsubConfig.QueueSize, psClient, log); err != nil {
 			log.Fatal().
 				Err(err).
 				Msg("lost connection to pubsub")
 		}
 	}()
-	contextControlSvc := proctoringcontext.NewContextControlService(messageStore, log, cfg.FirestoreConfig.Prefix, cfg.FirestoreConfig.PrefixSeparator)
+	contextControlSvc := proctoringcontext.NewContextControlService(messageStore, cfg.FirestoreConfig.Prefix, cfg.FirestoreConfig.PrefixSeparator)
 	fwdSvc := forwarder.NewForwarder(contextControlSvc, log)
-	fwdSvc.Start(ctx, cfg.ServiceConfig.Workers, msgs, wg)
+	fwdSvc.Start(ctx, cfg, msgs, wg)
 }

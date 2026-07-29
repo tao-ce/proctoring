@@ -46,7 +46,3 @@ services:
     arguments:
       $ltiGateway: '@OAT\Library\EnvironmentManagementLtiClient\Gateway\LtiGatewayInterface'
       $membershipSerializer: '@OAT\Library\Lti1p3Nrps\Serializer\MembershipSerializerInterface'
-
-  bundle.document_manager.elasticsearch.client:
-    class: Elastic\Elasticsearch\Client
-

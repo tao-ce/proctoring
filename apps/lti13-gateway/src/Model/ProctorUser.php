@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2024 (original work) Open Assessment Technologies SA
+// Copyright (C) 2024-2025 (original work) Open Assessment Technologies SA
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -29,11 +29,21 @@ class ProctorUser implements JsonSerializable
         return $this;
     }
 
+    public function getId(): ?string
+    {
+        return $this->id;
+    }
+
     public function setName(?string $name): ProctorUser
     {
         $this->name = $name;
 
         return $this;
+    }
+
+    public function getName(): ?string
+    {
+        return $this->name;
     }
 
     public function setGivenName(?string $givenName): ProctorUser

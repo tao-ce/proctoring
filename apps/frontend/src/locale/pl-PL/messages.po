@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:29\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Polish\n"
 "Language: pl\n"
@@ -408,15 +408,15 @@ msgstr "angielski (Australia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:615
 msgid "English (United Kingdom)"
-msgstr "angielski (Zjednoczone Królestwo)"
+msgstr "Angielski (Zjednoczone Królestwo)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:621
 msgid "English (India)"
-msgstr "angielski (Indie)"
+msgstr "Angielski (Indie)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:627
 msgid "English (United States)"
-msgstr "angielski (Stany Zjednoczone)"
+msgstr "Angielski (Stany Zjednoczone)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:633
 msgid "Spanish (Spain)"
@@ -710,11 +710,11 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Możesz dowiedzieć się więcej na ten temat w naszym"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "W przypadku gdy państwo członkowskie lub Szwajcaria stwierdzi, że dane państwo członkowskie lub Szwajcaria spełniają warunki określone w art. 4 ust. 1 lit. a) i b) oraz w art. 5 ust. 1 lit. b) i c) rozporządzenia (WE) nr 207/2009 oraz w art. 5 ust. 1 lit. b) i c) rozporządzenia (WE) nr 207/2009 oraz w art. 5 ust. 1 lit. b) tego rozporządzenia i art. 6 ust. 1 lit. b) tego rozporządzenia i c) tego rozporządzenia stosuje się od dnia 1 stycznia 2018 r."
 
@@ -849,19 +849,19 @@ msgstr "Ukończenie"
 msgid "Position"
 msgstr "Położenie"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Ekran wyzwalający"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Tabela koncesyjna"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Mogą być inni użytkownicy, którzy nie rozpoczęli sesji. Aby je zobaczyć, zajrzyj na"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "strona podsumowania sesji"
 
@@ -896,11 +896,11 @@ msgstr "Zakończone"
 msgid "Not started"
 msgstr "Nie rozpoczęto"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Autoryzuj"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Wznów"
 
@@ -1600,3 +1600,5 @@ msgstr "Wszystkie"
 msgid "selected"
 msgstr "zaznaczone"
 
+msgid "Battery / Delivery"
+msgstr "Bateria / Dostawa"

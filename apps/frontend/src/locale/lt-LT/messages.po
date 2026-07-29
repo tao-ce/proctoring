@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:28\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Lithuanian\n"
 "Language: lt\n"
@@ -710,22 +710,22 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%d"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
-msgstr ""
+msgstr "Apie tai galite daugiau perskaityti"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr ""
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:23
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:50
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Slapukų politika"
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:24
 msgid "This site uses cookies to improve your browsing experience and to perform analytics and research. To change your preferences, click Manage preferences. Otherwise, clicking Accept all cookies indicates you agree to our use of cookies on your device. Clicking Reject all cookies means you do not agree to our use of non-strictly necessary cookies on your device."
-msgstr ""
+msgstr "Siekdami užtikrinti geriausią Jūsų naršymo patirtį, šioje svetainėje naudojame slapukus. Norėdami pakeisti savo slapukų nustatymus, spustelėkite „Slapukų nustatymai“. Jei spustelėsite „Priimti visus“ – tai reiškia, kad sutinkate, jog Jūsų įrenginyje būtų naudojami visi slapukai. Spustelėję „Atsisakyti visų“ nustatote, kad nesutinkate, jog Jūsų įrenginyje būtų naudojami slapukai, kurie nėra būtini."
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:29
 msgid "Essential Cookies"
@@ -745,7 +745,7 @@ msgstr ""
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:46
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Privatumo politika"
 
 #: ../component/actionForm/ActionForm.svelte:390
 msgid "Additional time"
@@ -855,19 +855,19 @@ msgid "Position"
 msgstr "Pozicija\n"
 "Padėtis "
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr ""
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr ""
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr ""
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr ""
 
@@ -904,11 +904,11 @@ msgid "Not started"
 msgstr "Užduotis nepradėta\n"
 "Testas nepradėtas"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Autorizuoti"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Tęsti darbą"
 
@@ -1609,3 +1609,5 @@ msgstr "Visi"
 msgid "selected"
 msgstr "pasirinkta"
 
+msgid "Battery / Delivery"
+msgstr "Testų Rinkinys / Užduotis vykdymui"

@@ -31,12 +31,21 @@ framework:
                     max_retries: 0
                     delay: 0
 
+            activity-log:
+                dsn: '%env(MESSENGER_ACTIVITY_LOG_DSN)%'
+                retry_strategy:
+                    max_retries: 0
+                    delay: 0
+
         routing:
             # Route your messages to the transports
             # 'App\Message\YourMessage': async
             App\Messenger\Message\ProctoringAssessmentInteraction: 'assessment-status'
             App\Messenger\Message\ProctorActionMessage: 'proctor-action'
+            App\Messenger\Message\ActivityLogMessage: 'activity-log'
 
         buses:
             messenger.bus.default:
                 default_middleware: allow_no_handlers
+                middleware:
+                    - App\OpenTelemetry\Messenger\Middleware\Telemetry

@@ -161,9 +161,12 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 </script>
 
 <style>
+    .wrapper {
+        min-height: var(--selectbar-height, 4.5rem);
+    }
+
     .hiddenVisibility {
         visibility: hidden;
-        height: 0;
     }
 </style>
 

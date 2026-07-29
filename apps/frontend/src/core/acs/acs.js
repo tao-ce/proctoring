@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA
+// Copyright (C) 2023-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 import * as Types from '../../core/model/types.js'; // eslint-disable-line no-unused-vars
@@ -18,6 +18,7 @@ export function postBulkAcs(action, interactions = []) {
     }
     /** @type {Types.ACSInteraction[]} */
     const actions = interactions.map(interaction => ({
+        resource_link_id: interaction.resourceLinkId || '',
         delivery_execution_id: interaction.deliveryExecution.id,
         userName: interaction.user.name,
         sub: interaction.user.id,

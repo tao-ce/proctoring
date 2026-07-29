@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021-2023 (original work) Open Assessment Technologies SA
+// Copyright (C) 2021-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -7,7 +7,7 @@ jest.mock('../../core/acs/acs.js', () => ({
     postBulkAcs: jest.fn()
 }));
 import { postBulkAcs } from '../../core/acs/acs.js';
-
+import { timestampToFinishTime } from '@/core/utils/parseInteractionsArray.js';
 import Monitoring from './Monitoring.svelte';
 import { render, fireEvent, cleanup } from '@testing-library/svelte';
 import { accessToken as accessTokenStore } from '@/store/accessToken';
@@ -35,6 +35,10 @@ const contextClaim2 = {
 const customClaimGroups = {
     'groups.allContexts': [
         {
+            id: '123',
+            label: 'Classroom A'
+        },
+        {
             id: '456',
             label: 'Classroom B'
         },
@@ -60,6 +64,7 @@ const jwtWithNrpsNoIP = getJwtWithClaims(nrpsClaim, contextClaim, {
 // });
 const jwtWithExtraGroups = getJwtWithClaims('mock-nrps-value', contextClaim2, {
     availableActions: ['report'],
+    portalLaunch: true,
     ...customClaimGroups
 });
 const jwtWithNrpsAllActions = getJwtWithClaims(nrpsClaim, contextClaim, {
@@ -1880,17 +1885,21 @@ describe('Monitoring group switcher', () => {
     it('Default group is set to activeGroupStore value when exists', async () => {
         // set a JWT without NRPS
         accessTokenStore.set(jwtWithExtraGroups);
-        // 789 is the id of the group labeled as ClassRoom C
-        activeGroupStore.set('789');
         render(Monitoring);
-        const groupsSwitcher = document.querySelectorAll('.top-area aside span.select');
 
-        // group switcher exists and default value is correct
-        expect(groupsSwitcher.length).toBe(1);
-        expect(groupsSwitcher[0].querySelector('button span')).toHaveTextContent('Classroom C');
-
-        // reset activeGroupStore value
-        activeGroupStore.set();
+        const notStartedTab = document.querySelector('ul[role=tablist] button');
+        expect(notStartedTab).toHaveTextContent('Not started');
+        const groups = document.querySelectorAll('.top-area aside .select .option');
+        // the group switcher exists and offers all available classrooms as options
+        expect(groups).toHaveLength(customClaimGroups['groups.allContexts'].length);
+        let i = 0;
+        for (const context of customClaimGroups['groups.allContexts']) {
+            await fireEvent.click(notStartedTab);
+            await fireEvent.mouseUp(groups[i++]);
+            expect(document.querySelector('.top-area aside .select .option.selected')).toHaveTextContent(
+                context.label || context.id
+            );
+        }
     });
 
     it('Does not render group switcher when no extra claims present on JWT', async () => {
@@ -2669,6 +2678,13 @@ describe('Monitoring Tabs Visibility based on hideTabs claims', () => {
 });
 
 describe('Monitoring with batteries', () => {
+    beforeEach(() => {
+        selectedInteractionsStore.set([]);
+    });
+    afterEach(() => {
+        selectedInteractionsStore.set([]);
+    });
+
     it('Renders correct amount of in progress and finished rows with battery in progress', async () => {
         interactions = [
             {
@@ -2817,5 +2833,142 @@ describe('Monitoring with batteries', () => {
         expect(tabs[1]).toHaveTextContent('In progress (0)');
         expect(tabs[2]).toHaveTextContent('Paused (0)');
         expect(tabs[3]).toHaveTextContent('Finished (1)');
+    });
+
+    it('display correct TT on Battery in sequence and several TTs', async () => {
+        router.redirect = jest.fn();
+        interactions = [
+            {
+                user: {
+                    name: 'TT2',
+                    id: '2'
+                },
+                battery: {
+                    name: 'battery1',
+                    id: '100000'
+                },
+                deliveryExecution: {
+                    startTs: '2025-04-23T13:54:56+00:00',
+                    endTs: '2025-04-23T13:56:07+00:00',
+                    status: 'closed',
+                    delivery: {
+                        id: '000002'
+                    },
+                    id: '000002'
+                },
+                title: 'test 2',
+                ipAddress: '90.164.131.227',
+                positionLabel: 'Part 1',
+                progressPercentage: 10
+            },
+            {
+                user: {
+                    name: 'TT2',
+                    id: '2'
+                },
+                battery: {
+                    name: 'battery1',
+                    id: '100000'
+                },
+                deliveryExecution: {
+                    delivery: {
+                        id: '000003'
+                    },
+                    id: '000003',
+                    startTs: '2025-04-23T13:54:56+00:00',
+                    endTs: '2025-04-23T13:55:00+00:00',
+                    status: 'closed'
+                },
+                title: 'test 1',
+                ipAddress: '90.164.131.227',
+                positionLabel: 'Part 1',
+                progressPercentage: 10
+            },
+            {
+                user: {
+                    name: 'TT3',
+                    id: '3'
+                },
+                battery: {
+                    name: 'battery1',
+                    id: '100000'
+                },
+                deliveryExecution: {
+                    delivery: {
+                        id: '000003'
+                    },
+                    id: '000003',
+                    startTs: '2020-11-26T10:10:17',
+                    endTs: '2020-11-26T10:10:17',
+                    status: 'closed'
+                },
+                title: 'test 1',
+                ipAddress: '90.164.131.227',
+                positionLabel: 'Part 1',
+                progressPercentage: 10
+            },
+            {
+                user: {
+                    name: 'TT3',
+                    id: '3'
+                },
+                battery: {
+                    name: 'battery1',
+                    id: '100000'
+                },
+                deliveryExecution: {
+                    delivery: {
+                        id: '000002'
+                    },
+                    startTs: '2020-11-26T10:10:17',
+                    endTs: '2020-11-26T12:27:53',
+                    status: 'closed',
+                    id: '000002'
+                },
+                title: 'test 2',
+                ipAddress: '90.164.131.227',
+                positionLabel: 'Part 1',
+                progressPercentage: 10
+            }
+        ];
+        // Set JWT without IP
+        accessTokenStore.set(jwtWithNrpsNoIP);
+
+        render(Monitoring);
+        interactionsStore.set(interactions);
+        await tick();
+        const tabs = document.querySelectorAll('ul[role=tablist] button');
+        expect(tabs.length).toBe(4);
+        expect(tabs[3]).toHaveTextContent('Finished (2)');
+
+        // click on finished tab
+        expect(tabs[3]).not.toHaveAttribute('aria-selected', 'true');
+        await fireEvent.click(tabs[3]);
+        expect(tabs[3]).toHaveAttribute('aria-selected', 'true');
+
+        const table = document.querySelectorAll('tbody tr');
+        expect(table.length).toBe(2);
+        const firstRowCells = table[0].querySelectorAll('td');
+        const secondRowCells = table[1].querySelectorAll('td');
+        expect(firstRowCells[1]).toHaveTextContent('TT2');
+        expect(firstRowCells[4]).toHaveTextContent(timestampToFinishTime('2025-04-23T13:56:07+00:00'));
+        expect(secondRowCells[1]).toHaveTextContent('TT3');
+        expect(secondRowCells[4]).toHaveTextContent(timestampToFinishTime('2020-11-26T12:27:53'));
+
+        await fireEvent.click(table[0]);
+        // check router redirected to details view
+        expect(router.redirect).toHaveBeenCalledWith('/details');
+        // check selectedInteraction store was correctly set to clicked interaction
+        expect(get(selectedInteractionsStore)).toEqual([
+            { ...interactions[0], batteryName: interactions[0].battery.name }
+        ]);
+
+        await fireEvent.click(table[1]);
+        // check router redirected to details view
+        expect(router.redirect).toHaveBeenCalledWith('/details');
+        // check selectedInteraction store was correctly set to clicked interaction
+        expect(get(selectedInteractionsStore)).toEqual([
+            { ...interactions[3], batteryName: interactions[3].battery.name }
+        ]);
     });
 });

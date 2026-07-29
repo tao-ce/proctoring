@@ -29,19 +29,4 @@ describe('NotificationManager', () => {
             expect(notificationElements).toHaveLength(0);
         });
     });
-
-    it('Close callback is called if present on notification data', () => {
-        const closeCallback = jest.fn();
-        showNotification({
-            message: 'notification 0',
-            data: { closeCallback }
-        });
-        const { container } = render(NotificationManager);
-        let notificationElements = container.querySelectorAll('.notification-wrapper');
-        expect(notificationElements).toHaveLength(1);
-        notificationElements[0].querySelector('.notification-close button').click();
-        return tick().then(() => {
-            expect(closeCallback).toHaveBeenCalled();
-        });
-    });
 });

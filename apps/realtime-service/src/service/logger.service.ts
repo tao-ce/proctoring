@@ -1,11 +1,12 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
+// Copyright (C) 2023-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
 import { IncomingMessage, ServerResponse } from 'http';
 import pino from 'pino';
 import pinoHttp from 'pino-http';
-import { config } from '../config';
+import { config } from '../config/app';
 
 // minimim log level in hierarchy: trace (10), debug (20), info (30), warn (40), error (50), fatal (60)
 export const logLevel = process.env.DEBUG === 'true' ? 'trace' : config.LOG_LEVEL;

@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:28\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:52\n"
 "Last-Translator: \n"
 "Language-Team: Valencian\n"
 "Language: val\n"
@@ -23,644 +23,644 @@ msgstr ""
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:38
 msgid "Afrikaans"
-msgstr ""
+msgstr "Afrikaans"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:44
 msgid "Amharic"
-msgstr ""
+msgstr "Amhàric"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:50
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:1000
 msgid "Arabic"
-msgstr ""
+msgstr "Àrab"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:56
 msgid "Azerbaijani"
-msgstr ""
+msgstr "Àzeri"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:62
 msgid "Belarusian"
-msgstr ""
+msgstr "Belarús"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:68
 msgid "Bulgarian"
-msgstr ""
+msgstr "Búlgar"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:74
 msgid "Bengali"
-msgstr ""
+msgstr "Bengalí"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:80
 msgid "Bosnian"
-msgstr ""
+msgstr "Bosnià"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:86
 msgid "Catalan"
-msgstr ""
+msgstr "Català"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:92
 msgid "Czech"
-msgstr ""
+msgstr "Txec"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:98
 msgid "Welsh"
-msgstr ""
+msgstr "Gal·lès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:104
 msgid "Danish"
-msgstr ""
+msgstr "Danès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:110
 msgid "German"
-msgstr ""
+msgstr "Alemany"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:116
 msgid "Divehi"
-msgstr ""
+msgstr "Divehi"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:122
 msgid "Greek"
-msgstr ""
+msgstr "Grec"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:128
 msgid "English"
-msgstr ""
+msgstr "Anglés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:134
 msgid "Spanish"
-msgstr ""
+msgstr "Espanyol"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:140
 msgid "Estonian"
-msgstr ""
+msgstr "Estonià"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:146
 msgid "Basque"
-msgstr ""
+msgstr "Basc"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:152
 msgid "Persian"
-msgstr ""
+msgstr "Persa"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:158
 msgid "Finnish"
-msgstr ""
+msgstr "Finés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:164
 msgid "Filipino"
-msgstr ""
+msgstr "Filipí"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:170
 msgid "Faroese"
-msgstr ""
+msgstr "Feroès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:176
 msgid "French"
-msgstr ""
+msgstr "Francés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:182
 msgid "Galician"
-msgstr ""
+msgstr "Gallec"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:188
 msgid "Gujarati"
-msgstr ""
+msgstr "Gujarati"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:194
 msgid "Hebrew"
-msgstr ""
+msgstr "Hebreu"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:200
 msgid "Hindi"
-msgstr ""
+msgstr "Hindi"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:206
 msgid "Croatian"
-msgstr ""
+msgstr "Croat"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:212
 msgid "Hungarian"
-msgstr ""
+msgstr "Hongarés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:218
 msgid "Armenian"
-msgstr ""
+msgstr "Armeni"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:224
 msgid "Indonesian"
-msgstr ""
+msgstr "Indonesi"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:230
 msgid "Icelandic"
-msgstr ""
+msgstr "Islandès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:236
 msgid "Italian"
-msgstr ""
+msgstr "Italià"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:242
 msgid "Japanese"
-msgstr ""
+msgstr "Japonés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:248
 msgid "Georgian"
-msgstr ""
+msgstr "Georgià"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:254
 msgid "Kazakh"
-msgstr ""
+msgstr "Kazakh"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:260
 msgid "Khmer"
-msgstr ""
+msgstr "Khmer"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:266
 msgid "Kannada"
-msgstr ""
+msgstr "Kanarès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:272
 msgid "Korean"
-msgstr ""
+msgstr "Coreà"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:278
 msgid "Kyrgyz"
-msgstr ""
+msgstr "Kirguís"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:284
 msgid "Lao"
-msgstr ""
+msgstr "Laosià"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:290
 msgid "Lithuanian"
-msgstr ""
+msgstr "Lituà"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:296
 msgid "Latvian"
-msgstr ""
+msgstr "Letó"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:302
 msgid "Macedonian"
-msgstr ""
+msgstr "Macedoni"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:308
 msgid "Malayalam"
-msgstr ""
+msgstr "Malaialam"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:314
 msgid "Mongolian"
-msgstr ""
+msgstr "Mongol"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:320
 msgid "Marathi"
-msgstr ""
+msgstr "Marathi"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:326
 msgid "Malay"
-msgstr ""
+msgstr "Malai"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:332
 msgid "Maltese"
-msgstr ""
+msgstr "Maltès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:338
 msgid "Norwegian Bokmål"
-msgstr ""
+msgstr "Bokmål noruec"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:344
 msgid "Nepali"
-msgstr ""
+msgstr "Nepalés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:350
 msgid "Dutch"
-msgstr ""
+msgstr "Neerlandés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:356
 msgid "Norwegian Nynorsk"
-msgstr ""
+msgstr "Nynorsk noruec"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:362
 msgid "Oriya"
-msgstr ""
+msgstr "Oriya"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:368
 msgid "Punjabi"
-msgstr ""
+msgstr "Panjabi"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:374
 msgid "Polish"
-msgstr ""
+msgstr "Polonés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:380
 msgid "Portuguese"
-msgstr ""
+msgstr "Portuguès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:386
 msgid "Romanian"
-msgstr ""
+msgstr "Romanés"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:392
 msgid "Russian"
-msgstr ""
+msgstr "Rus"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:398
 msgid "Sinhala"
-msgstr ""
+msgstr "Singalès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:404
 msgid "Slovak"
-msgstr ""
+msgstr "Eslovac"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:410
 msgid "Slovenian"
-msgstr ""
+msgstr "Eslovè"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:416
 msgid "Albanian"
-msgstr ""
+msgstr "Albanès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:422
 msgid "Serbian"
-msgstr ""
+msgstr "Serbi"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:428
 msgid "Swedish"
-msgstr ""
+msgstr "Suec"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:434
 msgid "Swahili"
-msgstr ""
+msgstr "Suahili"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:440
 msgid "Tamil"
-msgstr ""
+msgstr "Tàmil"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:446
 msgid "Telugu"
-msgstr ""
+msgstr "Telugu"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:452
 msgid "Thai"
-msgstr ""
+msgstr "Tailandès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:458
 msgid "Turkish"
-msgstr ""
+msgstr "Turc"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:464
 msgid "Ukrainian"
-msgstr ""
+msgstr "Ucraïnès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:470
 msgid "Urdu"
-msgstr ""
+msgstr "Urdú"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:476
 msgid "Uzbek"
-msgstr ""
+msgstr "Uzbek"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:482
 msgid "Vietnamese"
-msgstr ""
+msgstr "Vietnamita"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:488
 msgid "Chinese"
-msgstr ""
+msgstr "Xinès"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:494
 msgid "Zulu"
-msgstr ""
+msgstr "Zulu"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:501
 msgid "Afrikaans (Suid-Afrika)"
-msgstr ""
+msgstr "Afrikaans (Sud-àfrica)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:507
 msgid "Amharic (Ethiopia)"
-msgstr ""
+msgstr "Amàric (Etiòpia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:513
 msgid "Arabic (UAE)"
-msgstr ""
+msgstr "Àrab (Emirats Àrabs Units)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:519
 msgid "Arabic (Saudi Arabia)"
-msgstr ""
+msgstr "Àrab (Aràbia Saudita)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:525
 msgid "Azerbaijani (Azerbaijan)"
-msgstr ""
+msgstr "Àzerí (Azerbaidjan)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:531
 msgid "Belarusian (Belarus)"
-msgstr ""
+msgstr "Belarús (Belarús)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:537
 msgid "Bulgarian (Bulgaria)"
-msgstr ""
+msgstr "Búlgar (Bulgària)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:543
 msgid "Bengali (Bangladesh)"
-msgstr ""
+msgstr "Bengalí (Bangladesh)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:549
 msgid "Bengali (India)"
-msgstr ""
+msgstr "Bengalí (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:555
 msgid "Bosnian (Bosnia and Herzegovina)"
-msgstr ""
+msgstr "Bosnià (Bòsnia i Hercegovina)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:561
 msgid "Catalan (Spain)"
-msgstr ""
+msgstr "Català (Espanya)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:567
 msgid "Czech (Czech Republic)"
-msgstr ""
+msgstr "Txec (República Txeca)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:573
 msgid "Welsh (United Kingdom)"
-msgstr ""
+msgstr "Gal·lés (Regne Unit)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:579
 msgid "Danish (Denmark)"
-msgstr ""
+msgstr "Danés (Dinamarca)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:585
 msgid "German (Austria)"
-msgstr ""
+msgstr "Alemany (Àustria)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:591
 msgid "German (Switzerland)"
-msgstr ""
+msgstr "Alemany (Suïssa)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:597
 msgid "German (Germany)"
-msgstr ""
+msgstr "Alemany (Alemanya)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:603
 msgid "Greek (Greece)"
-msgstr ""
+msgstr "Grec (Grècia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:609
 msgid "English (Australia)"
-msgstr ""
+msgstr "Anglés (Austràlia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:615
 msgid "English (United Kingdom)"
-msgstr ""
+msgstr "Anglés (Regne Unit)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:621
 msgid "English (India)"
-msgstr ""
+msgstr "Anglés (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:627
 msgid "English (United States)"
-msgstr ""
+msgstr "Anglés (Estats Units)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:633
 msgid "Spanish (Spain)"
-msgstr ""
+msgstr "Espanyol (Espanya)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:639
 msgid "Spanish (Mexico)"
-msgstr ""
+msgstr "Espanyol (Mèxic)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:645
 msgid "Spanish (Argentina)"
-msgstr ""
+msgstr "Espanyol (Argentina)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:651
 msgid "Estonian (Estonia)"
-msgstr ""
+msgstr "Estonià (Estònia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:657
 msgid "Dari (Afghanistan)"
-msgstr ""
+msgstr "Dari (Afganistan)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:663
 msgid "Farsi (Iran)"
-msgstr ""
+msgstr "Farsi (Iran)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:669
 msgid "Finnish (Finland)"
-msgstr ""
+msgstr "Finès (Finlàndia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:675
 msgid "French (France)"
-msgstr ""
+msgstr "Francés (França)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:681
 msgid "French (Canada)"
-msgstr ""
+msgstr "Francés (Canadà)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:687
 msgid "Galician (Spain)"
-msgstr ""
+msgstr "Gallec (Espanya)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:693
 msgid "Gujarati (India)"
-msgstr ""
+msgstr "Gujurati (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:699
 msgid "Hebrew (Israel)"
-msgstr ""
+msgstr "Hebreu (Israel)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:705
 msgid "Hindi (India)"
-msgstr ""
+msgstr "Hindi (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:711
 msgid "Croatian (Croatia)"
-msgstr ""
+msgstr "Croat (Croàcia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:717
 msgid "Hungarian (Hungary)"
-msgstr ""
+msgstr "Hongarès (Hongria)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:723
 msgid "Indonesian (Indonesia)"
-msgstr ""
+msgstr "Indonesi (Indonèsia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:729
 msgid "Italian (Italy)"
-msgstr ""
+msgstr "Italià (Itàlia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:735
 msgid "Japanese (Japan)"
-msgstr ""
+msgstr "Japonès (Japó)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:741
 msgid "Georgian (Georgia)"
-msgstr ""
+msgstr "Georgià (Geòrgia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:747
 msgid "Kazakh (Kazakhstan)"
-msgstr ""
+msgstr "Kazakh (Kazakhstan)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:753
 msgid "Korean (South Korea)"
-msgstr ""
+msgstr "Coreà (Corea del Sud)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:759
 msgid "Sorani (Iraq)"
-msgstr ""
+msgstr "Sorani (Iraq)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:765
 msgid "Lithuanian (Lithuania)"
-msgstr ""
+msgstr "Lituà (Lituània)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:771
 msgid "Latvian (Latvia)"
-msgstr ""
+msgstr "Letó (Letònia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:777
 msgid "Macedonian (North Macedonia)"
-msgstr ""
+msgstr "Macedònia (Macedònia del Nord)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:783
 msgid "Malayalam (India)"
-msgstr ""
+msgstr "Malayalam (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:789
 msgid "Marathi (India)"
-msgstr ""
+msgstr "Marathi (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:795
 msgid "Malay (Malaysia)"
-msgstr ""
+msgstr "Malai (Malàisia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:801
 msgid "Burmese (Myanmar)"
-msgstr ""
+msgstr "Birmà (Myanmar)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:807
 msgid "Norwegian Bokmål (Norway)"
-msgstr ""
+msgstr "Noruec bokmål (Noruega)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:813
 msgid "Nepali (Nepal)"
-msgstr ""
+msgstr "Nepalès (Nepal)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:819
 msgid "Dutch (Netherlands)"
-msgstr ""
+msgstr "Holandès (Països Baixos)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:825
 msgid "Norwegian Nynorsk (Norway)"
-msgstr ""
+msgstr "Nynorsk noruec (Noruega)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:831
 msgid "Polish (Poland)"
-msgstr ""
+msgstr "Polonès (Polònia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:837
 msgid "Pashto (Afghanistan)"
-msgstr ""
+msgstr "Pashto (Afganistan)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:843
 msgid "Portuguese (Brazil)"
-msgstr ""
+msgstr "Portuguès (Brasil)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:849
 msgid "Portuguese (Portugal)"
-msgstr ""
+msgstr "Portuguès (Portugal)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:855
 msgid "Romanian (Romania)"
-msgstr ""
+msgstr "Romanès (Romania)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:861
 msgid "Russian (Russia)"
-msgstr ""
+msgstr "Rus (Rússia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:867
 msgid "Sinhala (Sri Lanka)"
-msgstr ""
+msgstr "Sinhala (Sri Lanka)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:873
 msgid "Slovak (Slovakia)"
-msgstr ""
+msgstr "Eslovac (Eslovàquia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:879
 msgid "Slovenian (Slovenia)"
-msgstr ""
+msgstr "Eslovè (Eslovènia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:885
 msgid "Somali (Somalia)"
-msgstr ""
+msgstr "Somali (Somàlia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:891
 msgid "Albanian (Albania)"
-msgstr ""
+msgstr "Albanès (Albània)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:897
 msgid "Serbian (Serbia)"
-msgstr ""
+msgstr "Serbi (Sèrbia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:903
 msgid "Swedish (Sweden)"
-msgstr ""
+msgstr "Suec (Suècia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:909
 msgid "Swahili (Kenya)"
-msgstr ""
+msgstr "Suahili (Kènia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:915
 msgid "Tamil (India)"
-msgstr ""
+msgstr "Tamil (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:921
 msgid "Telugu (India)"
-msgstr ""
+msgstr "Telugu (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:927
 msgid "Thai (Thailand)"
-msgstr ""
+msgstr "Tailandès (Tailàndia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:933
 msgid "Tigrinya (Eritrea)"
-msgstr ""
+msgstr "Tigrinya (Eritrea)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:939
 msgid "Tagalog (Philippines)"
-msgstr ""
+msgstr "Tagalog (Filipines)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:945
 msgid "Turkish (Turkey)"
-msgstr ""
+msgstr "Turc (Turquia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:951
 msgid "Uyghur (China)"
-msgstr ""
+msgstr "Uigur (Xina)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:957
 msgid "Ukrainian (Ukraine)"
-msgstr ""
+msgstr "Ucraïnés (Ucraïna)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:963
 msgid "Urdu (India)"
-msgstr ""
+msgstr "Urdú (Índia)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:969
 msgid "Urdu (Pakistan)"
-msgstr ""
+msgstr "Urdú (Pakistan)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:975
 msgid "Vietnamese (Vietnam)"
-msgstr ""
+msgstr "Vietnamita (Vietnam)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:981
 msgid "Chinese (China)"
-msgstr ""
+msgstr "Xinés (Xina)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:987
 msgid "Chinese (Taiwan)"
-msgstr ""
+msgstr "Xinés (Taiwan)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/i18n/languageNames.js:993
 msgid "Zulu (South Africa)"
-msgstr ""
+msgstr "Zulu (South Africa)"
 
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:35
 msgid "1 day"
@@ -710,42 +710,42 @@ msgstr "%d min"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
-msgstr ""
+msgstr "Pots llegir més sobre això en el nostre"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
-msgstr ""
+msgstr "i"
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:23
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:50
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Política de cookies"
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:24
 msgid "This site uses cookies to improve your browsing experience and to perform analytics and research. To change your preferences, click Manage preferences. Otherwise, clicking Accept all cookies indicates you agree to our use of cookies on your device. Clicking Reject all cookies means you do not agree to our use of non-strictly necessary cookies on your device."
-msgstr ""
+msgstr "Este lloc utilitza cookies per a millorar la teua experiència de navegació i realitzar anàlisi i investigacions. Per a canviar les teues preferències, fes clic a \"Administrar preferències\". En cas contrari, en fer clic a \"Acceptar totes les cookies\", indiques que acceptes l'ús de cookies en el teu dispositiu. En fer clic a \"Rebutjar totes les cookies\", indiques que no acceptes l'ús de cookies no estrictament necessàries en el teu dispositiu."
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:29
 msgid "Essential Cookies"
-msgstr ""
+msgstr "Cookies essencials"
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:31
 msgid "Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings."
-msgstr ""
+msgstr "Les cookies estrictament necessàries han d'estar habilitades en tot moment perquè puguem guardar les seues preferències de configuració de cookies."
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:37
 msgid "Analytics Cookies"
-msgstr ""
+msgstr "Cookies analítiques"
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:39
 msgid "These cookies allow us to count visits and various other analytical data so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance."
-msgstr ""
+msgstr "Aquestes cookies ens permeten comptar les visites i altres dades analítiques per a poder mesurar i millorar el rendiment del nostre lloc. Ens ajuden a saber quines pàgines són les més i menys populars i a veure com es desplacen els visitants pel lloc. Si no permets aquestes cookies, no sabrem quan has visitat el nostre lloc i no podrem supervisar-ne el rendiment."
 
 #: ../component/CookiePolicyWrapper/cookiePolicyConfig.js:46
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Política de privacitat"
 
 #: ../component/actionForm/ActionForm.svelte:390
 msgid "Additional time"
@@ -753,7 +753,7 @@ msgstr "Temps addicional"
 
 #: ../component/actionForm/ActionForm.svelte:392
 msgid "Increases the total session time for the selected test takers. This amount will be added to the extra time previously set, if any."
-msgstr ""
+msgstr "Augmenta el temps total de la sessió per als examinats seleccionats. Aquesta quantitat s’afegirà al temps addicional establit prèviament, si n’hi haguera."
 
 #: ../component/actionForm/ActionForm.svelte:406
 msgid "Positive integer number or 0"
@@ -821,7 +821,7 @@ msgstr "Títol de la prova"
 
 #: ../component/details/Details.svelte:185
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #: ../component/details/Details.svelte:190
 msgid "IP address"
@@ -847,19 +847,19 @@ msgstr "Terminació"
 msgid "Position"
 msgstr "Posició"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Pantalla de supervisió"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Mesa de supervisió"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Pot haver-hi altres usuaris que no hagen iniciat la sessió. Per a veure'ls, per favor dona una ullada a"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "pàgina de vista general de la sessió"
 
@@ -892,27 +892,27 @@ msgstr "Acabat"
 
 #: ../component/monitoring/Monitoring.svelte:701
 msgid "Not started"
-msgstr ""
+msgstr "No iniciat"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
-msgstr ""
+msgstr "Autoria"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
-msgstr ""
+msgstr "Reprendre"
 
 #: ../component/report/dropdownOptions.js:5
 msgid "Environment"
-msgstr ""
+msgstr "Entorn"
 
 #: ../component/report/dropdownOptions.js:7
 msgid "Proctor/Staff"
-msgstr ""
+msgstr "Supervisor/Personal"
 
 #: ../component/report/dropdownOptions.js:8
 msgid "Technical"
-msgstr ""
+msgstr "Tècnic"
 
 #: ../component/report/dropdownOptions.js:9
 #: ../component/report/dropdownOptions.js:21
@@ -924,19 +924,19 @@ msgstr "Altre"
 
 #: ../component/report/dropdownOptions.js:16
 msgid "Comfort"
-msgstr ""
+msgstr "Comoditat"
 
 #: ../component/report/dropdownOptions.js:17
 msgid "Disturbance"
-msgstr ""
+msgstr "Interferència"
 
 #: ../component/report/dropdownOptions.js:18
 msgid "Noise"
-msgstr ""
+msgstr "Soroll"
 
 #: ../component/report/dropdownOptions.js:19
 msgid "Power outage"
-msgstr ""
+msgstr "Tall de subministrament elèctric"
 
 #: ../component/report/dropdownOptions.js:20
 msgid "Weather"
@@ -945,32 +945,32 @@ msgstr "Oratge"
 #: ../component/report/dropdownOptions.js:24
 #: ../component/report/dropdownOptions.js:33
 msgid "Behaviour"
-msgstr ""
+msgstr "Comportament"
 
 #: ../component/report/dropdownOptions.js:25
 msgid "Complaint"
-msgstr ""
+msgstr "Queixa"
 
 #: ../component/report/dropdownOptions.js:26
 msgid "Id/Authorization"
-msgstr ""
+msgstr "Id/Autorització"
 
 #: ../component/report/dropdownOptions.js:27
 msgid "Illness"
-msgstr ""
+msgstr "Malaltia"
 
 #: ../component/report/dropdownOptions.js:28
 #: ../component/report/dropdownOptions.js:36
 msgid "Late"
-msgstr ""
+msgstr "Tard"
 
 #: ../component/report/dropdownOptions.js:29
 msgid "Navigation"
-msgstr ""
+msgstr "Navegació"
 
 #: ../component/report/dropdownOptions.js:34
 msgid "Compliance"
-msgstr ""
+msgstr "Compliment"
 
 #: ../component/report/dropdownOptions.js:35
 msgid "Error"
@@ -978,75 +978,75 @@ msgstr "ERROR"
 
 #: ../component/report/dropdownOptions.js:40
 msgid "Freezing"
-msgstr ""
+msgstr "Bloqueig"
 
 #: ../component/report/dropdownOptions.js:41
 msgid "Launching"
-msgstr ""
+msgstr "Iniciant"
 
 #: ../component/report/dropdownOptions.js:42
 msgid "Network"
-msgstr ""
+msgstr "Xarxa"
 
 #: ../component/report/dropdownOptions.js:43
 msgid "Printing"
-msgstr ""
+msgstr "Imprimint"
 
 #: ../component/report/dropdownOptions.js:44
 msgid "Testing workstation"
-msgstr ""
+msgstr "Estació de proves"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:225
 msgid "Failed authorizations"
-msgstr ""
+msgstr "Autoritzacions fallides"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:225
 msgid "Failed authorization"
-msgstr ""
+msgstr "Autorització fallida"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:227
 msgid "Failed reports"
-msgstr ""
+msgstr "Informes fallits"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:227
 msgid "Failed report"
-msgstr ""
+msgstr "Informe fallit"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:229
 msgid "Failed pauses"
-msgstr ""
+msgstr "Pauses fallides"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:229
 msgid "Failed pause"
-msgstr ""
+msgstr "Pausa fallida"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:231
 msgid "Failed resumes"
-msgstr ""
+msgstr "Reanudacions fallides"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:231
 msgid "Failed resume"
-msgstr ""
+msgstr "Reanudació fallida"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:233
 msgid "Failed terminations"
-msgstr ""
+msgstr "Finalitzacions fallides"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:233
 msgid "Failed termination"
-msgstr ""
+msgstr "Finalització fallida"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:235
 msgid "Failed reopenings"
-msgstr ""
+msgstr "Reobertures fallides"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:235
 msgid "Failed reopening"
-msgstr ""
+msgstr "Reobertura fallida"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:237
 msgid "Failed extend time"
-msgstr ""
+msgstr "Extensió de temps fallida"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:239
 msgid "Failed reset sesions"
@@ -1058,59 +1058,59 @@ msgstr "Sessions de reinici fallides"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:248
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the authorization process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés d’autorització per a aquests examinats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:251
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the authorization process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés d’autorització per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:256
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the report process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés d’informe per a aquests avaluats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:259
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the report process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés d’informe per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:264
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the pause process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de pausa per a aquests examinats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:267
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the pause process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de pausa per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:272
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the resume process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de reanudació per a aquests examinats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:275
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the resume process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de reanudació per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:280
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the termination process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de finalització per a aquests examinats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:283
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the termination process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de finalització per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:288
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the reopening process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de reobertura per a aquests examinats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:291
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the reopening process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés de reobertura per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:296
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the extend time process for these test takers"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés d’extensió de temps per a aquests examinats"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:299
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the extend time process for"
-msgstr ""
+msgstr "Alguna cosa ha fallat i no s’ha pogut realitzar la tasca. Per favor, torna-ho a intentar o cancel·la el procés d’extensió de temps per a"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:304
 msgid "Something went wrong and the task couldn't be performed. Please retry or cancel the reset process for these test takers"
@@ -1127,80 +1127,80 @@ msgstr "Time manual"
 #: ../component/retryActionForm/RetryActionForm.svelte:328
 #: ../component/retryActionForm/RetryActionForm.svelte:329
 msgid "Abort"
-msgstr ""
+msgstr "Abortar"
 
 #: ../component/retryActionForm/RetryActionForm.svelte:333
 #: ../component/retryActionForm/RetryActionForm.svelte:333
 msgid "Retry"
-msgstr ""
+msgstr "Tornar a intentar"
 
 #: ../component/ui-elements/durationCell/DurationCell.svelte:55
 msgid "none"
-msgstr ""
+msgstr "cap"
 
 #: ../component/ui-elements/durationCell/DurationCell.svelte:65
 msgid "%s, additional time %s"
-msgstr ""
+msgstr "%s, temps addicional %s"
 
 #: ../component/ui-elements/durationCell/DurationCell.svelte:81
 msgid "delivery"
-msgstr ""
+msgstr "lliurament"
 
 #: ../component/ui-elements/durationCell/DurationCell.svelte:83
 msgid "part"
-msgstr ""
+msgstr "part"
 
 #: ../component/ui-elements/durationCell/DurationCell.svelte:85
 msgid "section"
-msgstr ""
+msgstr "secció"
 
 #: ../component/ui-elements/durationCell/DurationCell.svelte:87
 msgid "question"
-msgstr ""
+msgstr "pregunta"
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:15
 msgid "No internet connection. Trying to reconnect."
-msgstr ""
+msgstr "Sense connexió a Internet. Intentant reconnectar."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:20
 msgid "No internet connection. Please verify your connection or contact your system administrator."
-msgstr ""
+msgstr "Sense connexió a Internet. Per favor, verifica la teua connexió o contacta amb l’administrador del sistema."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:25
 msgid "Unable to update test taker progress. Trying to reconnect."
-msgstr ""
+msgstr "No es pot actualitzar el progrés de l’examinat. Intentant reconnectar."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:30
 msgid "Unable to update test taker progress. Please restart proctoring or contact your system administrator."
-msgstr ""
+msgstr "No es pot actualitzar el progrés de l’examinat. Per favor, reinicia la supervisió o contacta amb l’administrador del sistema."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:35
 msgid "Attendance list could not be loaded. Trying to reload."
-msgstr ""
+msgstr "No s’ha pogut carregar la llista d’assistència. Intentant recarregar."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:35
 msgid "Test taker information could not be loaded. Trying to reload."
-msgstr ""
+msgstr "No s’ha pogut carregar la informació de l’examinat. Intentant tornar a carregar."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:42
 msgid "Unable to load attendance list. Please restart proctoring or contact your system administrator."
-msgstr ""
+msgstr "Unable to load attendance list. Please restart proctoring or contact your system administrator."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:43
 msgid "Unable to load test taker information. Please restart proctoring or contact your system administrator."
-msgstr ""
+msgstr "No es pot carregar la informació de l’examinat. Per favor, reinicia la supervisió o contacta amb l’administrador del sistema."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:48
 msgid "Test sessions could not be loaded. Trying to reload."
-msgstr ""
+msgstr "No s’han pogut carregar les sessions de prova. Intentant tornar a carregar."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:53
 msgid "Unable to load test sessions. Please restart proctoring. If the problem persists contact your system administrator."
-msgstr ""
+msgstr "No s’han pogut carregar les sessions de prova. Torna a iniciar la supervisió. Si el problema continua, contacta amb l’administrador del sistema."
 
 #: ../component/ui-elements/ribbonContainer/ribbonPresets.js:58
 msgid "Unexpected errors occurred. Please restart proctoring. If the problem persists, contact your system administrator."
-msgstr ""
+msgstr "S’han produït errors inesperats. Reinicia la supervisió. Si el problema continua, contacta amb l’administrador del sistema."
 
 #: ../controller/error/error.js:47
 msgid "Internal server error"
@@ -1216,77 +1216,77 @@ msgstr "informatiu"
 
 #: ../core/utils/parseInteractionsArray.js:44
 msgid "item %s of %s"
-msgstr ""
+msgstr "ítem %s de %s"
 
 #: ../store/acs.js:106
 #: ../store/acs.js:107
 msgid "Close"
-msgstr ""
+msgstr "Tancar"
 
 #: ../store/acs.js:112
 #: ../store/acs.js:113
 msgid "Details"
-msgstr ""
+msgstr "Detalls"
 
 #: ../store/acs.js:162
 msgid "Authorizing test takers"
-msgstr ""
+msgstr "Autoritzant examinats"
 
 #: ../store/acs.js:163
 msgid "The authorization of the test taker"
-msgstr ""
+msgstr "L’autorització de l’examinat"
 
 #: ../store/acs.js:170
 msgid "Reporting test takers"
-msgstr ""
+msgstr "Generant informes d’examinats"
 
 #: ../store/acs.js:171
 msgid "Report for test taker"
-msgstr ""
+msgstr "Informe de l’examinat"
 
 #: ../store/acs.js:178
 msgid "Terminating tests"
-msgstr ""
+msgstr "Finalitzant proves"
 
 #: ../store/acs.js:179
 msgid "The termination of the test taker"
-msgstr ""
+msgstr "La finalització de l’examinat"
 
 #: ../store/acs.js:186
 msgid "Reopening tests"
-msgstr ""
+msgstr "Reobertura de proves"
 
 #: ../store/acs.js:187
 msgid "The reopening of the test taker"
-msgstr ""
+msgstr "La reobertura de l’examinat"
 
 #: ../store/acs.js:194
 msgid "Pausing test takers"
-msgstr ""
+msgstr "Pausant examinats"
 
 #: ../store/acs.js:195
 msgid "The pause of the test taker"
-msgstr ""
+msgstr "La pausa de l’examinat"
 
 #: ../store/acs.js:203
 msgid "The extend time of the test taker"
-msgstr ""
+msgstr "L’ampliació de temps de l’examinat»"
 
 #: ../store/acs.js:210
 msgid "Remove additional time"
-msgstr ""
+msgstr "Eliminar temps addicional"
 
 #: ../store/acs.js:211
 msgid "Remove additional time of the test taker"
-msgstr ""
+msgstr "Eliminar el temps addicional de l’examinat"
 
 #: ../store/acs.js:218
 msgid "Tests resumed"
-msgstr ""
+msgstr "Proves represes"
 
 #: ../store/acs.js:219
 msgid "The resume of the test taker"
-msgstr ""
+msgstr "La represa de l’examinat"
 
 #: ../store/acs.js:226
 msgid "Resetting sessions"
@@ -1298,19 +1298,19 @@ msgstr "Restabliment de sessió per a l'examinat"
 
 #: dynamicKeys.js:13
 msgid "Test taker information up to date."
-msgstr ""
+msgstr "Informació de l’examinat actualitzada."
 
 #: dynamicKeys.js:14
 msgid "Test taker data up to date."
-msgstr ""
+msgstr "Dades de l’examinat actualitzades."
 
 #: dynamicKeys.js:15
 msgid "Internet connected."
-msgstr ""
+msgstr "Internet connectat."
 
 #: dynamicKeys.js:16
 msgid "Test session list up to date."
-msgstr ""
+msgstr "Llista de sessions de prova actualitzada."
 
 #: dynamicKeys.js:18
 #: dynamicKeys.js:19
@@ -1331,7 +1331,7 @@ msgstr ""
 #: dynamicKeys.js:50
 #: dynamicKeys.js:51
 msgid "succeeded"
-msgstr ""
+msgstr "exitós"
 
 #: dynamicKeys.js:20
 #: dynamicKeys.js:21
@@ -1352,40 +1352,40 @@ msgstr ""
 #: dynamicKeys.js:52
 #: dynamicKeys.js:53
 msgid "failed"
-msgstr ""
+msgstr "fallit"
 
 #: dynamicKeys.js:57
 #: dynamicKeys.js:58
 #: dynamicKeys.js:144
 #: dynamicKeys.js:145
 msgid "Report"
-msgstr ""
+msgstr "Informe"
 
 #: dynamicKeys.js:59
 #: dynamicKeys.js:60
 msgid "Pause"
-msgstr ""
+msgstr "Pausa"
 
 #: dynamicKeys.js:63
 #: dynamicKeys.js:64
 #: dynamicKeys.js:150
 #: dynamicKeys.js:151
 msgid "Terminate"
-msgstr ""
+msgstr "Finalitzat"
 
 #: dynamicKeys.js:65
 #: dynamicKeys.js:66
 #: dynamicKeys.js:152
 #: dynamicKeys.js:153
 msgid "Reopen"
-msgstr ""
+msgstr "Reobrir"
 
 #: dynamicKeys.js:67
 #: dynamicKeys.js:68
 #: dynamicKeys.js:154
 #: dynamicKeys.js:155
 msgid "Extend time"
-msgstr ""
+msgstr "Temps extra"
 
 #: dynamicKeys.js:71
 #: dynamicKeys.js:72
@@ -1396,45 +1396,45 @@ msgstr "Reiniciar"
 
 #: dynamicKeys.js:75
 msgid "Do you want to proceed pausing the test for test taker %s?"
-msgstr ""
+msgstr "Vol continuar amb la pausa de la prova per a l’examinat %s?"
 
 #: dynamicKeys.js:76
 msgid "Do you want to proceed pausing these %d tests?"
-msgstr ""
+msgstr "Vols continuar posant en pausa estes %d proves?"
 
 #: dynamicKeys.js:77
 msgid "Do you want to proceed with the termination of the test for test taker %s?"
-msgstr ""
+msgstr "Vols continuar amb la finalització de la prova per a l'examinat %s?"
 
 #: dynamicKeys.js:81
 msgid "Do you want to proceed with the termination of these %d tests?"
-msgstr ""
+msgstr "Vols continuar amb la finalització d’estes %d proves?"
 
 #: dynamicKeys.js:85
 msgid "Do you want to proceed with the reopening of the test for test taker %s?"
-msgstr ""
+msgstr "Vols continuar amb la reobertura de la prova per a l'examinat %s?"
 
 #: dynamicKeys.js:89
 msgid "Do you want to proceed with the reopening of these %d tests?"
-msgstr ""
+msgstr "Vols continuar amb la reobertura d’estes %d proves?"
 
 #: dynamicKeys.js:90
 msgid "Do you want to proceed extending the time for test taker %s?"
-msgstr ""
+msgstr "Vols continuar ampliant el temps per a l’examinat %s?"
 
 #: dynamicKeys.js:94
 msgid "Do you want to proceed extending the time for these %d tests?"
-msgstr ""
+msgstr "Vols continuar ampliant el temps per a estes %d proves?"
 
 #: dynamicKeys.js:98
 #: dynamicKeys.js:139
 msgid "Remove additional time for test taker: %s"
-msgstr ""
+msgstr "Lleva el temps addicional per a l’examinat: %s"
 
 #: dynamicKeys.js:99
 #: dynamicKeys.js:140
 msgid "Remove additional time for %d test takers"
-msgstr ""
+msgstr "Lleva el temps addicional per a %d examinats"
 
 #: dynamicKeys.js:100
 msgid "Do you want to reset these %d sessions?"
@@ -1447,36 +1447,36 @@ msgstr "Vols restablir la sessió de l'examinat %s?"
 #: dynamicKeys.js:104
 #: dynamicKeys.js:107
 msgid "Keep in mind that any additional time given before the session has started will not be removed."
-msgstr ""
+msgstr "Tingues en compte que qualsevol temps addicional donat abans que haja començat la sessió no s'elimanarà."
 
 #: dynamicKeys.js:112
 msgid "Yes, pause test"
-msgstr ""
+msgstr "Sí, posa en pausa la prova"
 
 #: dynamicKeys.js:113
 msgid "Yes, pause %d tests"
-msgstr ""
+msgstr "Sí, posa en pausa estes %d proves"
 
 #: dynamicKeys.js:114
 msgid "Yes, terminate test"
-msgstr ""
+msgstr "Sí, finalitza la prova"
 
 #: dynamicKeys.js:115
 msgid "Yes, terminate %d tests"
-msgstr ""
+msgstr "Sí, finalitza estes %d proves"
 
 #: dynamicKeys.js:116
 msgid "Yes, reopen test"
-msgstr ""
+msgstr "Sí, reobre la prova"
 
 #: dynamicKeys.js:117
 msgid "Yes, reopen %d tests"
-msgstr ""
+msgstr "Sí, reobre estes %d proves"
 
 #: dynamicKeys.js:118
 #: dynamicKeys.js:119
 msgid "Yes, extend time"
-msgstr ""
+msgstr "Sí, estendre el temps"
 
 #: dynamicKeys.js:122
 msgid "Yes, reset the session"
@@ -1492,51 +1492,51 @@ msgstr "Sí, reiniciar %d sessions"
 
 #: dynamicKeys.js:127
 msgid "Report test taker: %s"
-msgstr ""
+msgstr "Informe de l’examinat: %s"
 
 #: dynamicKeys.js:128
 msgid "Report test takers (%d)"
-msgstr ""
+msgstr "Informe d’examinats (%d)"
 
 #: dynamicKeys.js:129
 msgid "Pause test for test taker: %s"
-msgstr ""
+msgstr "Pausar prova per a l’examinat: %s"
 
 #: dynamicKeys.js:130
 msgid "Pause test for test takers (%d)"
-msgstr ""
+msgstr "Pausar prova per als examinats (%d)"
 
 #: dynamicKeys.js:131
 msgid "Resume test for test taker: %s"
-msgstr ""
+msgstr "Reprén la prova per a l’examinat: %s"
 
 #: dynamicKeys.js:132
 msgid "Resume test for test taker (%d)"
-msgstr ""
+msgstr "Reprén la prova per a l’examinat (%d)"
 
 #: dynamicKeys.js:133
 msgid "Terminate session for test taker: %s"
-msgstr ""
+msgstr "Finalitza la sessió per a l’examinat: %s"
 
 #: dynamicKeys.js:134
 msgid "Terminate sessions (%d)"
-msgstr ""
+msgstr "Finalitza les sessions (%d)"
 
 #: dynamicKeys.js:135
 msgid "Reopen session for test taker: %s"
-msgstr ""
+msgstr "Reobre la sessió per a l’examinat: %s"
 
 #: dynamicKeys.js:136
 msgid "Reopen sessions (%d)"
-msgstr ""
+msgstr "Reobre les sessions (%d)"
 
 #: dynamicKeys.js:137
 msgid "Extend time for test taker: %s"
-msgstr ""
+msgstr "Amplia el temps per a l’examinat: %s"
 
 #: dynamicKeys.js:138
 msgid "Extend time for test takers (%d)"
-msgstr ""
+msgstr "Amplia el temps per als examinats (%d)"
 
 #: dynamicKeys.js:141
 msgid "Reset session for test taker: %s"
@@ -1548,19 +1548,19 @@ msgstr "Restablir sessions (%d)"
 
 #: dynamicKeys.js:146
 msgid "Pause test"
-msgstr ""
+msgstr "Pausar prova"
 
 #: dynamicKeys.js:147
 msgid "Pause tests"
-msgstr ""
+msgstr "Pausar proves"
 
 #: dynamicKeys.js:148
 msgid "Resume test"
-msgstr ""
+msgstr "Reprén la prova"
 
 #: dynamicKeys.js:149
 msgid "Resume tests"
-msgstr ""
+msgstr "Reprén les proves"
 
 #: dynamicKeys.js:161
 msgid "Awaiting authorization"
@@ -1592,9 +1592,11 @@ msgstr "Desconegut"
 
 #: dynamicKeys.js:180
 msgid "All"
-msgstr ""
+msgstr "Tot"
 
 #: dynamicKeys.js:181
 msgid "selected"
-msgstr ""
+msgstr "seleccionat"
 
+msgid "Battery / Delivery"
+msgstr "Bateria / Lliurament"

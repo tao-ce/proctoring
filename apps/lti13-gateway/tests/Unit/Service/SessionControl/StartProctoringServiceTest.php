@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021 (original work) Open Assessment Technologies SA ;
+// Copyright (C) 2021-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -213,7 +213,7 @@ class StartProctoringServiceTest extends TestCase
         $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
         $assessmentFromMessage = $this->createMock(AcsPayload::class);
         $assessmentFromMessage
-            ->expects(self::exactly(2))
+            ->expects(self::once())
             ->method('getId')
             ->willReturn(self::EXPECTED_ASSESSMENT_ID);
         $assessmentFromMessage
@@ -258,7 +258,7 @@ class StartProctoringServiceTest extends TestCase
         $this->assessmentAwaitingAuthorizationResponseFactoryMock
             ->expects(self::once())
             ->method('create')
-            ->with(self::EXPECTED_ASSESSMENT_ID, null)
+            ->with($assessmentFromMessage, null)
             ->willReturn($this->createMock(RedirectResponse::class));
 
         $response = $this->subject->start($ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
@@ -279,10 +279,6 @@ class StartProctoringServiceTest extends TestCase
             ->method('isAuthorized');
 
         $storedAssessment = $this->createMock(AcsPayload::class);
-        $storedAssessment
-            ->expects(self::exactly(1))
-            ->method('getId')
-            ->willReturn(self::EXPECTED_ASSESSMENT_ID);
         $storedAssessment
             ->expects(self::once())
             ->method('isAuthorized')
@@ -329,7 +325,7 @@ class StartProctoringServiceTest extends TestCase
         $this->assessmentAwaitingAuthorizationResponseFactoryMock
             ->expects(self::once())
             ->method('create')
-            ->with(self::EXPECTED_ASSESSMENT_ID, null)
+            ->with($storedAssessment, null)
             ->willReturn($this->createMock(RedirectResponse::class));
 
         $response = $this->subject->start($ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
@@ -428,7 +424,7 @@ class StartProctoringServiceTest extends TestCase
 
         $assessmentFromMessage = $this->createMock(AcsPayload::class);
         $assessmentFromMessage
-            ->expects(self::exactly(2))
+            ->expects(self::once())
             ->method('getId')
             ->willReturn(self::EXPECTED_ASSESSMENT_ID);
         $assessmentFromMessage
@@ -473,7 +469,7 @@ class StartProctoringServiceTest extends TestCase
         $this->assessmentAwaitingAuthorizationResponseFactoryMock
             ->expects(self::once())
             ->method('create')
-            ->with(self::EXPECTED_ASSESSMENT_ID, null)
+            ->with($assessmentFromMessage, null)
             ->willReturn($this->createMock(RedirectResponse::class));
 
         $response = $this->subject->start($ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
@@ -496,7 +492,7 @@ class StartProctoringServiceTest extends TestCase
 
         $assessmentFromMessage = $this->createMock(AcsPayload::class);
         $assessmentFromMessage
-            ->expects(self::exactly(2))
+            ->expects(self::once())
             ->method('getId')
             ->willReturn(self::EXPECTED_ASSESSMENT_ID);
         $assessmentFromMessage
@@ -541,11 +537,25 @@ class StartProctoringServiceTest extends TestCase
         $this->assessmentAwaitingAuthorizationResponseFactoryMock
             ->expects(self::once())
             ->method('create')
-            ->with(self::EXPECTED_ASSESSMENT_ID, self::EXPECTED_LOCALE)
+            ->with($assessmentFromMessage, self::EXPECTED_LOCALE)
             ->willReturn($this->createMock(RedirectResponse::class));
 
         $response = $this->subject->start($ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
 
         self::assertInstanceOf(RedirectResponse::class, $response);
+    }
+
+    private function createAssessment(): AcsPayload
+    {
+        return new AcsPayload(
+            self::EXPECTED_ASSESSMENT_ID,
+            '',
+            '',
+            '',
+            '',
+            1,
+            '',
+            '',
+        );
     }
 }

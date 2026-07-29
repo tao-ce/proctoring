@@ -72,7 +72,8 @@ class LtiLaunchActionTest extends WebTestCase
         $this->assertEquals(Response::HTTP_FOUND, $response->getStatusCode());
 
         $this->assertNotEmpty($response->headers->get('x-oat-with-auth-details'));
-        $this->assertEquals($response->headers->get('location'), 'http://proctoring-fe.docker.local?tenantId=tenantId&context=testContext');
+        $frontendUrl = $this->getContainer()->get(ParameterBagInterface::class)->get('proctoring.frontend.url');
+        $this->assertEquals($response->headers->get('location'), sprintf('%s?tenantId=%s&context=%s', $frontendUrl, 'tenantId', 'testContext'));
     }
 
     public function testInvalidContextClaim(): void
@@ -161,7 +162,8 @@ class LtiLaunchActionTest extends WebTestCase
         $this->assertEquals(Response::HTTP_FOUND, $response->getStatusCode());
 
         $this->assertNotEmpty($response->headers->get('x-oat-with-auth-details'));
-        $this->assertEquals($response->headers->get('location'), 'http://proctoring-fe.docker.local?tenantId=tenantId&context=testContext');
+        $frontendUrl = $this->getContainer()->get(ParameterBagInterface::class)->get('proctoring.frontend.url');
+        $this->assertEquals($response->headers->get('location'), sprintf('%s?tenantId=%s&context=%s', $frontendUrl, 'tenantId', 'testContext'));
     }
 
     /**

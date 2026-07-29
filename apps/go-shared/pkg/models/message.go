@@ -5,6 +5,7 @@
 package models
 
 type Message struct {
+	Attributes           map[string]string      `json:"-"`
 	ID                   string                 `json:"id"`
 	ContextID            string                 `json:"contextId"`
 	TenantID             string                 `json:"tenantId"`

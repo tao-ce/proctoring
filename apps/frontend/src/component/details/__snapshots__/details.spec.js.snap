@@ -206,6 +206,8 @@ exports[`Details component Finished tab 1`] = `
                   </p>
                    
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -463,6 +465,8 @@ exports[`Details component InProgress tab no timers 1`] = `
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -654,6 +658,8 @@ exports[`Details component InProgress tab with IP address extraColumn and with l
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -832,6 +838,8 @@ exports[`Details component InProgress tab with no actions 1`] = `
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -1161,6 +1169,8 @@ exports[`Details component InProgress tab with no current timers and no extra-ti
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -1492,6 +1502,8 @@ exports[`Details component InProgress tab with timers and extra-time removed 1`]
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -1823,6 +1835,8 @@ exports[`Details component InProgress tab with timers and extra-time timed-out 1
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -2176,6 +2190,8 @@ exports[`Details component InProgress tab with timers and with extra-time 1`] = 
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -2410,6 +2426,8 @@ exports[`Details component Paused tab no timers 1`] = `
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -2716,6 +2734,8 @@ exports[`Details component Paused tab with timers and extra-time 1`] = `
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>
@@ -3000,6 +3020,8 @@ exports[`Details component Paused tab with timers and no extra-time 1`] = `
                     part 1 - 1/7
                   </p>
                 </div>
+                 
+                
               </div>
             </div>
           </div>

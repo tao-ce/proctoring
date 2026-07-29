@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA
+// Copyright (C) 2023-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -30,6 +30,7 @@
 
 /**
  * @typedef {Object} Interaction - Data representing current state of a test-taker session
+ * @property {?String} resourceLinkId – Original assessment resource link identifier
  * @property {DeliveryExecution} deliveryExecution
  * @property {Number} answered - number of questions user has answered
  * @property {Number} flagged - number of questions user has flagged (bookmarked)
@@ -57,6 +58,7 @@
 
 /**
  * @typedef {Object} ACSInteraction - Data in message sent between Proctoring & Delivery engines
+ * @property {String} resource_link_id - Original assessment resource link identifier
  * @property {String} delivery_execution_id
  * @property {String} userName
  * @property {String} sub - user's 'sub' claim (LTI)

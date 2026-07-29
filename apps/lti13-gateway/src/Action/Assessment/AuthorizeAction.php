@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA;
+// Copyright (C) 2023-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -9,7 +9,10 @@ declare(strict_types=1);
 
 namespace App\Action\Assessment;
 
+use App\Event\ProctorActionEvent;
+use App\Messenger\Message\ActivityLogMessage;
 use App\Model\ProctorActionMetadata;
+use App\Service\ActivityLog\ActivityLogPublisher;
 use App\Service\SessionControl\Assessment\Contract\AuthorizeAssessmentServiceInterface;
 use OAT\Library\Lti1p3Core\Message\Payload\LtiMessagePayloadInterface;
 use Symfony\Component\HttpFoundation\Exception\BadRequestException;
@@ -22,6 +25,7 @@ class AuthorizeAction
 
     public function __construct(
         private readonly AuthorizeAssessmentServiceInterface $authorizeAssessmentService,
+        private readonly ActivityLogPublisher $activityLogPublisher,
     ) {
     }
 
@@ -33,6 +37,22 @@ class AuthorizeAction
             ?? throw new BadRequestException('Assessment identifiers for authorization not provided');
         $notFound = $this->authorizeAssessmentService->authorizeBulk($assessmentIds, $metadata);
 
+        // Publish failure activity logs for not-found assessments (success cases are logged via event subscriber)
+        foreach ($notFound as $id) {
+            $this->activityLogPublisher->publishProctoringSession(
+                userId: $metadata->getProctorId(),
+                userName: $metadata->getProctorName(),
+                action: ProctorActionEvent::ACTION_AUTHORIZE,
+                entityId: $id,
+                success: false,
+                errorDetails: 'authorization.assessment_not_found',
+                data: json_encode([
+                    'ip' => $metadata->getIp(),
+                    'userAgent' => $metadata->getUserAgent(),
+                ]),
+            );
+        }
+
         return new JsonResponse(['success' => true, 'notFound' => $notFound]);
     }
 
@@ -41,9 +61,12 @@ class AuthorizeAction
         $metadata = new ProctorActionMetadata();
 
         $userIdentity = $ltiMessagePayload->getUserIdentity();
-        if ($userIdentity) {
-            $metadata->setProctorName($userIdentity->getGivenName() ?? '');
+        $proctorName = $userIdentity?->getName();
+        if (empty($proctorName)) {
+            $proctorName = $ltiMessagePayload->getClaim('user', [])['name'] ?? '';
         }
+
+        $metadata->setProctorName($proctorName);
 
         // `sub` claim is an empty string in the UserIdentity for some reason, so we need to get it from the ltiClaims
         $ltiClaims = $ltiMessagePayload->getClaim('ltiClaims');

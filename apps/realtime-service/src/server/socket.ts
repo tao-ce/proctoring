@@ -1,8 +1,10 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2022-2025 (original work) Open Assessment Technologies SA ;
+// Copyright (C) 2022-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
+import { context, trace, SpanStatusCode } from '@opentelemetry/api';
+const tracer = trace.getTracer('socket.io-session');
 import { log } from '../service/logger.service';
 import { Jwt, ProctoringSocket } from '../models/realtime-model';
 import { Server } from 'http';
@@ -12,6 +14,8 @@ import { ConfigurationRealtimeService } from '../models/configuration.model';
 import { ConfigService, HttpClientService, InteractionStateService, TimerService } from '../service';
 import { debounce, interval } from 'rxjs';
 import { decode, verify } from 'jsonwebtoken';
+
+export const activeSessions = new Set<ProctoringSocket>();
 
 export function createSocketServer(
     socketApp: Express,
@@ -52,8 +56,9 @@ export function createSocketServer(
                 }
             });
         } else {
-            log.error('Authentication error');
-            next(new Error('Authentication error'));
+            const err = new Error('Authentication error');
+            log.error(err);
+            next(err);
         }
     });
 
@@ -69,32 +74,54 @@ export function createSocketServer(
             contextIds = (decodedToken as any)['https://purl.imsglobal.org/spec/lti/claim/custom'][
                 'groups.allContexts'
             ];
-            contextIds = contextIds?.map((context: any) => context.id);
+            contextIds = contextIds?.map((ctx: any) => ctx.id);
         } else if (contextId) {
             contextIds.push(contextId);
         }
 
-        socket.on('disconnect', () => {
-            log.info(`${socket.id} user disconnected`);
-            interactionStateService.destructor({ contextIds, tenantId });
-            log.info('proctoring session has been stopped contextIds[%o] and tenantId[%s]', contextIds, tenantId);
+        const root = tracer.startSpan('TAO Proctoring Live Monitoring Session', {
+            attributes: {
+                'socket.io.id': socket.id,
+                'socket.io.namespace': socket.nsp.name,
+                contextIds
+            },
         });
+        const ctx = trace.setSpan(context.active(), root);
+        activeSessions.add(socket);
 
-        log.info(`establishing connection for contexts[${contextIds}] and tenantId[${tenantId}]`);
+        context.with(ctx, () => {
+            socket.on('disconnect', reason => {
+                context.with(ctx, () => {
+                    try {
+                        log.info(`${socket.id} user disconnected`);
+                        interactionStateService.destructor({ contextIds, tenantId });
+                        log.info('proctoring session has been stopped contextIds[%o] and tenantId[%s]', contextIds, tenantId);
+                    } finally {
+                        root.setAttribute('socket.io.disconnect.reason', reason);
+                        activeSessions.delete(socket);
+                        root.end();
+                    }
+                });
+            });
+            socket.on('error', (err) => {
+                root.recordException(err);
+                root.setStatus({ code: SpanStatusCode.ERROR });
+            });
 
-        if (tenantId && contextIds?.length > 0) {
-            try {
+            log.info(`establishing connection for contexts[${contextIds}] and tenantId[${tenantId}]`);
+            if (tenantId && contextIds?.length > 0) {
                 interactionStateService
                     .getState({ contextIds, tenantId, isFilterByUserId })
                     .then(observable =>
                         observable
                             ?.pipe(debounce(() => interval(1000)))
                             .subscribe(list => socket.emit('status-updates', Array.from(list.values())))
-                    );
-            } catch (e) {
-                log.error(`Unexpected error: ${(<Error>e).message}`);
+                    )
+                    .catch(e => {
+                        log.error(`Unexpected error: ${(<Error>e).message}`);
+                    });
             }
-        }
+        });
     });
 
     socketServer.listen(config.SOCKET_PORT, () => {

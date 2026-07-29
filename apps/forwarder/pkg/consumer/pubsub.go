@@ -7,12 +7,12 @@ package consumer
 import (
 	"context"
 
-	"cloud.google.com/go/pubsub"
+	"cloud.google.com/go/pubsub/v2"
 )
 
 type Client struct {
 	c   *pubsub.Client
-	sub *pubsub.Subscription
+	sub *pubsub.Subscriber
 }
 
 func NewClient(ctx context.Context, projectID, subscriptionID string) (*Client, error) {
@@ -23,7 +23,7 @@ func NewClient(ctx context.Context, projectID, subscriptionID string) (*Client, 
 
 	return &Client{
 		c:   c,
-		sub: c.Subscription(subscriptionID),
+		sub: c.Subscriber(subscriptionID),
 	}, nil
 }
 

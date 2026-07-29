@@ -10,13 +10,12 @@ declare(strict_types=1);
 namespace App\Tests\Unit\Action;
 
 use App\Action\LtiLaunchAction;
+use App\FeatureFlag\AuthModeResolverService;
 use OAT\Bundle\EnvironmentManagementClientBundle\Http\ResponseHelper;
 use OAT\Library\EnvironmentManagementClient\Http\AuthorizationDetailsMarkerInterface;
-use OAT\Library\EnvironmentManagementClient\Repository\ConfigurationRepositoryInterface;
 use OAT\Library\Lti1p3Core\Message\Payload\Claim\ContextClaim;
 use OAT\Library\Lti1p3Core\Message\Payload\LtiMessagePayloadInterface;
 use OAT\Library\Lti1p3Core\Message\Payload\MessagePayloadInterface;
-use OAT\Library\Lti1p3Core\Registration\RegistrationRepositoryInterface;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\ResponseInterface;
 use Symfony\Bridge\PsrHttpMessage\HttpFoundationFactoryInterface;
@@ -74,8 +73,6 @@ class LtiLaunchActionTest extends TestCase
             ->willReturnOnConsecutiveCalls('aud', 'iss');
 
         $parameterBagMock = $this->createMock(ParameterBagInterface::class);
-        $registrationRepositoryMock = $this->createMock(RegistrationRepositoryInterface::class);
-        $configurationRepositoryMock = $this->createMock(ConfigurationRepositoryInterface::class);
 
         $responseHelper = new ResponseHelper(
             $this->messageFactoryMock,
@@ -86,8 +83,7 @@ class LtiLaunchActionTest extends TestCase
         $request = new Request();
         $subject = new LtiLaunchAction(
             $parameterBagMock,
-            $registrationRepositoryMock,
-            $configurationRepositoryMock,
+            $this->createMock(AuthModeResolverService::class),
             $responseHelper,
         );
         $subject->__invoke($request, $ltiMessagePayloadMock, 'tenantId');

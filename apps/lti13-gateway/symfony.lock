@@ -1,10 +1,4 @@
 {
-    "amphp/amp": {
-        "version": "v2.6.2"
-    },
-    "amphp/byte-stream": {
-        "version": "v1.8.1"
-    },
     "codercat/jwk-to-pem": {
         "version": "1.0"
     },
@@ -20,26 +14,8 @@
     "defuse/php-encryption": {
         "version": "v2.3.1"
     },
-    "dnoegel/php-xdg-base-dir": {
-        "version": "v0.1.1"
-    },
-    "doctrine/deprecations": {
-        "version": "1.1",
-        "recipe": {
-            "repo": "github.com/symfony/recipes",
-            "branch": "main",
-            "version": "1.0",
-            "ref": "87424683adc81d7dc305eefec1fced883084aab9"
-        }
-    },
     "doctrine/instantiator": {
         "version": "1.4.0"
-    },
-    "escapestudios/symfony2-coding-standard": {
-        "version": "3.x-dev"
-    },
-    "felixfbecker/language-server-protocol": {
-        "version": "1.5.1"
     },
     "friendsofphp/php-cs-fixer": {
         "version": "3.80",
@@ -104,9 +80,6 @@
     "nesbot/carbon": {
         "version": "2.57.0"
     },
-    "netresearch/jsonmapper": {
-        "version": "v4.0.0"
-    },
     "nikic/php-parser": {
         "version": "v4.13.2"
     },
@@ -127,6 +100,9 @@
     },
     "oat-sa/bundle-document-manager": {
         "version": "0.7.0"
+    },
+    "oat-sa/bundle-elasticsearch-document-manager": {
+        "version": "0.5.4"
     },
     "oat-sa/bundle-em-client": {
         "version": "dev-develop"
@@ -177,17 +153,20 @@
     "phar-io/version": {
         "version": "3.2.1"
     },
+    "php-http/discovery": {
+        "version": "1.20",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "1.18",
+            "ref": "f45b5dd173a27873ab19f5e3180b2f661c21de02"
+        },
+        "files": [
+            "config/packages/http_discovery.yaml"
+        ]
+    },
     "php-http/message-factory": {
         "version": "v1.0.2"
-    },
-    "phpdocumentor/reflection-common": {
-        "version": "2.2.0"
-    },
-    "phpdocumentor/reflection-docblock": {
-        "version": "5.3.0"
-    },
-    "phpdocumentor/type-resolver": {
-        "version": "1.6.0"
     },
     "phpseclib/phpseclib": {
         "version": "2.0.36"
@@ -235,12 +214,6 @@
             "phpunit.xml.dist",
             "tests/bootstrap.php"
         ]
-    },
-    "psalm/plugin-phpunit": {
-        "version": "0.15.2"
-    },
-    "psalm/plugin-symfony": {
-        "version": "v2.5.1"
     },
     "psr/cache": {
         "version": "2.0.0"
@@ -592,12 +565,6 @@
     },
     "theseer/tokenizer": {
         "version": "1.2.1"
-    },
-    "vimeo/psalm": {
-        "version": "4.21.0"
-    },
-    "webmozart/assert": {
-        "version": "1.10.0"
     },
     "webmozart/path-util": {
         "version": "2.3.0"

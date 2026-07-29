@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-09-30 04:49\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -680,19 +680,19 @@ msgstr "%d hours"
 
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:41
 msgid "1 minute"
-msgstr "1 minute"
+msgstr "1 分"
 
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:41
 msgid "%d minutes"
-msgstr "%d minutes"
+msgstr "%d 分"
 
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:44
 msgid "%d second"
-msgstr "%d second"
+msgstr "%d 秒"
 
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:44
 msgid "%d seconds"
-msgstr "%d seconds"
+msgstr "%d 秒"
 
 #: ../../node_modules/@oat-sa-private/ui-core/time/duration.js:62
 msgid "%dd"
@@ -710,11 +710,11 @@ msgstr "%dmin"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "詳細については、こちらをご覧ください。"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "と"
 
@@ -846,19 +846,19 @@ msgstr "回答状況"
 msgid "Position"
 msgstr "現在位置"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Proctoring画面"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Proctoring Table"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "セッションを開始していない他のユーザーがいる可能性があります。表示するには、以下を参照してください。"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "セッション概要ページ"
 
@@ -893,11 +893,11 @@ msgstr "完了"
 msgid "Not started"
 msgstr "開始前"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "承認"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "再開"
 
@@ -907,7 +907,7 @@ msgstr "受験環境"
 
 #: ../component/report/dropdownOptions.js:7
 msgid "Proctor/Staff"
-msgstr "試検監督／スタッフ"
+msgstr "試験監督／スタッフ"
 
 #: ../component/report/dropdownOptions.js:8
 msgid "Technical"
@@ -1241,7 +1241,7 @@ msgstr "受験者の報告"
 
 #: ../store/acs.js:171
 msgid "Report for test taker"
-msgstr "受験者のレポート"
+msgstr "受験者向けレポート"
 
 #: ../store/acs.js:178
 msgid "Terminating tests"
@@ -1575,7 +1575,7 @@ msgstr "対話中"
 
 #: dynamicKeys.js:165
 msgid "Terminated by proctor"
-msgstr "試検監督者による強制終了"
+msgstr "試験監督者による強制終了"
 
 #: dynamicKeys.js:166
 msgid "Examinee submission"
@@ -1597,3 +1597,5 @@ msgstr "すべて"
 msgid "selected"
 msgstr "選択済み"
 
+msgid "Battery / Delivery"
+msgstr "バッテリー / デリバリ"

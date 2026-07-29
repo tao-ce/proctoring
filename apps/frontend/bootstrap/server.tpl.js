@@ -11,8 +11,8 @@ const app = http.createServer((req, res) => {
 
 app.listen(process.env.PORT || 3000);
 
-process.on('SIGINT', app.close);
-process.on('SIGTERM', app.close);
+process.on('SIGINT', () => app.close());
+process.on('SIGTERM', () => app.close());
 
 module.exports = {
     app

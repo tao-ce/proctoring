@@ -32,8 +32,11 @@ __.setP11nRulesLoader(requestedLocale =>
 );
 Promise.resolve()
     .then(async () => {
-        await refreshAccessToken();
-        // the routes like /error are not always supposed to contain the token, as they can be formed by backend
+        try {
+            await refreshAccessToken();
+        } catch {
+            // the routes like /error are not always supposed to contain the token, as they can be formed by backend
+        }
         if (get(accessTokenStore)) {
             const jwtToken = get(decodedAccessTokenStore);
             const code =

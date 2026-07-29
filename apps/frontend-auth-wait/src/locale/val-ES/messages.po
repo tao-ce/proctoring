@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
 "POT-Creation-Date: 2025-05-19 12:57\n"
-"PO-Revision-Date: 2025-05-19 14:12\n"
+"PO-Revision-Date: 2025-12-17 10:05\n"
 "Last-Translator: \n"
 "Language-Team: Valencian\n"
 "Language: val\n"
@@ -23,76 +23,76 @@ msgstr ""
 
 #: ../component/ErrorPage.svelte:102
 msgid "Reload the page"
-msgstr ""
+msgstr "Recarrega la pàgina"
 
 #: ../component/Wait.svelte:53
 msgid "Your test is ready"
-msgstr ""
+msgstr "La teua prova està llesta"
 
 #: ../component/Wait.svelte:57
 msgid "Start test"
-msgstr ""
+msgstr "Comença la prova"
 
 #: ../component/Wait.svelte:66
 msgid "Please wait"
-msgstr ""
+msgstr "Espereu, per favor"
 
 #: ../component/Wait.svelte:67
 msgid "Authorization in progress..."
-msgstr ""
+msgstr "Autorització en curs..."
 
 #: ../core/errorMessage.js:28
 msgid "Timeout"
-msgstr ""
+msgstr "Temps exhaurit"
 
 #: ../core/errorMessage.js:31
 msgid "This page cannot be reached."
-msgstr ""
+msgstr "No es pot accedir a aquesta pàgina."
 
 #: ../core/errorMessage.js:34
 #: ../core/errorMessage.js:43
 #: ../core/errorMessage.js:76
 msgid "Please reload the page or contact your administrator."
-msgstr ""
+msgstr "Per favor, torneu a carregar la pàgina o contacteu amb l’administrador."
 
 #: ../core/errorMessage.js:40
 msgid "No connection to the service."
-msgstr ""
+msgstr "Sense connexió amb el servei."
 
 #: ../core/errorMessage.js:49
 msgid "No internet connection."
-msgstr ""
+msgstr "Sense connexió a Internet."
 
 #: ../core/errorMessage.js:52
 msgid "Please check your internet connection or contact your test administrator."
-msgstr ""
+msgstr "Comproveu la vostra connexió a Internet o contacteu amb l’administrador de la prova."
 
 #: ../core/errorMessage.js:58
 msgid "Service busy."
-msgstr ""
+msgstr "Servei ocupat."
 
 #: ../core/errorMessage.js:61
 msgid "The service is temporarily unavailable due to high traffic load."
-msgstr ""
+msgstr "Servici no disponible temporalment a causa de l'alta càrrega de trànsit."
 
 #: ../core/errorMessage.js:64
 msgid "Please wait for a few minutes and try again."
-msgstr ""
+msgstr "Espera uns minuts, i torna a intentar-ho."
 
 #: ../core/errorMessage.js:70
 #: ../core/errorMessage.js:82
 msgid "Unexpected error."
-msgstr ""
+msgstr "Error inesperat."
 
 #: ../core/errorMessage.js:73
 msgid "Sorry, an unexpected error happened."
-msgstr ""
+msgstr "Ho sentim, s'ha produït un error inesperat."
 
 #: ../core/errorMessage.js:85
 msgid "The system identified multiple active sessions."
-msgstr ""
+msgstr "El sistema ha identificat diverses sessions actives."
 
 #: ../core/errorMessage.js:88
 msgid "In order to continue where you left off, please click on the Reload button."
-msgstr ""
+msgstr "Per continuar des d’on ho vau deixar, per favor, feu clic al botó de Recarregar."
 

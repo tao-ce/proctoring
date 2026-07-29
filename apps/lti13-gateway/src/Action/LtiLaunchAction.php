@@ -11,26 +11,24 @@ namespace App\Action;
 
 use App\Exception\InvalidContextIdException;
 use App\Exception\InvalidCustomClaimException;
+use App\FeatureFlag\AuthModeResolverService;
 use OAT\Bundle\EnvironmentManagementClientBundle\Http\ResponseHelper;
-use OAT\Library\EnvironmentManagementClient\Repository\ConfigurationRepositoryInterface;
 use OAT\Library\Lti1p3Core\Exception\LtiException;
 use OAT\Library\Lti1p3Core\Message\Payload\LtiMessagePayloadInterface;
 use OAT\Library\Lti1p3Core\Message\Payload\MessagePayloadInterface;
-use OAT\Library\Lti1p3Core\Registration\RegistrationRepositoryInterface;
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 
-class LtiLaunchAction
+readonly class LtiLaunchAction
 {
     use LtiActionTrait;
 
     public function __construct(
-        private readonly ParameterBagInterface $parameterBag,
-        private readonly RegistrationRepositoryInterface $registrationRepository,
-        private readonly ConfigurationRepositoryInterface $configurationRepository,
-        private readonly ResponseHelper $responseHelper,
+        private ParameterBagInterface $parameterBag,
+        private AuthModeResolverService $authModeResolverService,
+        private ResponseHelper $responseHelper,
     ) {
     }
 
@@ -73,6 +71,7 @@ class LtiLaunchAction
             null,
             $cookieDomain,
             $request->request->get('id_token'),
+            $this->authModeResolverService->resolve($tenantId),
         );
 
         $redirectResponse->headers->add(

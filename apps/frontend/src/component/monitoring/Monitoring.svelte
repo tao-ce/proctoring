@@ -57,7 +57,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
     let acsEnabled = false;
 
-    let rows = {
+    const rows = {
         notStarted: [],
         awaitingAuthorization: [],
         inProgress: [],
@@ -165,43 +165,48 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
     });
 
     /** @type {Types.Interaction[]} */
-    $: filteredInteractions = $interactions.reduce(
-        (accumulator, currentInteraction) => {
-            const status = currentInteraction?.deliveryExecution?.status;
-            let category;
+    $: filteredInteractions = joinSequenceBatteries(
+        $interactions.reduce(
+            (accumulator, currentInteraction) => {
+                const status = currentInteraction?.deliveryExecution?.status;
+                let category;
 
-            if (!status || [deliveryExecutionStatuses.initial, deliveryExecutionStatuses.authorized].includes(status)) {
-                category = 'awaitingAuthorization';
-            } else if (
-                status === deliveryExecutionStatuses.interacting ||
-                status === deliveryExecutionStatuses.deleted
-            ) {
-                category = 'inProgress';
-            } else if (status === deliveryExecutionStatuses.suspended) {
-                category = 'paused';
-            } else if ([deliveryExecutionStatuses.terminated, deliveryExecutionStatuses.closed].includes(status)) {
-                category = 'finished';
-            }
-
-            if (category) {
-                accumulator[category].push(currentInteraction);
-
-                // Handle battery ID for non-finished statuses
-                if (category !== 'finished' && currentInteraction.battery?.id) {
-                    accumulator.batteries.push(`${currentInteraction.battery.id}${currentInteraction.user.id}`);
+                if (
+                    !status ||
+                    [deliveryExecutionStatuses.initial, deliveryExecutionStatuses.authorized].includes(status)
+                ) {
+                    category = 'awaitingAuthorization';
+                } else if (
+                    status === deliveryExecutionStatuses.interacting ||
+                    status === deliveryExecutionStatuses.deleted
+                ) {
+                    category = 'inProgress';
+                } else if (status === deliveryExecutionStatuses.suspended) {
+                    category = 'paused';
+                } else if ([deliveryExecutionStatuses.terminated, deliveryExecutionStatuses.closed].includes(status)) {
+                    category = 'finished';
                 }
-            }
 
-            return accumulator;
-        },
-        {
-            notStarted: [],
-            awaitingAuthorization: [],
-            inProgress: [],
-            paused: [],
-            finished: [],
-            batteries: []
-        }
+                if (category) {
+                    accumulator[category].push(currentInteraction);
+
+                    // Handle battery ID for non-finished statuses
+                    if (category !== 'finished' && currentInteraction.battery?.id) {
+                        accumulator.batteries.push(`${currentInteraction.battery.id}${currentInteraction.user.id}`);
+                    }
+                }
+
+                return accumulator;
+            },
+            {
+                notStarted: [],
+                awaitingAuthorization: [],
+                inProgress: [],
+                paused: [],
+                finished: [],
+                batteries: []
+            }
+        )
     );
 
     $: uiControl = {
@@ -530,8 +535,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         const group = contextId && groups?.filter(ctx => ctx.key === contextId);
         const groupLabel = group && group[0]?.label;
 
-        const contextTitle = groupLabel || $decodedAccessToken[ltiClaims.context].label || '';
-        title = contextTitle;
+        title = groupLabel || $decodedAccessToken[ltiClaims.context].label || '';
     }
 
     /**
@@ -699,7 +703,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
                 key: tabKeys.finished,
                 label: `${__('Finished')} (${interactionsError ? '-' : rowsCounter.finished})`
             }
-        ].filter(tab => !hideTabs.includes(tabKeysEnableToHide[tab.key]));
+        ];
 
         if (launchedFromPortal()) {
             tabs.unshift({
@@ -707,6 +711,8 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
                 label: `${__('Not started')}`
             });
         }
+
+        tabs = tabs.filter(tab => !hideTabs.includes(tabKeysEnableToHide[tab.key]));
     }
 
     /**
@@ -912,10 +918,6 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
             }
         ]);
 
-        const filteredCurrentInteractions = joinSequenceBatteries(
-            currentInteractions.finished,
-            currentInteractions.batteries
-        );
         const getFinishedInteractionTitle = interaction => {
             const batteryName = interaction.battery?.name;
             const interactionTitle = interaction.title;
@@ -925,7 +927,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
                 return interactionTitle || '';
             }
         };
-        rows.finished = filteredCurrentInteractions.map(interaction => [
+        rows.finished = currentInteractions.finished.map(interaction => [
             {
                 checked: (function () {
                     if (disableCheckbox) {
@@ -1006,12 +1008,9 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
      * Reset rows to original (empty state)
      */
     function resetRows() {
-        rows = {
-            awaitingAuthorization: [],
-            inProgress: [],
-            paused: [],
-            finished: []
-        };
+        for (const tab in rows) {
+            rows[tab] = [];
+        }
     }
 
     /**
@@ -1086,32 +1085,68 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         );
     }
 
-    function joinSequenceBatteries(finishedInteractions, batteries) {
-        const interactionsFilterByBattery = finishedInteractions.reduce((accumulator, currentInteraction) => {
+    function toTimestampMs(timestamp) {
+        if (timestamp === null || typeof timestamp === 'undefined') {
+            return Number.NaN;
+        }
+        if (typeof timestamp === 'number') {
+            return timestamp;
+        }
+        if (typeof timestamp === 'string') {
+            const trimmed = timestamp.trim();
+            if (!trimmed) {
+                return Number.NaN;
+            }
+            const hasTimezone = /[zZ]|[+-]\d{2}:?\d{2}$/.test(trimmed);
+            const normalized = hasTimezone ? trimmed : `${trimmed}Z`;
+            const ms = Date.parse(normalized);
+            return Number.isNaN(ms) ? Number.NaN : ms;
+        }
+        const ms = Date.parse(timestamp);
+        return Number.isNaN(ms) ? Number.NaN : ms;
+    }
+
+    function joinSequenceBatteries(currentInteractions) {
+        const { finished, batteries } = currentInteractions;
+
+        const interactionsFilterByBattery = finished.reduce((accumulator, currentInteraction) => {
             if (currentInteraction.battery?.id) {
                 // if there is battery session still pending, hide battery on Finished tab
                 if (batteries.includes(`${currentInteraction.battery?.id}${currentInteraction.user?.id}`)) {
                     return accumulator;
                 }
+
+                const currentInteractionStartTs = toTimestampMs(currentInteraction?.deliveryExecution?.startTs);
+                const currentInteractionEndTs = toTimestampMs(currentInteraction?.deliveryExecution?.endTs);
+                const batteryInteractionStartTs = toTimestampMs(
+                    accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`]?.deliveryExecution
+                        ?.startTs
+                );
+                const batteryInteractionEndTs = toTimestampMs(
+                    accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`]?.deliveryExecution
+                        ?.endTs
+                );
+
                 if (accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`]) {
                     // update sessions Time spend on battery cases
                     if (
-                        currentInteraction.deliveryExecution.startTs <
-                        accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`].deliveryExecution
-                            .startTs
+                        !Number.isNaN(currentInteractionStartTs) &&
+                        (Number.isNaN(batteryInteractionStartTs) ||
+                            currentInteractionStartTs < batteryInteractionStartTs)
                     ) {
                         accumulator[
                             `${currentInteraction.battery.id}${currentInteraction.user.id}`
-                        ].deliveryExecution.startTs = currentInteraction.deliveryExecution.startTs;
+                        ].deliveryExecution.startTs = currentInteraction?.deliveryExecution?.startTs;
                     }
+
                     if (
-                        currentInteraction.deliveryExecution.endTs >
-                        accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`].deliveryExecution
-                            .endTs
+                        !Number.isNaN(currentInteractionEndTs) &&
+                        (Number.isNaN(batteryInteractionEndTs) || currentInteractionEndTs > batteryInteractionEndTs)
                     ) {
-                        accumulator[
-                            `${currentInteraction.battery.id}${currentInteraction.user.id}`
-                        ].deliveryExecution.endTs = currentInteraction.deliveryExecution.endTs;
+                        accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`] = {
+                            ...currentInteraction,
+                            batteryName: currentInteraction.battery.name
+                        };
                     }
                 } else {
                     accumulator[`${currentInteraction.battery.id}${currentInteraction.user.id}`] = {
@@ -1126,12 +1161,12 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         }, []);
 
         if (Object.values(interactionsFilterByBattery).length === 0) {
-            return Object.values(interactionsFilterByBattery);
+            return { ...currentInteractions, finished: interactionsFilterByBattery };
         }
 
         // revert the original array order to keep sorts
         let revertArrayOrder = [];
-        finishedInteractions.forEach(interaction => {
+        finished.forEach(interaction => {
             if (
                 interaction.battery?.id &&
                 interactionsFilterByBattery[`${interaction.battery.id}${interaction.user.id}`]
@@ -1143,7 +1178,8 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
                 delete interactionsFilterByBattery[interaction.deliveryExecution.id];
             }
         });
-        return revertArrayOrder;
+
+        return { ...currentInteractions, finished: revertArrayOrder };
     }
 </script>
 
@@ -1167,11 +1203,6 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         background-color: transparent;
         padding: 0;
         font-size: initial;
-    }
-
-    /* Table header must be hidden - without affecting column widths - while SelectBar is in use */
-    .selectable-datatable-wrapper.selectMode :global(thead) {
-        visibility: collapse;
     }
 
     :global(.rowDisabled) {
@@ -1201,7 +1232,7 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 <div class="wrapper">
     {#if !getHideHeader()}
         <div class="top-area">
-            <header>
+            <header class:visually-hidden={!title}>
                 <h1>
                     <span class="visually-hidden">{__('Proctoring Screen')}</span>
                     <span>{title}</span>
@@ -1224,23 +1255,23 @@ SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
         <div class:top-area-without-dropdown={!groups.length}>
             <h2 id="header-main" class="visually-hidden">{__('Proctoring Table')}</h2>
 
+            <SelectBarContainer
+                bind:this={selectBarContainerInstance}
+                rows={rows[$activeTabStore]}
+                interactions={filteredInteractions[$activeTabStore]}
+                on:updateRows={e => (rows[$activeTabStore] = e.detail.rows)}
+                on:bulkAcs={e => bulkAcs(e.detail)}
+                on:close={() => {
+                    selectMode = false;
+                }}
+                disabled={uiControl.clickableRows === false} />
+
             <TabGroup {tabs} activeTab={$activeTabStore} on:change={onTabChange} />
 
             <div
                 class="selectable-datatable-wrapper {$activeTabStore} notranslate"
                 class:selectMode
                 class:rowDisabled={acsEnabled && !uiControl.clickableRows}>
-                <SelectBarContainer
-                    bind:this={selectBarContainerInstance}
-                    rows={rows[$activeTabStore]}
-                    interactions={filteredInteractions[$activeTabStore]}
-                    on:updateRows={e => (rows[$activeTabStore] = e.detail.rows)}
-                    on:bulkAcs={e => bulkAcs(e.detail)}
-                    on:close={() => {
-                        selectMode = false;
-                    }}
-                    disabled={uiControl.clickableRows === false} />
-
                 {#if $activeTabStore === tabKeys.notStarted && uiControl.displayNotStartedDataTable}
                     {#key rows.notStarted}
                         <p>

@@ -12,6 +12,7 @@ export const tabKeys = Object.freeze({
     finished: 'finished'
 });
 export const tabKeysEnableToHide = Object.freeze({
+    notStarted: 'not-started',
     awaitingAuthorization: 'awaiting-authorization',
     paused: 'paused'
 });
@@ -91,6 +92,7 @@ export const endpoints = Object.freeze({
     tenantConfiguration: '/api/v1/configuration',
     authorize: '/api/v1/assessments/authorize',
     acs: '/api/v1/actions/acs',
+    acsEvents: '/api/v1/acs/:id/log',
     sessions: '/sessions',
     deliveryExecution: '/api/v1/delivery-executions/:id'
 });

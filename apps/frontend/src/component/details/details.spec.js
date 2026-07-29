@@ -13,6 +13,8 @@ import { activeTab } from '@/store/navigation';
 import { tabKeys, deliveryExecutionStatuses } from '@/core/utils/consts';
 import { accessToken as accessTokenStore } from '@/store/accessToken';
 import { getJwtWithActions, getJwtWithClaims } from '@/core/utils/jwt';
+import { acsEventsStore } from '@/store/acsEvents';
+import { configurationStore } from '@/store/tenantConfiguration';
 
 jest.mock('moment', () => {
     const moment = jest.requireActual('moment');
@@ -66,6 +68,19 @@ describe('Details component', () => {
         dateNow = Date.now;
         Date.now = jest.fn(() => new Date('2023-02-22T11:59:20'));
         accessTokenStore.set(jwtWithAllActions);
+        configurationStore.set({
+            acsLogColumns: [
+                { id: 'incidentTime', visible: true },
+                { id: 'action', visible: true },
+                { id: 'actionStatus', visible: true },
+                { id: 'actor', visible: true },
+                { id: 'login', visible: true },
+                { id: 'itemId', visible: true },
+                { id: 'status', visible: true },
+                { id: 'reasonMessage', visible: true }
+            ]
+        });
+        acsEventsStore.reset();
     });
 
     afterEach(() => {
@@ -197,6 +212,39 @@ describe('Details component', () => {
 
             const { container } = render(Details);
             expect(container).toMatchSnapshot();
+        });
+
+        it('renders ACS events table when the store is loaded', async () => {
+            const interaction = getInteraction();
+            interactionsStore.set([interaction]);
+            selectedInteractionsStore.set([interaction]);
+            acsEventsStore.set({
+                items: [
+                    {
+                        incidentTime: 1691059249,
+                        action: 'flag',
+                        actionStatus: 'succeeded',
+                        actor: 'test-taker',
+                        login: 'bob2023-08-02_12-00',
+                        itemId: 'item-1',
+                        status: 'interacting',
+                        reasonMessage: '[Full Screen] Test taker tried to go out from full screen mode.',
+                        reasonCode: 20060
+                    }
+                ],
+                isLoading: false,
+                error: null,
+                hasLoaded: true
+            });
+
+            const { getAllByText, getByText } = render(Details);
+
+            expect(getByText('Time')).toBeInTheDocument();
+            expect(getByText('Action')).toBeInTheDocument();
+            expect(getByText('Item ID')).toBeInTheDocument();
+            expect(getByText('Succeeded')).toBeInTheDocument();
+            expect(getAllByText('In progress')).toHaveLength(2);
+            expect(getByText('[Full Screen] Test taker tried to go out from full screen mode.')).toBeInTheDocument();
         });
     });
 

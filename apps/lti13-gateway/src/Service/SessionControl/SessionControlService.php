@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021 (original work) Open Assessment Technologies SA ;
+// Copyright (C) 2021-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -9,9 +9,11 @@ declare(strict_types=1);
 
 namespace App\Service\SessionControl;
 
-use App\Entity\Acs\AcsPayload;
+use App\Entity\Acs\AcsPayloadInterface;
+use App\Entity\Acs\StaticAcsPayload;
 use App\Factory\Acs\AcsActionStatusValidatorFactoryInterface;
 use App\Factory\Acs\AcsControlFactoryInterface;
+use App\Gateway\DeliverGateway;
 use App\Model\ProctorUser;
 use App\Repository\Contract\AcsReadRepositoryInterface;
 use App\Repository\Exception\AcsRepositoryException;
@@ -31,6 +33,7 @@ readonly class SessionControlService implements SessionControlServiceInterface
         private AcsActionMapperInterface $acsActionMapper,
         private AcsActionStatusValidatorFactoryInterface $acsActionStatusValidatorFactory,
         private LtiProctoringClientInterface $ltiProctoringClient,
+        private DeliverGateway $deliverGateway,
     ) {
     }
 
@@ -56,7 +59,12 @@ readonly class SessionControlService implements SessionControlServiceInterface
             $this->logger->debug(sprintf('Performing ACS action on dxId: %s', $deliveryExecutionId));
 
             try {
-                $acsPayload = $this->find($deliveryExecutionId);
+                $acsPayload = $this->find(
+                    $proctorContextId,
+                    $deliveryExecutionId,
+                    $item['sub'],
+                    $item['resource_link_id'] ?? '',
+                );
                 $this->logger->debug('found ACS payload', [
                     'acsPayload' => $acsPayload,
                     'context' => $acsPayload->getContextId(),
@@ -91,8 +99,7 @@ readonly class SessionControlService implements SessionControlServiceInterface
             }
 
             $acsPayloadContextId = $acsPayload->getContextId();
-            $userId = $acsPayload->getUserId();
-            if ($acsPayloadContextId !== $proctorContextId && (null !== $userId && $userId !== $proctorContextId)) {
+            if ($acsPayloadContextId !== $proctorContextId && $acsPayload->getUserId() !== $proctorContextId) {
                 $this->logger->debug(
                     sprintf('Action declined for dxId %s because of the context mismatch. AcsPayloadContextId: %s - ProctorContextId: %s', $deliveryExecutionId, $acsPayloadContextId, $proctorContextId),
                 );
@@ -114,8 +121,20 @@ readonly class SessionControlService implements SessionControlServiceInterface
     /**
      * @throws AcsPayloadNotFoundException
      */
-    private function find(string $key): AcsPayload
-    {
+    private function find(
+        string $proctorContextId,
+        string $key,
+        string $sub,
+        string $resourceLinkId = '',
+    ): AcsPayloadInterface {
+        if ($resourceLinkId) {
+            return new StaticAcsPayload(
+                $resourceLinkId,
+                $proctorContextId,
+                $sub,
+                $this->deliverGateway->createAcsUrl($key),
+            );
+        }
         try {
             $acsPayload = $this->repository->find($key);
 
@@ -142,7 +161,7 @@ readonly class SessionControlService implements SessionControlServiceInterface
      */
     private function executeAction(
         RegistrationInterface $registration,
-        AcsPayload $acsPayload,
+        AcsPayloadInterface $acsPayload,
         array $data,
     ): array {
         /** @var string $action */

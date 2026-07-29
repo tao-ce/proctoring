@@ -12,20 +12,20 @@ namespace App\Tests\Unit\Service\Configuration;
 use App\Service\Configuration\ConfigurationRetriever;
 use OAT\Library\EnvironmentManagementClient\Model\ConfigurationInterface;
 use OAT\Library\EnvironmentManagementClient\Repository\ConfigurationRepositoryInterface;
+use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 
 class ConfigurationRetrieverTest extends TestCase
 {
-    private ConfigurationRepositoryInterface $configurationRepository;
-    private LoggerInterface $logger;
+    private ConfigurationRepositoryInterface|MockObject $configurationRepository;
     private ConfigurationRetriever $configurationRetriever;
 
     protected function setUp(): void
     {
         $this->configurationRepository = $this->createMock(ConfigurationRepositoryInterface::class);
-        $this->logger = $this->createMock(LoggerInterface::class);
-        $this->configurationRetriever = new ConfigurationRetriever($this->configurationRepository, $this->logger);
+        $logger = $this->createMock(LoggerInterface::class);
+        $this->configurationRetriever = new ConfigurationRetriever($this->configurationRepository, $logger);
     }
 
     public function testGetReturnsArray(): void
@@ -59,24 +59,26 @@ class ConfigurationRetrieverTest extends TestCase
         $this->assertSame([], $result);
     }
 
-    public function testGetAllReturnsArray(): void
+    /**
+     * @dataProvider getAllAcsLogColumnsProvider
+     */
+    public function testGetAllReturnsArray(?array $acsLogColumnsConfig, array $expectedAcsLogColumns): void
     {
         $tenantId = 'tenant1';
 
         $thirdPartyConfig = ['userpilot' => ['key' => 'value']];
         $cookiePolicyConfig = ['privacyPolicyLink' => 'https://example.com/privacy'];
+        $acsLogColumnsRepositoryValue = $acsLogColumnsConfig !== null
+            ? $this->createConfigurationMock($acsLogColumnsConfig)
+            : null;
 
-        $this->configurationRetriever = $this->getMockBuilder(ConfigurationRetriever::class)
-            ->setConstructorArgs([$this->configurationRepository, $this->logger])
-            ->onlyMethods(['get'])
-            ->getMock();
-
-        // Set expectations for both config keys
-        $this->configurationRetriever
-            ->method('get')
+        $this->configurationRepository
+            ->expects($this->exactly(3))
+            ->method('find')
             ->willReturnMap([
-                [$tenantId, 'thirdParty', $thirdPartyConfig],
-                [$tenantId, 'cookiePolicy', $cookiePolicyConfig],
+                [$tenantId, 'thirdParty', $this->createConfigurationMock($thirdPartyConfig)],
+                [$tenantId, 'cookiePolicy', $this->createConfigurationMock($cookiePolicyConfig)],
+                [$tenantId, 'proctoring.acs.logColumns', $acsLogColumnsRepositoryValue],
             ]);
 
         $result = $this->configurationRetriever->getAll($tenantId);
@@ -84,9 +86,32 @@ class ConfigurationRetrieverTest extends TestCase
         $expected = [
             'userpilot' => ['key' => 'value'],
             'cookiePolicy' => ['privacyPolicyLink' => 'https://example.com/privacy'],
+            'acsLogColumns' => $expectedAcsLogColumns,
         ];
 
         $this->assertSame($expected, $result);
+    }
+
+    public static function getAllAcsLogColumnsProvider(): array
+    {
+        $defaultAcsLogColumns = [
+            ['id' => 'incidentTime', 'visible' => true],
+            ['id' => 'action', 'visible' => true],
+            ['id' => 'actionStatus', 'visible' => true],
+            ['id' => 'actor', 'visible' => true],
+            ['id' => 'login', 'visible' => true],
+            ['id' => 'itemId', 'visible' => true],
+            ['id' => 'status', 'visible' =>  true],
+            ['id' => 'reasonMessage', 'visible' => true],
+        ];
+        $customAcsLogColumns = [
+            ['id' => 'customColumn', 'visible' => false],
+        ];
+
+        return [
+            'uses defaults when acs columns config is missing' => [null, $defaultAcsLogColumns],
+            'uses repository value when acs columns config exists' => [$customAcsLogColumns, $customAcsLogColumns],
+        ];
     }
 
     private function createConfigurationMock(array $config): object

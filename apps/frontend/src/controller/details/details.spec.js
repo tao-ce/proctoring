@@ -9,6 +9,30 @@ import {
     selectedInteractions as selectedInteractionsStore
 } from '@/store/interactions';
 import { accessToken as accessTokenStore } from '@/store/accessToken';
+import { acsEventsStore } from '@/store/acsEvents';
+
+jest.mock('@/store/acsEvents', () => ({
+    acsEventsStore: {
+        subscribe: jest.fn(callback => {
+            callback({
+                items: [],
+                isLoading: false,
+                error: null,
+                hasLoaded: false
+            });
+            return () => {};
+        }),
+        set: jest.fn(),
+        get: jest.fn(() => ({
+            items: [],
+            isLoading: false,
+            error: null,
+            hasLoaded: false
+        })),
+        reset: jest.fn(),
+        loadAcsEvents: jest.fn()
+    }
+}));
 
 jest.mock('moment', () => {
     const moment = jest.requireActual('moment');
@@ -59,6 +83,8 @@ describe('Details component mounting', () => {
 
         // check that module.component constains a Monitoring component instance
         expect(module.component.constructor.name).toBe('Details');
+        expect(acsEventsStore.reset).toHaveBeenCalled();
+        expect(acsEventsStore.loadAcsEvents).toHaveBeenCalledWith('foo');
     });
     it('Redirects to init page when selectedInteractionStore does not contain a valid interaction', async () => {
         /*
@@ -81,6 +107,7 @@ describe('Details component mounting', () => {
 
         // check redirection to home
         expect(module.router.redirect).toHaveBeenCalledWith('/');
+        expect(acsEventsStore.reset).toHaveBeenCalled();
     });
     it('Redirects to init page when interactionsStore has no interactions', async () => {
         /*
@@ -100,5 +127,6 @@ describe('Details component mounting', () => {
 
         // check redirection to home
         expect(module.router.redirect).toHaveBeenCalledWith('/');
+        expect(acsEventsStore.reset).toHaveBeenCalled();
     });
 });

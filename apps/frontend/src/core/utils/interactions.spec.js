@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA
+// Copyright (C) 2023-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 import { getDxStatusLabel, interactionsToAcs } from './interactions.js';
@@ -42,7 +42,8 @@ describe('interactionsToAcs', () => {
                 },
                 deliveryExecution: {
                     id: '0'
-                }
+                },
+                resourceLinkId: 'resourceLinkId0'
             },
             {
                 user: {
@@ -61,14 +62,16 @@ describe('interactionsToAcs', () => {
                 userName: 'user0',
                 sub: 0,
                 action: 'pause',
-                incident_time: '2023-02-23T10:59:52.413Z'
+                incident_time: '2023-02-23T10:59:52.413Z',
+                resource_link_id: 'resourceLinkId0'
             },
             {
                 delivery_execution_id: '1',
                 userName: 'user1',
                 sub: 1,
                 action: 'pause',
-                incident_time: '2023-02-23T10:59:52.413Z'
+                incident_time: '2023-02-23T10:59:52.413Z',
+                resource_link_id: ''
             }
         ]);
 

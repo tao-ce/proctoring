@@ -17,6 +17,8 @@ use App\Service\SessionControl\StartProctoringService;
 use OAT\Library\Lti1p3Core\Exception\LtiException;
 use OAT\Library\Lti1p3Core\Message\Payload\Claim\ContextClaim;
 use OAT\Library\Lti1p3Core\Message\Payload\LtiMessagePayloadInterface;
+use OAT\Library\Lti1p3Core\Role\Collection\RoleCollection;
+use OAT\Library\Lti1p3Core\Role\Type\ContextRole;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
@@ -48,13 +50,17 @@ class StartProctoringMessageActionTest extends TestCase
         );
     }
 
-    public function testSuccessExecution()
+    public function testSuccessExecution(): void
     {
         $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
         $ltiMessagePayloadMock
             ->expects($this->once())
             ->method('getContext')
             ->willReturn(new ContextClaim('contextId'));
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getValidatedRoleCollection')
+            ->willReturn(new RoleCollection([new ContextRole(ContextRole::NAMESPACE_CONTEXT . '#Learner')]));
 
         $expectedResponse = $this->createMock(Response::class);
         $this->startProctoringServiceMock
@@ -75,7 +81,100 @@ class StartProctoringMessageActionTest extends TestCase
         self::assertSame($expectedResponse, $response);
     }
 
-    public function testFailureActionExecutionWithDisabledFeatureFlag()
+    public function testSuccessExecutionWithSubRole(): void
+    {
+        $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getContext')
+            ->willReturn(new ContextClaim('contextId'));
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getValidatedRoleCollection')
+            ->willReturn(
+                new RoleCollection([new ContextRole(ContextRole::NAMESPACE_CONTEXT . '/Learner#ExternalLearner')]),
+            );
+
+        $expectedResponse = $this->createMock(Response::class);
+        $this->startProctoringServiceMock
+            ->expects($this->once())
+            ->method('start')
+            ->with($ltiMessagePayloadMock, self::EXPECTED_TENANT_ID)
+            ->willReturn($expectedResponse);
+
+        $this->featureFlagServiceMock
+            ->expects(self::once())
+            ->method('isEnabled')
+            ->with(self::EXPECTED_TENANT_ID, SessionControlServiceInterface::ACS_FEATURE_NAME)
+            ->willReturn(true);
+
+        $request = new Request();
+
+        $response = $this->subject->__invoke($request, $ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
+        self::assertSame($expectedResponse, $response);
+    }
+
+    public function testSuccessExecutionWithShortRole(): void
+    {
+        $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getContext')
+            ->willReturn(new ContextClaim('contextId'));
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getValidatedRoleCollection')
+            ->willReturn(new RoleCollection([new ContextRole('Learner')]));
+
+        $expectedResponse = $this->createMock(Response::class);
+        $this->startProctoringServiceMock
+            ->expects($this->once())
+            ->method('start')
+            ->with($ltiMessagePayloadMock, self::EXPECTED_TENANT_ID)
+            ->willReturn($expectedResponse);
+
+        $this->featureFlagServiceMock
+            ->expects(self::once())
+            ->method('isEnabled')
+            ->with(self::EXPECTED_TENANT_ID, SessionControlServiceInterface::ACS_FEATURE_NAME)
+            ->willReturn(true);
+
+        $request = new Request();
+
+        $response = $this->subject->__invoke($request, $ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
+        self::assertSame($expectedResponse, $response);
+    }
+
+    public function testFailedExecutionOnRoleExpectationsMismatch(): void
+    {
+        $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getContext')
+            ->willReturn(new ContextClaim('contextId'));
+        $ltiMessagePayloadMock
+            ->expects($this->once())
+            ->method('getValidatedRoleCollection')
+            ->willReturn(new RoleCollection([new ContextRole(ContextRole::NAMESPACE_CONTEXT . '#Instructor')]));
+
+        $expectedResponse = $this->createMock(Response::class);
+        $this->startProctoringServiceMock
+            ->expects($this->never())
+            ->method('start');
+
+        $this->featureFlagServiceMock
+            ->expects(self::once())
+            ->method('isEnabled')
+            ->with(self::EXPECTED_TENANT_ID, SessionControlServiceInterface::ACS_FEATURE_NAME)
+            ->willReturn(true);
+
+        $request = new Request();
+
+        $this->expectException(LtiException::class);
+        $this->subject->__invoke($request, $ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
+    }
+
+    public function testFailureActionExecutionWithDisabledFeatureFlag(): void
     {
         $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
         $ltiMessagePayloadMock
@@ -103,7 +202,7 @@ class StartProctoringMessageActionTest extends TestCase
         $this->subject->__invoke($request, $ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
     }
 
-    public function testFailureActionExecutionWithNotProvidedContext()
+    public function testFailureActionExecutionWithNotProvidedContext(): void
     {
         $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
         $ltiMessagePayloadMock
@@ -132,7 +231,7 @@ class StartProctoringMessageActionTest extends TestCase
         $this->subject->__invoke($request, $ltiMessagePayloadMock, self::EXPECTED_TENANT_ID);
     }
 
-    public function testFailureActionExecutionWithEmptyContextProvided()
+    public function testFailureActionExecutionWithEmptyContextProvided(): void
     {
         $ltiMessagePayloadMock = $this->createMock(LtiMessagePayloadInterface::class);
         $ltiMessagePayloadMock

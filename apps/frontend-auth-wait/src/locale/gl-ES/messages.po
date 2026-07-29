@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
 "POT-Creation-Date: 2025-05-19 12:57\n"
-"PO-Revision-Date: 2025-05-19 14:12\n"
+"PO-Revision-Date: 2026-07-03 09:52\n"
 "Last-Translator: \n"
 "Language-Team: Galician\n"
 "Language: gl\n"
@@ -23,76 +23,76 @@ msgstr ""
 
 #: ../component/ErrorPage.svelte:102
 msgid "Reload the page"
-msgstr ""
+msgstr "Recargar a páxina"
 
 #: ../component/Wait.svelte:53
 msgid "Your test is ready"
-msgstr ""
+msgstr "A túa proba está lista"
 
 #: ../component/Wait.svelte:57
 msgid "Start test"
-msgstr ""
+msgstr "Comezar proba"
 
 #: ../component/Wait.svelte:66
 msgid "Please wait"
-msgstr ""
+msgstr "Agarde, por favor."
 
 #: ../component/Wait.svelte:67
 msgid "Authorization in progress..."
-msgstr ""
+msgstr "Autorización en curso..."
 
 #: ../core/errorMessage.js:28
 msgid "Timeout"
-msgstr ""
+msgstr "Tempo de espera"
 
 #: ../core/errorMessage.js:31
 msgid "This page cannot be reached."
-msgstr ""
+msgstr "Non se pode acceder a esta páxina."
 
 #: ../core/errorMessage.js:34
 #: ../core/errorMessage.js:43
 #: ../core/errorMessage.js:76
 msgid "Please reload the page or contact your administrator."
-msgstr ""
+msgstr "Volva cargar a páxina ou contacte co seu administrador."
 
 #: ../core/errorMessage.js:40
 msgid "No connection to the service."
-msgstr ""
+msgstr "Sen conexión co servizo."
 
 #: ../core/errorMessage.js:49
 msgid "No internet connection."
-msgstr ""
+msgstr "Sen conexión a internet."
 
 #: ../core/errorMessage.js:52
 msgid "Please check your internet connection or contact your test administrator."
-msgstr ""
+msgstr "Comproba a túa conexión a internet ou ponte en contacto co administrador da proba."
 
 #: ../core/errorMessage.js:58
 msgid "Service busy."
-msgstr ""
+msgstr "Servizo ocupado."
 
 #: ../core/errorMessage.js:61
 msgid "The service is temporarily unavailable due to high traffic load."
-msgstr ""
+msgstr "O servizo non está dispoñible temporalmente debido á alta carga de tráfico."
 
 #: ../core/errorMessage.js:64
 msgid "Please wait for a few minutes and try again."
-msgstr ""
+msgstr "Agarde uns minutos e inténteo de novo."
 
 #: ../core/errorMessage.js:70
 #: ../core/errorMessage.js:82
 msgid "Unexpected error."
-msgstr ""
+msgstr "Erro inesperado."
 
 #: ../core/errorMessage.js:73
 msgid "Sorry, an unexpected error happened."
-msgstr ""
+msgstr "Sentímolo, produciuse un erro inesperado."
 
 #: ../core/errorMessage.js:85
 msgid "The system identified multiple active sessions."
-msgstr ""
+msgstr "O sistema identificou varias sesións activas."
 
 #: ../core/errorMessage.js:88
 msgid "In order to continue where you left off, please click on the Reload button."
-msgstr ""
+msgstr "Para continuar onde o deixaches, fai clic no botón Recargar."
 

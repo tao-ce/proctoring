@@ -1,7 +1,24 @@
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2023 (original work) Open Assessment Technologies SA ;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
+
+/**
+ * This program is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU General Public License
+ * as published by the Free Software Foundation; under version 2
+ * of the License (non-upgradable).
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+ *
+ * copyright (c) 2023-2025 (original work) open assessment technologies sa ;
+ */
 
 import { ConfigService } from './config.service';
 import { HttpClientService } from './http.client.service';
@@ -31,6 +48,7 @@ export class TimerService {
         const timerData: TimerApiResponseList = deliveryExecutionIds.length
             ? await this.getTimerData(deliveryExecutionIds)
             : {};
+
         interactions.forEach((interaction: TimerEnrichable) => {
             const timer = timerData[interaction.deliveryExecutionId];
             const isTimerAvailable = !!(timer && Object.keys(timer).length);
@@ -44,14 +62,23 @@ export class TimerService {
     }
 
     private async getTimerData(deliveryExecutionIds: string[]): Promise<TimerApiResponseList> {
+        log.debug(`Fetching timer data for execution IDs: ${deliveryExecutionIds}`);
+        const result: TimerApiResponseList = {};
         try {
-            return JSON.parse(
-                await this.httpClient.postJson(this.config.getTimerServiceActiveListUrl(), {
-                    executionId: deliveryExecutionIds
-                })
-            ) as TimerApiResponseList;
+            const response = await this.httpClient.postJsonChunk(this.config.getTimerServiceActiveListUrl(), {
+                executionId: deliveryExecutionIds
+            });
+
+            for await (const timerChunk of response) {
+                log.debug(`Received timer data chunk: ${timerChunk}`);
+                const { id, ...timer } = JSON.parse(timerChunk);
+                result[id] = timer as TimerApiResponse;
+            }
+
+            return result;
         } catch (e) {
-            return {} as TimerApiResponseList;
+            log.debug(`Received error from timer service: ${e}`);
+            return result;
         }
     }
 

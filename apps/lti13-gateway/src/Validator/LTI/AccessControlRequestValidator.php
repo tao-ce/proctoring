@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021 (original work) Open Assessment Technologies SA;
+// Copyright (C) 2021-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -33,6 +33,7 @@ class AccessControlRequestValidator extends AbstractRequestValidator
         foreach ($requestData as $item) {
             $formattedItem = array_filter(
                 [
+                    'resource_link_id' => $item['resource_link_id'] ?? '',
                     'delivery_execution_id' => $item['delivery_execution_id'] ?? '',
                     'sub' => $item['sub'] ?? '',
                     'action' => $item['action'] ?? '',
@@ -61,6 +62,7 @@ class AccessControlRequestValidator extends AbstractRequestValidator
             [
                 'constraints' => new Collection(
                     [
+                        'resource_link_id' => [new Optional([new Type(['type' => 'string'])])],
                         'delivery_execution_id' => [new Required([new Type(['type' => 'string'])])],
                         'sub' => [new Required([new Type(['type' => 'string'])])],
                         'action' => [

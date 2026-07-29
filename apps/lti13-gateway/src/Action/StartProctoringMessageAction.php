@@ -16,6 +16,7 @@ use App\Service\SessionControl\StartProctoringServiceInterface;
 use OAT\Library\Lti1p3Core\Exception\LtiException;
 use OAT\Library\Lti1p3Core\Exception\LtiExceptionInterface;
 use OAT\Library\Lti1p3Core\Message\Payload\LtiMessagePayloadInterface;
+use OAT\Library\Lti1p3Core\Role\RoleInterface;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -49,10 +50,20 @@ class StartProctoringMessageAction
             $this->logger->error(sprintf('This tool requires the context claim, tenant: %s', $tenantId));
             throw new LtiException('This tool requires the context claim.');
         }
-
-        return $this->startProctoringService->start(
-            $ltiMessagePayload,
-            $tenantId,
+        /** @var RoleInterface $role */
+        foreach ($ltiMessagePayload->getValidatedRoleCollection()->all() as $role) {
+            if (preg_match(
+                sprintf('/^(?:%s)?[\/#]?Learner/', preg_quote(RoleInterface::NAMESPACE_CONTEXT, '/')),
+                $role->getName(),
+            )) {
+                return $this->startProctoringService->start(
+                    $ltiMessagePayload,
+                    $tenantId,
+                );
+            }
+        }
+        throw new LtiException(
+            'This tool requires the `http://purl.imsglobal.org/vocab/lis/v2/membership#Learner` role.',
         );
     }
 }

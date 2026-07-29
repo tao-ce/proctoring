@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021 (original work) Open Assessment Technologies SA;
+// Copyright (C) 2021-2025 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -11,9 +11,12 @@ namespace App\Action;
 
 use App\Exception\DisabledFeatureFlagException;
 use App\FeatureFlag\FeatureFlagServiceInterface;
+use App\Messenger\Message\ActivityLogMessage;
 use App\Model\ProctorUser;
+use App\Service\ActivityLog\ActivityLogPublisher;
 use App\Service\SessionControl\SessionControlServiceInterface;
 use App\Validator\LTI\AccessControlRequestValidator;
+use Psr\Log\LoggerInterface;
 use OAT\Library\EnvironmentManagementClient\Repository\ConfigurationRepositoryInterface;
 use OAT\Library\Lti1p3Core\Exception\LtiException;
 use OAT\Library\Lti1p3Core\Message\Payload\LtiMessagePayloadInterface;
@@ -23,10 +26,16 @@ use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Contracts\Translation\TranslatorInterface;
+use Exception;
+
+use function array_filter;
+use function array_key_exists;
+use function explode;
 
 class AssessmentControlAction
 {
     use LtiActionTrait;
+    use LtiExtractProctorUserTrait;
 
     public function __construct(
         private readonly AccessControlRequestValidator $validator,
@@ -35,6 +44,8 @@ class AssessmentControlAction
         private readonly FeatureFlagServiceInterface $featuresFlagService,
         private readonly RegistrationRepositoryInterface $registrationRepository,
         private readonly ConfigurationRepositoryInterface $configurationRepository,
+        private readonly ActivityLogPublisher $activityLogPublisher,
+        private readonly LoggerInterface $logger,
     ) {
     }
 
@@ -83,26 +94,50 @@ class AssessmentControlAction
             $responseDataTranslated[$key] = $item;
         }
 
+        try {
+            $this->publishActivityLogs($validatedData, $responseData, $proctorUser, $tenantId);
+        } catch (Exception $exception) {
+            $this->logger->error('Failed to publish activity logs', [
+                'exception' => $exception,
+                'tenantId' => $tenantId,
+            ]);
+        }
+
         return new JsonResponse($responseDataTranslated);
     }
 
-    private function extractProctorUser(LtiMessagePayloadInterface $ltiMessagePayload): ProctorUser
-    {
-        $proctorUser = new ProctorUser();
-        $ltiClaims = $ltiMessagePayload->getClaim('ltiClaims');
+    private function publishActivityLogs(
+        array $validatedData,
+        array $responseData,
+        ProctorUser $proctorUser,
+        string $tenantId,
+    ): void {
+        foreach ($validatedData as $item) {
+            $deliveryExecutionId = (string)($item['delivery_execution_id'] ?? '');
+            if ($deliveryExecutionId === '' || !array_key_exists($deliveryExecutionId, $responseData)) {
+                continue;
+            }
 
-        if (!$ltiClaims || !is_array($ltiClaims)) {
-            return $proctorUser;
+            $result = $responseData[$deliveryExecutionId] ?? [];
+            $success = !!($result['success'] ?? false);
+            $errorDetails = $success ? null : ($result['message'] ?? 'unknown_error');
+            $status = $result['status'] ?? null;
+            $extraTime = $result['extra_time'] ?? null;
+
+            $this->activityLogPublisher->publishProctoringSession(
+                userId: $proctorUser->getId(),
+                userName: $proctorUser->getName(),
+                action: $item['action'],
+                entityId: $deliveryExecutionId,
+                success: $success,
+                tenantId: $tenantId,
+                errorDetails: $errorDetails,
+                data: json_encode([
+                    'status' => $status,
+                    'extra_time' => $extraTime,
+                    'reason' => $item['reason_msg'] ?? null,
+                ]),
+            );
         }
-
-        return (new ProctorUser())
-            ->setId($ltiClaims[MessagePayloadInterface::CLAIM_SUB] ?? null)
-            ->setName($ltiClaims[MessagePayloadInterface::CLAIM_USER_NAME] ?? null)
-            ->setGivenName($ltiClaims[MessagePayloadInterface::CLAIM_USER_GIVEN_NAME] ?? null)
-            ->setFamilyName($ltiClaims[MessagePayloadInterface::CLAIM_USER_FAMILY_NAME] ?? null)
-            ->setMiddleName($ltiClaims[MessagePayloadInterface::CLAIM_USER_MIDDLE_NAME] ?? null)
-            ->setEmail($ltiClaims[MessagePayloadInterface::CLAIM_USER_EMAIL] ?? null)
-            ->setPicture($ltiClaims[MessagePayloadInterface::CLAIM_USER_PICTURE] ?? null)
-            ->setLocale($ltiClaims[MessagePayloadInterface::CLAIM_USER_LOCALE] ?? null);
     }
 }

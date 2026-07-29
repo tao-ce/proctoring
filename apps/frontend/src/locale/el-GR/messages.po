@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tao-ignite\n"
-"POT-Creation-Date: 2025-07-31 17:05\n"
-"PO-Revision-Date: 2025-08-02 02:29\n"
+"POT-Creation-Date: 2026-01-23 16:06\n"
+"PO-Revision-Date: 2026-07-03 09:51\n"
 "Last-Translator: \n"
 "Language-Team: Greek\n"
 "Language: el\n"
@@ -710,11 +710,11 @@ msgstr "%dλεπτά"
 msgid "%ds"
 msgstr "%ds"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:45
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:46
 msgid "You can read more about this in our"
 msgstr "Μπορείτε να διαβάσετε περισσότερα σχετικά με αυτό στο μας"
 
-#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:47
+#: ../component/CookiePolicyWrapper/CookiePolicyWrapper.svelte:48
 msgid "and"
 msgstr "και"
 
@@ -847,19 +847,19 @@ msgstr "Ολοκλήρωση"
 msgid "Position"
 msgstr "Θέση"
 
-#: ../component/monitoring/Monitoring.svelte:1200
+#: ../component/monitoring/Monitoring.svelte:1197
 msgid "Proctoring Screen"
 msgstr "Επεξεργαστής Οθόνης"
 
-#: ../component/monitoring/Monitoring.svelte:1219
+#: ../component/monitoring/Monitoring.svelte:1216
 msgid "Proctoring Table"
 msgstr "Πίνακας Επεξεργασίας"
 
-#: ../component/monitoring/Monitoring.svelte:1241
+#: ../component/monitoring/Monitoring.svelte:1238
 msgid "There may be other users who have not started the session. In order to see them, please take a look at"
 msgstr "Μπορεί να υπάρχουν άλλοι χρήστες που δεν έχουν ξεκινήσει τη συνεδρία. Για να τους δείτε, παρακαλώ ρίξτε μια ματιά στο"
 
-#: ../component/monitoring/Monitoring.svelte:1245
+#: ../component/monitoring/Monitoring.svelte:1242
 msgid "the session overview page"
 msgstr "η σελίδα επισκόπησης συνεδρίας"
 
@@ -894,11 +894,11 @@ msgstr "Ολοκληρώθηκε"
 msgid "Not started"
 msgstr "Δεν ξεκίνησε"
 
-#: ../component/monitoring/Monitoring.svelte:781
+#: ../component/monitoring/Monitoring.svelte:783
 msgid "Authorize"
 msgstr "Εξουσιοδότηση"
 
-#: ../component/monitoring/Monitoring.svelte:900
+#: ../component/monitoring/Monitoring.svelte:902
 msgid "Resume"
 msgstr "Συνέχιση"
 
@@ -1598,3 +1598,5 @@ msgstr "Όλα"
 msgid "selected"
 msgstr "επιλεγμένα"
 
+msgid "Battery / Delivery"
+msgstr "Μπαταρία / Παράδοση"

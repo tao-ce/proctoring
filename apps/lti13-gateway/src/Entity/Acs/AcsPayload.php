@@ -1,7 +1,7 @@
 <?php
 
 // SPDX-FileCopyrightText: 2012-2026 Open Assessment Technologies S.A.
-// Copyright (C) 2021 (original work) Open Assessment Technologies SA;
+// Copyright (C) 2021-2026 (original work) Open Assessment Technologies SA;
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
@@ -11,7 +11,7 @@ namespace App\Entity\Acs;
 
 use App\Entity\AssessmentStatus;
 
-class AcsPayload
+class AcsPayload implements AcsPayloadInterface
 {
     public function __construct(
         private string $id,

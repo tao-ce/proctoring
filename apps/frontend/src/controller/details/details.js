@@ -6,6 +6,7 @@
 import pageController from '@/core/page/page';
 import Details from '@/component/details/Details.svelte';
 import { selectedInteractions as selectedInteractionsStore } from '@/store/interactions';
+import { acsEventsStore } from '@/store/acsEvents';
 import { get } from 'svelte/store';
 import { routes } from '@/core/utils/consts';
 
@@ -19,10 +20,18 @@ export default () =>
          */
         start() {
             if (get(selectedInteractionsStore).length === 1) {
+                const interaction = get(selectedInteractionsStore)[0];
+
+                acsEventsStore.reset();
+                if (interaction?.deliveryExecution?.id) {
+                    acsEventsStore.loadAcsEvents(interaction.deliveryExecution.id);
+                }
+
                 this.component = new Details({
                     target: this.container
                 });
             } else {
+                acsEventsStore.reset();
                 this.router.redirect(routes.home);
             }
         }

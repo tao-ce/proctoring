@@ -17,21 +17,20 @@ import (
 
 	"github.com/imdario/mergo"
 
+	"strings"
+
 	"github.com/oat-sa/proctoring/apps/go-shared/pkg/models"
 	"github.com/oat-sa/proctoring/apps/go-shared/pkg/routes/store"
 	"github.com/rs/zerolog"
-	"strings"
 )
 
 func NewContextControlService(
 	firestoreStorage *store.FirestoreStorage,
-	logger *zerolog.Logger,
 	prefix string,
 	prefixSeparator string,
 ) *ContextControlService {
 	return &ContextControlService{
 		firestoreStorage: firestoreStorage,
-		log:              logger,
 		prefix:           []byte(prefix),
 		prefixSeparator:  []byte(prefixSeparator),
 	}
@@ -39,16 +38,15 @@ func NewContextControlService(
 
 type ContextControlService struct {
 	firestoreStorage *store.FirestoreStorage
-	log              *zerolog.Logger
 	prefix           []byte
 	prefixSeparator  []byte
 }
 
-func (ccs *ContextControlService) InjectInteractionToContext(ctx context.Context, message *models.Message) error {
+func (ccs *ContextControlService) InjectInteractionToContext(ctx context.Context, log *zerolog.Logger, message *models.Message) error {
 	key := getKey(ccs.Prefix(), ccs.PrefixSeparator(), message.ContextID, message)
 
-	if err := ccs.resolveContextMapping(ctx, message); err != nil {
-		ccs.log.Error().
+	if err := ccs.resolveContextMapping(ctx, log, message); err != nil {
+		log.Error().
 			Err(err).
 			Msg("Error in resolveContextMapping")
 		return err
@@ -64,18 +62,18 @@ func (ccs *ContextControlService) InjectInteractionToContext(ctx context.Context
 
 			doc, err := loadMessageFromMap(value.Data())
 			if err != nil {
-				ccs.log.Error().Err(err).Msg("Error in loadMessageFromMap")
+				log.Error().Err(err).Msg("Error in loadMessageFromMap")
 				return err
 			}
-			storingMessage, err := ccs.resolvePersistedMessage(doc, message)
+			storingMessage, err := ccs.resolvePersistedMessage(log, doc, message)
 			if err != nil {
-				ccs.log.Error().Err(err).Msg("Error in resolvePersistedMessage")
+				log.Error().Err(err).Msg("Error in resolvePersistedMessage")
 				return err
 			}
 
 			jsonMsg, _ := json.Marshal(storingMessage)
-			ccs.log.Info().Bytes("jsonMsg", jsonMsg).Msg("persisting resolved interaction message")
-			ccs.log.Info().
+			log.Info().Bytes("jsonMsg", jsonMsg).Msg("persisting resolved interaction message")
+			log.Info().
 				Str("assessmentID", storingMessage.DeliveryExecutionID).
 				Str("tenantID", storingMessage.TenantID).
 				Msg("putting new interaction for assessment")
@@ -83,7 +81,7 @@ func (ccs *ContextControlService) InjectInteractionToContext(ctx context.Context
 			var interaction map[string]interface{}
 			err = json.Unmarshal(jsonMsg, &interaction)
 			if err != nil {
-				ccs.log.Error().Err(err).Msg("failed to unmarshall")
+				log.Error().Err(err).Msg("failed to unmarshall")
 				return err
 			}
 			return transaction.Set(docRef, interaction, firestore.MergeAll)
@@ -98,7 +96,7 @@ func (ccs *ContextControlService) PrefixSeparator() string {
 	return string(ccs.prefixSeparator)
 }
 
-func (ccs *ContextControlService) resolveContextMapping(ctx context.Context, message *models.Message) error {
+func (ccs *ContextControlService) resolveContextMapping(ctx context.Context, log *zerolog.Logger, message *models.Message) error {
 	contextMappingKey := getExecToCtxMappingKey(message.DeliveryExecutionID)
 
 	oldContextMap, err := ccs.firestoreStorage.Get(ctx, contextMappingKey)
@@ -108,7 +106,7 @@ func (ccs *ContextControlService) resolveContextMapping(ctx context.Context, mes
 
 	oldContextBytes, err := json.Marshal(oldContextMap)
 	if err != nil {
-		ccs.log.Error().
+		log.Error().
 			Err(err).
 			Msg("Error in resolveContextMapping:json.Marshal")
 		return err
@@ -117,7 +115,7 @@ func (ccs *ContextControlService) resolveContextMapping(ctx context.Context, mes
 	oldContext := string(oldContextBytes)
 
 	if oldContext != message.ContextID {
-		ccs.log.Debug().
+		log.Debug().
 			Str("context", message.ContextID).
 			Str("assessment", message.DeliveryExecutionID).
 			Msg("put in context")
@@ -125,7 +123,7 @@ func (ccs *ContextControlService) resolveContextMapping(ctx context.Context, mes
 			return err
 		}
 		if oldContextBytes != nil {
-			ccs.log.Debug().
+			log.Debug().
 				Str("context", oldContext).
 				Str("assessment", message.DeliveryExecutionID).
 				Msg("remove from old context")
@@ -139,24 +137,25 @@ func (ccs *ContextControlService) resolveContextMapping(ctx context.Context, mes
 }
 
 func (ccs *ContextControlService) resolvePersistedMessage(
+	log *zerolog.Logger,
 	storedMessage *models.Message,
 	newMessage *models.Message,
 ) (*models.Message, error) {
 	if storedMessage != nil {
 		if newMessage.PublicationTimestamp >= storedMessage.PublicationTimestamp {
-			ccs.log.Debug().Msg("update interaction by latest data")
+			log.Debug().Msg("update interaction by latest data")
 			if err := mergo.Merge(storedMessage, newMessage, mergo.WithOverride); err != nil {
 				return nil, err
 			}
 			return storedMessage, nil
 		}
-		ccs.log.Debug().Msg("add missed old data to latest interaction")
+		log.Debug().Msg("add missed old data to latest interaction")
 		if err := mergo.Merge(newMessage, storedMessage, mergo.WithOverride); err != nil {
 			return nil, err
 		}
 		return newMessage, nil
 	}
-	ccs.log.Debug().Msg("add first interaction")
+	log.Debug().Msg("add first interaction")
 	return newMessage, nil
 }
 
